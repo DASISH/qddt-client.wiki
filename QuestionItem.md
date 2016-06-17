@@ -1,31 +1,31 @@
 ![questionItem model](http://i.imgur.com/0cpul6n.png)
 
-`{`
-`"id" : "",`
-`"modified" : [ 2016, 4, 6, 9, 28, 22 ],`
-`"modifiedBy" : {`
-  `"id" : "83d4c034-4ff9-11e5-885d-feff819cdc9f",`
-  `"username" : "admin",`
-  `"email" : "admin@example.org",`
-  `"agency" : {`
-	`"id" : "1359dede-9f18-11e5-8994-feff819cdc9f",`
-	`"modified" : null,`
-	`"modifiedBy" : null,`
-	`"name" : "NSD-qddt"`
-  `}`
-`},`
-`"agency" : {},`
-`"name" : "",`
-`"basedOnObject" : null,`
-`"version" : {`
-  `"major" : 1,`
-  `"minor" : 0,`
-  `"versionLabel" : ""`
-`},`
-`"changeKind" : "CREATED",`
-`"changeComment" : null,`
-`"questionRevivsion" : null,`
-`"question" : {},`
-`"responseDomainRevision" : null,`
-`"responsedomain" : {}`
-`}`
+    {
+    "id" : "",
+    "modified" : [ 2016, 4, 6, 9, 28, 22 ],
+    "modifiedBy" : {
+      "id" : "83d4c034-4ff9-11e5-885d-feff819cdc9f",
+      "username" : "admin",
+      "email" : "admin@example.org",
+      "agency" : {
+        "id" : "1359dede-9f18-11e5-8994-feff819cdc9f",
+        "modified" : null,
+        "modifiedBy" : null,
+        "name" : "NSD-qddt"
+      }
+    },
+    "agency" : {},
+    "name" : "",
+    "basedOnObject" : null,
+    "version" : {
+      "major" : 1,
+      "minor" : 0,
+      "versionLabel" : ""
+    },
+    "changeKind" : "CREATED",
+    "changeComment" : null,
+    "questionRevivsion" : null,
+    "question" : {},
+    "responseDomainRevision" : null,
+    "responsedomain" : {}
+    }
