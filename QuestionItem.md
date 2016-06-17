@@ -27,5 +27,5 @@
     "questionRevivsion" : null,
     "question" : {},
     "responseDomainRevision" : null,
-    "responsedomain" : {}
+    "responseDomain" : {}
     }
