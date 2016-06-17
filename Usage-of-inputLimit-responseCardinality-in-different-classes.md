@@ -9,6 +9,8 @@ it is called inputLimit, not responseCardinality.
 
 For input catagories (DATETIME,TEXT, NUMERIC) it will have different meaning.
 
-DATETIME -> valid start and end date
+DATETIME -> valid start and end date.
+
 TEXT -> minimum and maximum length of response (if maximum is greater than 80 or 100 we should paint it as `<textarea>` not `<input type="text">`
+
 NUMERIC -> valid range (i.e. number between 10 and 100)
