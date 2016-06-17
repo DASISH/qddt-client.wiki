@@ -1,5 +1,7 @@
 ![questionItem model](http://i.imgur.com/0cpul6n.png)
 
+QuestionItem is a wrapper of question, responsedomain and their versions.
+
     {
     "id" : "",
     "modified" : [ 2016, 4, 6, 9, 28, 22 ],
