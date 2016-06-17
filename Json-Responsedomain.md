@@ -1,34 +1,30 @@
-{
-	"responseKind" : "SCALE",
-	"name" : "test Scale",
-	"managedRepresentation" : {
-		"id" : "37894f32-65d0-11e5-9d70-feff819cdc9f",
-		"modified" : [2016, 6, 7, 10, 56, 13, 79000000],
-		"modifiedBy" : {
-			"id" : "83d4c034-4ff9-11e5-885d-feff819cdc9f",
-			"username"
-			 : "admin",
-			"email" : "admin@example.org",
-			"agency" : {
-				"id" : "1359dede-9f18-11e5-8994-feff819cdc9f",
-				"modified"
-				 : null,
-				"modifiedBy" : null,
-				"name" : "NSD-qddt"
-			}
-		},
-		"agency" : {
-			"id" : "1359dede-9f18-11e5-8994-feff819cdc9f",
-			"modified"
-			 : null,
-			"modifiedBy" : null,
+{  
+	"responseKind" : "SCALE",  
+	"name" : "test Scale",  
+	"managedRepresentation" : {  
+		"id" : "37894f32-65d0-11e5-9d70-feff819cdc9f",  
+		"modified" : [2016, 6, 7, 10, 56, 13, 79000000],  
+		"modifiedBy" : {  
+			"id" : "83d4c034-4ff9-11e5-885d-feff819cdc9f",  
+			"username" : "admin",  
+			"email" : "admin@example.org",  
+			"agency" : {  
+				"id" : "1359dede-9f18-11e5-8994-feff819cdc9f",  
+				"modified" : null,  
+				"modifiedBy" : null,  
+				"name" : "NSD-qddt"  
+			}  
+		},  
+		"agency" : {  
+			"id" : "1359dede-9f18-11e5-8994-feff819cdc9f",  
+			"modified" : null,  
+			"modifiedBy" : null,  
 			"name" : "NSD-qddt"
 		},
 		"name" : "SCALE 5 POINT",
 		"basedOnObject" : null,
 		"version" : {
-			"major"
-			 : 0,
+			"major" : 0,
 			"minor" : 3,
 			"versionLabel" : ""
 		},
@@ -47,16 +43,14 @@
 					"agency" : {
 						"id" : "1359dede-9f18-11e5-8994-feff819cdc9f",
 						"modified" : null,
-						"modifiedBy"
-						 : null,
+						"modifiedBy": null,
 						"name" : "NSD-qddt"
 					}
 				},
 				"agency" : {
 					"id" : "1359dede-9f18-11e5-8994-feff819cdc9f",
 					"modified" : null,
-					"modifiedBy"
-					 : null,
+					"modifiedBy": null,
 					"name" : "NSD-qddt"
 				},
 				"name" : "VERY_GOOD",
@@ -64,8 +58,7 @@
 				"version" : {
 					"major" : 0,
 					"minor" : 1,
-					"versionLabel"
-					 : null
+					"versionLabel": null
 				},
 				"changeKind" : "CREATED",
 				"changeComment" : null,
