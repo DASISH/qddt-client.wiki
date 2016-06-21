@@ -5,19 +5,9 @@
         "id" : "83d4c034-4ff9-11e5-885d-feff819cdc9f",
         "username" : "admin",
         "email" : "admin@example.org",
-        "agency" : {
-          "id" : "1359dede-9f18-11e5-8994-feff819cdc9f",
-          "modified" : null,
-          "modifiedBy" : null,
-          "name" : "NSD-qddt"
-        }
+        "agency" : {}
       },
-      "agency" : {
-        "id" : "1359dede-9f18-11e5-8994-feff819cdc9f",
-        "modified" : null,
-        "modifiedBy" : null,
-        "name" : "NSD-qddt"
-      },
+      "agency" : {},
       "name" : "Scale",
       "basedOnObject" : null,
       "version" : {
@@ -36,19 +26,9 @@
           "id" : "83d4c034-4ff9-11e5-885d-feff819cdc9f",
           "username" : "admin",
           "email" : "admin@example.org",
-          "agency" : {
-            "id" : "1359dede-9f18-11e5-8994-feff819cdc9f",
-            "modified" : null,
-            "modifiedBy" : null,
-            "name" : "NSD-qddt"
-          }
+          "agency" : {}
         },
-        "agency" : {
-          "id" : "1359dede-9f18-11e5-8994-feff819cdc9f",
-          "modified" : null,
-          "modifiedBy" : null,
-          "name" : "NSD-qddt"
-        },
+        "agency" : {},
         "name" : "SCALE 5",
         "basedOnObject" : null,
         "version" : {
@@ -71,19 +51,9 @@
             "id" : "83d4c034-4ff9-11e5-885d-feff819cdc9f",
             "username" : "admin",
             "email" : "admin@example.org",
-            "agency" : {
-              "id" : "1359dede-9f18-11e5-8994-feff819cdc9f",
-              "modified" : null,
-              "modifiedBy" : null,
-              "name" : "NSD-qddt"
-            }
+            "agency" : {}
           },
-          "agency" : {
-            "id" : "1359dede-9f18-11e5-8994-feff819cdc9f",
-            "modified" : null,
-            "modifiedBy" : null,
-            "name" : "NSD-qddt"
-          },
+          "agency" : {},
           "name" : "EN",
           "basedOnObject" : null,
           "version" : {
@@ -100,12 +70,7 @@
               "id" : "83d4c034-4ff9-11e5-885d-feff819cdc9f",
               "username" : "admin",
               "email" : "admin@example.org",
-              "agency" : {
-                "id" : "1359dede-9f18-11e5-8994-feff819cdc9f",
-                "modified" : null,
-                "modifiedBy" : null,
-                "name" : "NSD-qddt"
-              }
+              "agency" : {}
             },
             "codeValue" : "1"
           },
@@ -127,19 +92,9 @@
             "id" : "83d4c034-4ff9-11e5-885d-feff819cdc9f",
             "username" : "admin",
             "email" : "admin@example.org",
-            "agency" : {
-              "id" : "1359dede-9f18-11e5-8994-feff819cdc9f",
-              "modified" : null,
-              "modifiedBy" : null,
-              "name" : "NSD-qddt"
-            }
+            "agency" : {}
           },
-          "agency" : {
-            "id" : "1359dede-9f18-11e5-8994-feff819cdc9f",
-            "modified" : null,
-            "modifiedBy" : null,
-            "name" : "NSD-qddt"
-          },
+          "agency" : {},
           "name" : "TO",
           "basedOnObject" : null,
           "version" : {
@@ -156,12 +111,7 @@
               "id" : "83d4c034-4ff9-11e5-885d-feff819cdc9f",
               "username" : "admin",
               "email" : "admin@example.org",
-              "agency" : {
-                "id" : "1359dede-9f18-11e5-8994-feff819cdc9f",
-                "modified" : null,
-                "modifiedBy" : null,
-                "name" : "NSD-qddt"
-              }
+              "agency" : {}
             },
             "codeValue" : "2"
           },
@@ -183,19 +133,9 @@
             "id" : "83d4c034-4ff9-11e5-885d-feff819cdc9f",
             "username" : "admin",
             "email" : "admin@example.org",
-            "agency" : {
-              "id" : "1359dede-9f18-11e5-8994-feff819cdc9f",
-              "modified" : null,
-              "modifiedBy" : null,
-              "name" : "NSD-qddt"
-            }
+            "agency" : {}
           },
-          "agency" : {
-            "id" : "1359dede-9f18-11e5-8994-feff819cdc9f",
-            "modified" : null,
-            "modifiedBy" : null,
-            "name" : "NSD-qddt"
-          },
+          "agency" : {},
           "name" : "TO",
           "basedOnObject" : null,
           "version" : {
@@ -212,12 +152,7 @@
               "id" : "83d4c034-4ff9-11e5-885d-feff819cdc9f",
               "username" : "admin",
               "email" : "admin@example.org",
-              "agency" : {
-                "id" : "1359dede-9f18-11e5-8994-feff819cdc9f",
-                "modified" : null,
-                "modifiedBy" : null,
-                "name" : "NSD-qddt"
-              }
+              "agency" : {}
             },
             "codeValue" : "4"
           },
@@ -239,19 +174,9 @@
             "id" : "83d4c034-4ff9-11e5-885d-feff819cdc9f",
             "username" : "admin",
             "email" : "admin@example.org",
-            "agency" : {
-              "id" : "1359dede-9f18-11e5-8994-feff819cdc9f",
-              "modified" : null,
-              "modifiedBy" : null,
-              "name" : "NSD-qddt"
-            }
+            "agency" : {}
           },
-          "agency" : {
-            "id" : "1359dede-9f18-11e5-8994-feff819cdc9f",
-            "modified" : null,
-            "modifiedBy" : null,
-            "name" : "NSD-qddt"
-          },
+          "agency" : { },
           "name" : "TRET",
           "basedOnObject" : null,
           "version" : {
@@ -268,12 +193,7 @@
               "id" : "83d4c034-4ff9-11e5-885d-feff819cdc9f",
               "username" : "admin",
               "email" : "admin@example.org",
-              "agency" : {
-                "id" : "1359dede-9f18-11e5-8994-feff819cdc9f",
-                "modified" : null,
-                "modifiedBy" : null,
-                "name" : "NSD-qddt"
-              }
+              "agency" : {}
             },
             "codeValue" : "5"
           },
