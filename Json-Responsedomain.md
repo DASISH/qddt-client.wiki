@@ -1,12 +1,7 @@
     {
       "id" : "a9fe6c58-5572-18d2-8155-723fcdbf0000",
       "modified" : [ 2016, 6, 21, 11, 17, 11, 999000000 ],
-      "modifiedBy" : {
-        "id" : "83d4c034-4ff9-11e5-885d-feff819cdc9f",
-        "username" : "admin",
-        "email" : "admin@example.org",
-        "agency" : {}
-      },
+      "modifiedBy" : {},
       "agency" : {},
       "name" : "Scale",
       "basedOnObject" : null,
@@ -22,12 +17,7 @@
       "managedRepresentation" : {
         "id" : "a9fe6c58-5572-1785-8155-722241b50004",
         "modified" : [ 2016, 6, 21, 10, 53, 16, 123000000 ],
-        "modifiedBy" : {
-          "id" : "83d4c034-4ff9-11e5-885d-feff819cdc9f",
-          "username" : "admin",
-          "email" : "admin@example.org",
-          "agency" : {}
-        },
+        "modifiedBy" : { },
         "agency" : {},
         "name" : "SCALE 5",
         "basedOnObject" : null,
@@ -47,12 +37,7 @@
         "children" : [ {
           "id" : "a9fe6c58-556d-15a0-8155-6daea8d20000",
           "modified" : [ 2016, 6, 20, 14, 0, 10, 959000000 ],
-          "modifiedBy" : {
-            "id" : "83d4c034-4ff9-11e5-885d-feff819cdc9f",
-            "username" : "admin",
-            "email" : "admin@example.org",
-            "agency" : {}
-          },
+          "modifiedBy" : {},
           "agency" : {},
           "name" : "EN",
           "basedOnObject" : null,
@@ -66,12 +51,7 @@
           "code" : {
             "id" : "a9fe6c58-5572-18d2-8155-723fcdc00001",
             "modified" : [ 2016, 6, 21, 11, 17, 12 ],
-            "modifiedBy" : {
-              "id" : "83d4c034-4ff9-11e5-885d-feff819cdc9f",
-              "username" : "admin",
-              "email" : "admin@example.org",
-              "agency" : {}
-            },
+            "modifiedBy" : {},
             "codeValue" : "1"
           },
           "children" : [ ],
@@ -88,12 +68,7 @@
         }, {
           "id" : "a9fe6c58-556d-15a0-8155-6daec6090001",
           "modified" : [ 2016, 6, 20, 14, 0, 18, 441000000 ],
-          "modifiedBy" : {
-            "id" : "83d4c034-4ff9-11e5-885d-feff819cdc9f",
-            "username" : "admin",
-            "email" : "admin@example.org",
-            "agency" : {}
-          },
+          "modifiedBy" : {},
           "agency" : {},
           "name" : "TO",
           "basedOnObject" : null,
@@ -107,12 +82,7 @@
           "code" : {
             "id" : "a9fe6c58-5572-18d2-8155-723fcdc00002",
             "modified" : [ 2016, 6, 21, 11, 17, 12 ],
-            "modifiedBy" : {
-              "id" : "83d4c034-4ff9-11e5-885d-feff819cdc9f",
-              "username" : "admin",
-              "email" : "admin@example.org",
-              "agency" : {}
-            },
+            "modifiedBy" : {},
             "codeValue" : "2"
           },
           "children" : [ ],
@@ -129,12 +99,7 @@
         }, {
           "id" : "a9fe6c58-556d-15a0-8155-6daec6090001",
           "modified" : [ 2016, 6, 20, 14, 0, 18, 441000000 ],
-          "modifiedBy" : {
-            "id" : "83d4c034-4ff9-11e5-885d-feff819cdc9f",
-            "username" : "admin",
-            "email" : "admin@example.org",
-            "agency" : {}
-          },
+          "modifiedBy" : {},
           "agency" : {},
           "name" : "TO",
           "basedOnObject" : null,
@@ -148,12 +113,7 @@
           "code" : {
             "id" : "a9fe6c58-5572-18d2-8155-723fcdc00003",
             "modified" : [ 2016, 6, 21, 11, 17, 12 ],
-            "modifiedBy" : {
-              "id" : "83d4c034-4ff9-11e5-885d-feff819cdc9f",
-              "username" : "admin",
-              "email" : "admin@example.org",
-              "agency" : {}
-            },
+            "modifiedBy" : {},
             "codeValue" : "4"
           },
           "children" : [ ],
@@ -170,12 +130,7 @@
         }, {
           "id" : "a9fe6c58-556d-15a0-8155-6daee70a0002",
           "modified" : [ 2016, 6, 20, 14, 0, 26, 890000000 ],
-          "modifiedBy" : {
-            "id" : "83d4c034-4ff9-11e5-885d-feff819cdc9f",
-            "username" : "admin",
-            "email" : "admin@example.org",
-            "agency" : {}
-          },
+          "modifiedBy" : {},
           "agency" : { },
           "name" : "TRET",
           "basedOnObject" : null,
@@ -189,12 +144,7 @@
           "code" : {
             "id" : "a9fe6c58-5572-18d2-8155-723fcdc00004",
             "modified" : [ 2016, 6, 21, 11, 17, 12 ],
-            "modifiedBy" : {
-              "id" : "83d4c034-4ff9-11e5-885d-feff819cdc9f",
-              "username" : "admin",
-              "email" : "admin@example.org",
-              "agency" : {}
-            },
+            "modifiedBy" : {},
             "codeValue" : "5"
           },
           "children" : [ ],
