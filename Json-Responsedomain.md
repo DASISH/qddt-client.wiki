@@ -1,7 +1,5 @@
     {
-      "id" : "<id>",
       "name" : "Scale",
-      "questionItems" : [ ],
       "description" : "test",
       "managedRepresentation" : {
         "name" : "SCALE 5",
@@ -18,7 +16,6 @@
             "minimum" : "1",
             "maximum" : "1"
           },
-          "classificationLevel" : null,
           "hierarchyLevel" : "ENTITY",
           "categoryType" : "CATEGORY"
         }, {
@@ -33,7 +30,6 @@
             "minimum" : "1",
             "maximum" : "1"
           },
-          "classificationLevel" : null,
           "hierarchyLevel" : "ENTITY",
           "categoryType" : "CATEGORY"
         }, {
@@ -62,7 +58,6 @@
             "minimum" : "1",
             "maximum" : "1"
           },
-          "classificationLevel" : null,
           "hierarchyLevel" : "ENTITY",
           "categoryType" : "CATEGORY"
         } ],
