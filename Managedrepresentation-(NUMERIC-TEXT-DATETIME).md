@@ -11,8 +11,7 @@ Numeric representation
     "categoryType" : "NUMERIC"
     }
 
-Textual representation
-when maximum is greater than 80 we need to use textarea
+TEXT -> minimum and maximum length of response (if maximum is greater than 80 or 100 we should paint it as <textarea> not <input type="text">
 
     {
       "name" : "TEXT 0-200",
