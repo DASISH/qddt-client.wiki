@@ -28,6 +28,7 @@
     }
 
 inputlimit in SCALE representation tells us what the scale start and ends on, this is a 5 point scale starting with 1 ending on 5.
+
         "inputLimit" : {
           "minimum" : "1",
           "maximum" : "5"
