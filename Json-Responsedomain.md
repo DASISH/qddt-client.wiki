@@ -3,7 +3,7 @@
       "description" : "test",
       "managedRepresentation" : {
         "name" : "SCALE 5",
-        "code" : {},
+_        "code" : {},_
         "children" : [ {
           "name" : "EN",
           "code" : {
@@ -12,10 +12,10 @@
           "children" : [ ],
           "label" : "en",
           "description" : "en",
-          "inputLimit" : {
-            "minimum" : "1",
-            "maximum" : "1"
-          },
+_          "inputLimit" : {_
+            _"minimum" : "1",_
+            _"maximum" : "1"_
+          _},_
           "hierarchyLevel" : "ENTITY",
           "categoryType" : "CATEGORY"
         }, {
@@ -26,10 +26,10 @@
           "children" : [ ],
           "label" : "to",
           "description" : "to",
-          "inputLimit" : {
-            "minimum" : "1",
-            "maximum" : "1"
-          },
+_          "inputLimit" : {_
+            _"minimum" : "1",_
+            _"maximum" : "1"_
+          _},_
           "hierarchyLevel" : "ENTITY",
           "categoryType" : "CATEGORY"
         }, {
@@ -40,10 +40,10 @@
           "children" : [ ],
           "label" : "to",
           "description" : "to",
-          "inputLimit" : {
-            "minimum" : "1",
-            "maximum" : "1"
-          },
+_          "inputLimit" : {_
+            _"minimum" : "1",_
+            _"maximum" : "1"_
+          _},_
           "hierarchyLevel" : "ENTITY",
           "categoryType" : "CATEGORY"
         }, {
@@ -54,10 +54,10 @@
           "children" : [ ],
           "label" : "tret",
           "description" : "ter",
-          "inputLimit" : {
-            "minimum" : "1",
-            "maximum" : "1"
-          },
+_          "inputLimit" : {_
+            _"minimum" : "1",_
+            _"maximum" : "1"_
+          _},_
           "hierarchyLevel" : "ENTITY",
           "categoryType" : "CATEGORY"
         } ],
