@@ -9,6 +9,7 @@
     "categoryType" : "NUMERIC"
     }
 
+test
 
     {
       "name" : "TEXT 0-200",
@@ -21,6 +22,7 @@
       "categoryType" : "TEXT"
     }
 
+test
 
     {
       "name" : "YYYY-MM-DD",
