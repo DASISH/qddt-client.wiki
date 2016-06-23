@@ -28,7 +28,7 @@ DateTime representation
 
     {
       "name" : "YYYY-MM-DD",
-      "label" : "1900-2100",
+      "label" : "Date between 1900-2100",
       "inputLimit" : {
         "minimum" : "1900-00-00",
         "maximum" : "2100-00-00"
