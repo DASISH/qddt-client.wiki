@@ -1,11 +1,7 @@
      {
         "name" : "SCALE 5",
-        "code" : {},
         "children" : [ {
           "name" : "EN",
-          "code" : {
-            "codeValue" : "1"
-          },
           "children" : [ ],
           "label" : "en",
           "description" : "en",
@@ -17,9 +13,6 @@
           "categoryType" : "CATEGORY"
         }, {
           "name" : "TO",
-          "code" : {
-            "codeValue" : "2"
-          },
           "children" : [ ],
           "label" : "to",
           "description" : "to",
@@ -31,9 +24,6 @@
           "categoryType" : "CATEGORY"
         }, {
           "name" : "TO",
-          "code" : {
-            "codeValue" : "4"
-          },
           "children" : [ ],
           "label" : "to",
           "description" : "to",
@@ -45,9 +35,6 @@
           "categoryType" : "CATEGORY"
         }, {
           "name" : "TRET",
-          "code" : {
-            "codeValue" : "5"
-          },
           "children" : [ ],
           "label" : "tret",
           "description" : "ter",
