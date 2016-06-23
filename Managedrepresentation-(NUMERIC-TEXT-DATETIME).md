@@ -27,7 +27,7 @@ TEXT -> minimum and maximum length of response (if maximum is greater than 80 or
 DateTime representation
 
     {
-      "name" : "YYYY-MM-DD",
+      "description" : "YYYY-MM-DD",
       "label" : "Date between 1900-2100",
       "inputLimit" : {
         "minimum" : "1900-00-00",
@@ -39,7 +39,7 @@ DateTime representation
 
 
     {
-      "name" : "HH:MM:SS",
+      "description" : "HH:MM:SS",
       "label" : "Time of day",
       "inputLimit" : {
         "minimum" : "00:00:00",
