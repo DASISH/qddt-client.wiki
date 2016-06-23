@@ -1,28 +1,14 @@
     {
       "id" : "<id>",
-      "modified" : <date>,
-      "modifiedBy" : {},
-      "agency" : {},
       "name" : "Scale",
       "questionItems" : [ ],
       "description" : "test",
       "managedRepresentation" : {
-        "id" : "<id>",
-        "modified" : <date>,
-        "modifiedBy" : { },
-        "agency" : {},
         "name" : "SCALE 5",
         "code" : {},
         "children" : [ {
-          "id" : "<id>",
-          "modified" : <date>,
-          "modifiedBy" : {},
-          "agency" : {},
           "name" : "EN",
           "code" : {
-            "id" : "<id>",
-            "modified" : <date>,
-            "modifiedBy" : {},
             "codeValue" : "1"
           },
           "children" : [ ],
@@ -36,15 +22,8 @@
           "hierarchyLevel" : "ENTITY",
           "categoryType" : "CATEGORY"
         }, {
-          "id" : "<id>",
-          "modified" : <date>,
-          "modifiedBy" : {},
-          "agency" : {},
           "name" : "TO",
           "code" : {
-            "id" : "<id>",
-            "modified" : <date>,
-            "modifiedBy" : {},
             "codeValue" : "2"
           },
           "children" : [ ],
@@ -58,15 +37,8 @@
           "hierarchyLevel" : "ENTITY",
           "categoryType" : "CATEGORY"
         }, {
-          "id" : "<id>",
-          "modified" : <date>,
-          "modifiedBy" : {},
-          "agency" : {},
           "name" : "TO",
           "code" : {
-            "id" : "<id>",
-            "modified" : <date>,
-            "modifiedBy" : {},
             "codeValue" : "4"
           },
           "children" : [ ],
@@ -79,15 +51,8 @@
           "hierarchyLevel" : "ENTITY",
           "categoryType" : "CATEGORY"
         }, {
-          "id" : "<id>",
-          "modified" : <date>,
-          "modifiedBy" : {},
-          "agency" : { },
           "name" : "TRET",
           "code" : {
-            "id" : "<id>",
-            "modified" : <date>,
-            "modifiedBy" : {},
             "codeValue" : "5"
           },
           "children" : [ ],
