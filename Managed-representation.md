@@ -1,10 +1,8 @@
      {
         "name" : "SCALE 5",
         "children" : [ {
-          "name" : "EN",
           "children" : [ ],
           "label" : "en",
-          "description" : "en",
           "inputLimit" : {
             "minimum" : "1",
             "maximum" : "1"
@@ -12,10 +10,8 @@
           "hierarchyLevel" : "ENTITY",
           "categoryType" : "CATEGORY"
         }, {
-          "name" : "TO",
           "children" : [ ],
           "label" : "to",
-          "description" : "to",
           "inputLimit" : {
             "minimum" : "1",
             "maximum" : "1"
@@ -23,10 +19,8 @@
           "hierarchyLevel" : "ENTITY",
           "categoryType" : "CATEGORY"
         }, {
-          "name" : "TO",
           "children" : [ ],
           "label" : "to",
-          "description" : "to",
           "inputLimit" : {
             "minimum" : "1",
             "maximum" : "1"
@@ -34,10 +28,8 @@
           "hierarchyLevel" : "ENTITY",
           "categoryType" : "CATEGORY"
         }, {
-          "name" : "TRET",
           "children" : [ ],
-          "label" : "tret",
-          "description" : "ter",
+          "label" : "Tre",
           "inputLimit" : {
             "minimum" : "1",
             "maximum" : "1"
@@ -46,7 +38,6 @@
           "categoryType" : "CATEGORY"
         } ],
         "label" : "scale 5",
-        "description" : "test",
         "inputLimit" : {
           "minimum" : "1",
           "maximum" : "5"
