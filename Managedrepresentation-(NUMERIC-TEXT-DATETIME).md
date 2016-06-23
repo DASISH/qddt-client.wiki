@@ -1,3 +1,5 @@
+Numeric representation
+
     {
     "name" : "NUMERIC 0-100000",
     "label" : "Numeric 0-100000",
@@ -9,7 +11,8 @@
     "categoryType" : "NUMERIC"
     }
 
-test
+Textual representation
+when maximum is greater than 80 we need to use textarea
 
     {
       "name" : "TEXT 0-200",
@@ -22,7 +25,7 @@ test
       "categoryType" : "TEXT"
     }
 
-test
+DateTime representation
 
     {
       "name" : "YYYY-MM-DD",
@@ -32,5 +35,5 @@ test
         "maximum" : "2100-00-00"
       },
       "hierarchyLevel" : "ENTITY",
-      "categoryType" : "TEXT"
+      "categoryType" : "DATETIME"
     }
