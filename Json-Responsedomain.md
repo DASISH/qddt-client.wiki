@@ -12,10 +12,10 @@
           "children" : [ ],
           "label" : "en",
           "description" : "en",
-          _"inputLimit" : {_
-            _"minimum" : "1",_
-            _"maximum" : "1"_
-          _},_
+          "inputLimit" : {
+            "minimum" : "1",
+            "maximum" : "1"
+          },
           "hierarchyLevel" : "ENTITY",
           "categoryType" : "CATEGORY"
         }, {
@@ -26,10 +26,10 @@
           "children" : [ ],
           "label" : "to",
           "description" : "to",
-          -"inputLimit" : {_
-            _"minimum" : "1",_
-            _"maximum" : "1"_
-          _},_
+          "inputLimit" : {
+            "minimum" : "1",
+            "maximum" : "1"
+          },
           "hierarchyLevel" : "ENTITY",
           "categoryType" : "CATEGORY"
         }, {
@@ -40,10 +40,10 @@
           "children" : [ ],
           "label" : "to",
           "description" : "to",
-          _"inputLimit" : {_
-            _"minimum" : "1",_
-            _"maximum" : "1"_
-          _},_
+          "inputLimit" : {
+            "minimum" : "1",
+            "maximum" : "1"
+          },
           "hierarchyLevel" : "ENTITY",
           "categoryType" : "CATEGORY"
         }, {
@@ -54,10 +54,10 @@
           "children" : [ ],
           "label" : "tret",
           "description" : "ter",
-          _"inputLimit" : {_
-            _"minimum" : "1",_
-            _"maximum" : "1"_
-          _},_
+          "inputLimit" : {
+            "minimum" : "1",
+            "maximum" : "1"
+          },
           "hierarchyLevel" : "ENTITY",
           "categoryType" : "CATEGORY"
         } ],
