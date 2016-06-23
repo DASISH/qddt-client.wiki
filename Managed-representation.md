@@ -3,37 +3,21 @@
         "children" : [ {
           "children" : [ ],
           "label" : "en",
-          "inputLimit" : {
-            "minimum" : "1",
-            "maximum" : "1"
-          },
           "hierarchyLevel" : "ENTITY",
           "categoryType" : "CATEGORY"
         }, {
           "children" : [ ],
           "label" : "to",
-          "inputLimit" : {
-            "minimum" : "1",
-            "maximum" : "1"
-          },
           "hierarchyLevel" : "ENTITY",
           "categoryType" : "CATEGORY"
         }, {
           "children" : [ ],
           "label" : "to",
-          "inputLimit" : {
-            "minimum" : "1",
-            "maximum" : "1"
-          },
           "hierarchyLevel" : "ENTITY",
           "categoryType" : "CATEGORY"
         }, {
           "children" : [ ],
           "label" : "Tre",
-          "inputLimit" : {
-            "minimum" : "1",
-            "maximum" : "1"
-          },
           "hierarchyLevel" : "ENTITY",
           "categoryType" : "CATEGORY"
         } ],
