@@ -1,56 +1,27 @@
     {
-      "id" : "a9fe6c58-5572-18d2-8155-723fcdbf0000",
-      "modified" : [ 2016, 6, 21, 11, 17, 11, 999000000 ],
+      "id" : "<id>",
+      "modified" : <date>,
       "modifiedBy" : {},
       "agency" : {},
       "name" : "Scale",
-      "basedOnObject" : null,
-      "version" : {
-        "major" : 1,
-        "minor" : 0,
-        "versionLabel" : ""
-      },
-      "changeKind" : "CREATED",
-      "changeComment" : null,
       "questionItems" : [ ],
       "description" : "test",
       "managedRepresentation" : {
-        "id" : "a9fe6c58-5572-1785-8155-722241b50004",
-        "modified" : [ 2016, 6, 21, 10, 53, 16, 123000000 ],
+        "id" : "<id>",
+        "modified" : <date>,
         "modifiedBy" : { },
         "agency" : {},
         "name" : "SCALE 5",
-        "basedOnObject" : null,
-        "version" : {
-          "major" : 1,
-          "minor" : 1,
-          "versionLabel" : ""
-        },
-        "changeKind" : "TYPO",
-        "changeComment" : "test 5",
-        "code" : {
-          "id" : null,
-          "modified" : null,
-          "modifiedBy" : null,
-          "codeValue" : ""
-        },
+        "code" : {},
         "children" : [ {
-          "id" : "a9fe6c58-556d-15a0-8155-6daea8d20000",
-          "modified" : [ 2016, 6, 20, 14, 0, 10, 959000000 ],
+          "id" : "<id>",
+          "modified" : <date>,
           "modifiedBy" : {},
           "agency" : {},
           "name" : "EN",
-          "basedOnObject" : null,
-          "version" : {
-            "major" : 1,
-            "minor" : 0,
-            "versionLabel" : ""
-          },
-          "changeKind" : "CREATED",
-          "changeComment" : null,
           "code" : {
-            "id" : "a9fe6c58-5572-18d2-8155-723fcdc00001",
-            "modified" : [ 2016, 6, 21, 11, 17, 12 ],
+            "id" : "<id>",
+            "modified" : <date>,
             "modifiedBy" : {},
             "codeValue" : "1"
           },
@@ -62,26 +33,17 @@
             "maximum" : "1"
           },
           "classificationLevel" : null,
-          "conceptReference" : null,
           "hierarchyLevel" : "ENTITY",
           "categoryType" : "CATEGORY"
         }, {
-          "id" : "a9fe6c58-556d-15a0-8155-6daec6090001",
-          "modified" : [ 2016, 6, 20, 14, 0, 18, 441000000 ],
+          "id" : "<id>",
+          "modified" : <date>,
           "modifiedBy" : {},
           "agency" : {},
           "name" : "TO",
-          "basedOnObject" : null,
-          "version" : {
-            "major" : 1,
-            "minor" : 0,
-            "versionLabel" : ""
-          },
-          "changeKind" : "CREATED",
-          "changeComment" : null,
           "code" : {
-            "id" : "a9fe6c58-5572-18d2-8155-723fcdc00002",
-            "modified" : [ 2016, 6, 21, 11, 17, 12 ],
+            "id" : "<id>",
+            "modified" : <date>,
             "modifiedBy" : {},
             "codeValue" : "2"
           },
@@ -93,26 +55,17 @@
             "maximum" : "1"
           },
           "classificationLevel" : null,
-          "conceptReference" : null,
           "hierarchyLevel" : "ENTITY",
           "categoryType" : "CATEGORY"
         }, {
-          "id" : "a9fe6c58-556d-15a0-8155-6daec6090001",
-          "modified" : [ 2016, 6, 20, 14, 0, 18, 441000000 ],
+          "id" : "<id>",
+          "modified" : <date>,
           "modifiedBy" : {},
           "agency" : {},
           "name" : "TO",
-          "basedOnObject" : null,
-          "version" : {
-            "major" : 1,
-            "minor" : 0,
-            "versionLabel" : ""
-          },
-          "changeKind" : "CREATED",
-          "changeComment" : null,
           "code" : {
-            "id" : "a9fe6c58-5572-18d2-8155-723fcdc00003",
-            "modified" : [ 2016, 6, 21, 11, 17, 12 ],
+            "id" : "<id>",
+            "modified" : <date>,
             "modifiedBy" : {},
             "codeValue" : "4"
           },
@@ -123,27 +76,17 @@
             "minimum" : "1",
             "maximum" : "1"
           },
-          "classificationLevel" : null,
-          "conceptReference" : null,
           "hierarchyLevel" : "ENTITY",
           "categoryType" : "CATEGORY"
         }, {
-          "id" : "a9fe6c58-556d-15a0-8155-6daee70a0002",
-          "modified" : [ 2016, 6, 20, 14, 0, 26, 890000000 ],
+          "id" : "<id>",
+          "modified" : <date>,
           "modifiedBy" : {},
           "agency" : { },
           "name" : "TRET",
-          "basedOnObject" : null,
-          "version" : {
-            "major" : 1,
-            "minor" : 0,
-            "versionLabel" : ""
-          },
-          "changeKind" : "CREATED",
-          "changeComment" : null,
           "code" : {
-            "id" : "a9fe6c58-5572-18d2-8155-723fcdc00004",
-            "modified" : [ 2016, 6, 21, 11, 17, 12 ],
+            "id" : "<id>",
+            "modified" : <date>,
             "modifiedBy" : {},
             "codeValue" : "5"
           },
@@ -155,7 +98,6 @@
             "maximum" : "1"
           },
           "classificationLevel" : null,
-          "conceptReference" : null,
           "hierarchyLevel" : "ENTITY",
           "categoryType" : "CATEGORY"
         } ],
@@ -166,7 +108,6 @@
           "maximum" : "5"
         },
         "classificationLevel" : "Interval",
-        "conceptReference" : null,
         "hierarchyLevel" : "GROUP_ENTITY",
         "categoryType" : "SCALE"
       },
