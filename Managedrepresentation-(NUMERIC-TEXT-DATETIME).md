@@ -36,3 +36,15 @@ DateTime representation
       "hierarchyLevel" : "ENTITY",
       "categoryType" : "DATETIME"
     }
+
+
+    {
+      "name" : "HH:MM:SS",
+      "label" : "Time of day",
+      "inputLimit" : {
+        "minimum" : "00:00:00",
+        "maximum" : "23:59:59"
+      },
+      "hierarchyLevel" : "ENTITY",
+      "categoryType" : "DATETIME"
+}
