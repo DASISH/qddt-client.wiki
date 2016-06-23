@@ -12,11 +12,6 @@
           "categoryType" : "CATEGORY"
         }, {
           "children" : [ ],
-          "label" : "to",
-          "hierarchyLevel" : "ENTITY",
-          "categoryType" : "CATEGORY"
-        }, {
-          "children" : [ ],
           "label" : "Tre",
           "hierarchyLevel" : "ENTITY",
           "categoryType" : "CATEGORY"
