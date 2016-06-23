@@ -3,7 +3,7 @@
       "description" : "test",
       "managedRepresentation" : {
         "name" : "SCALE 5",
-_        "code" : {},_
+        "code" : {},
         "children" : [ {
           "name" : "EN",
           "code" : {
@@ -12,7 +12,7 @@ _        "code" : {},_
           "children" : [ ],
           "label" : "en",
           "description" : "en",
-_          "inputLimit" : {_
+          _"inputLimit" : {_
             _"minimum" : "1",_
             _"maximum" : "1"_
           _},_
@@ -26,7 +26,7 @@ _          "inputLimit" : {_
           "children" : [ ],
           "label" : "to",
           "description" : "to",
-_          "inputLimit" : {_
+          -"inputLimit" : {_
             _"minimum" : "1",_
             _"maximum" : "1"_
           _},_
@@ -40,7 +40,7 @@ _          "inputLimit" : {_
           "children" : [ ],
           "label" : "to",
           "description" : "to",
-_          "inputLimit" : {_
+          _"inputLimit" : {_
             _"minimum" : "1",_
             _"maximum" : "1"_
           _},_
@@ -54,7 +54,7 @@ _          "inputLimit" : {_
           "children" : [ ],
           "label" : "tret",
           "description" : "ter",
-_          "inputLimit" : {_
+          _"inputLimit" : {_
             _"minimum" : "1",_
             _"maximum" : "1"_
           _},_
