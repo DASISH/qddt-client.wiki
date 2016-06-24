@@ -35,10 +35,10 @@ QuestionItem is a wrapper of question, responsedomain and their versions.
 updating/creating a questionitem should be done by modifying the parent Concept.
 
     "concept":{
-        "id":<id>
+        "id": "<id>"
         "questionItem":{
-                "responseDomain":{"id":"a9fe6c58-5572-18d2-8155-723fcdbf0000"}
-                "question":{"id":"a9fe6c58-53ea-1875-8153-ea78ddcb0000"}
+                "responseDomain":{"id":"<id>"}
+                "question":{"id":"<id>"}
         }
     }
 
