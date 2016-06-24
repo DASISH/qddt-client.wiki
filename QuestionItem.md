@@ -36,9 +36,11 @@ updating/creating a questionitem should be done by modifying the parent Concept.
 
     "concept":{
         "id": "<id>"
-        "questionItem":{
+        "questionItems" [
+            "questionItem":{
                 "responseDomain":{"id":"<id>"}
                 "question":{"id":"<id>"}
-        }
+                }
+        ]
     }
 
