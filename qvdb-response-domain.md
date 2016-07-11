@@ -1,22 +1,172 @@
-CodeDomain |||| QDDT priority 1 | QDDT priority 2 | Comment
---- | --- | --- | --- | --- | --- | ---
-d:CodeDomain | | ||v||Inline in DDI as CodeDomain references a maintainable structure (codelist).
- |r:RecommendedDataType|||?||Is this needed in the context of PAPI/CAPI questionnaires?
- |r:GenericOutputFormat|||v||
- |r:CodeListReference|||v||
- ||r:URN|xs:string|||
- ||r:Agency|xs:string maxLength: 253 minLength: 1|||
- ||r:ID|xs:string|||
- ||r:Version|xs:string|||
- ||r:UserID|xs:string|||
- ||r:TypeOfObject|xs:string|||
- |r:CodeSubsetInformation|||||
- ||r:IncludedLevel||||
- ||r:IncludedCode||||
- |r:label|||v||
- |r:Description|||?||Do we need this?
- |r:ContentDateOffset||||?|Do we need this?
- |r:ResponseCardinality|||v||
+<table>
+  <thead>
+      <tr>
+        <th><sub>CodeDomain</sub></th>
+        <th><sub></sub></th>
+        <th><sub></sub></th>
+        <th><sub></sub></th>
+        <th><sub>QDDT priority 1</sub></th>
+        <th><sub>QDDT priority 2</sub></th>
+        <th><sub>Comment</sub></th>
+      </tr>
+  </thead>
+ <tbody>
+   <tr>
+     <td><sub>d:CodeDomain</sub></td>
+     <td><sub></sub></td>
+     <td><sub></sub></td>
+     <td><sub></sub></td>
+     <td><sub>v</sub></td>
+     <td><sub></sub></td>|
+     <td><sub>Inline in DDI as CodeDomain references a maintainable structure (codelist).</sub></td>
+  </tr>
+  <tr>
+     <td><sub></sub></td>
+     <td><sub>r:RecommendedDataType</sub></td>
+     <td><sub></sub></td>
+     <td><sub></sub></td>
+     <td><sub>?</sub></td>
+     <td><sub></sub></td>|
+     <td><sub>Is this needed in the context of PAPI/CAPI questionnaires?</sub></td>
+  </tr>
+  <tr>
+     <td><sub></sub></td>
+     <td><sub>r:GenericOutputFormat</sub></td>
+     <td><sub></sub></td>
+     <td><sub></sub></td>
+     <td><sub>v</sub></td>
+     <td><sub></sub></td>|
+     <td><sub></sub></td>
+  </tr>
+  <tr>
+     <td><sub></sub></td>
+     <td><sub>r:CodeListReference</sub></td>
+     <td><sub></sub></td>
+     <td><sub></sub></td>
+     <td><sub>v</sub></td>
+     <td><sub></sub></td>|
+     <td><sub></sub></td>
+  </tr>
+  <tr>
+     <td><sub></sub></td>
+    <td><sub></sub></td>
+     <td><sub>r:URN</sub></td>
+     <td><sub>xs:string</sub></td>
+     <td><sub></sub></td>
+     <td><sub></sub></td>|
+     <td><sub></sub></td>
+  </tr>
+  <tr>
+     <td><sub></sub></td>
+     <td><sub></sub></td>
+     <td><sub>r:Agency</sub></td>
+     <td><sub>xs:string maxLength: 253 minLength: 1</sub></td>
+     <td><sub></sub></td>
+     <td><sub></sub></td>|
+     <td><sub></sub></td>
+  </tr>
+  <tr>
+     <td><sub></sub></td>
+     <td><sub></sub></td>
+     <td><sub>r:ID</sub></td>
+     <td><sub>xs:string</sub></td>
+     <td><sub></sub></td>
+     <td><sub></sub></td>
+     <td><sub></sub></td>|
+     <td><sub></sub></td>
+  </tr>
+  <tr>
+     <td><sub></sub></td>
+     <td><sub></sub></td>
+     <td><sub>r:Version</sub></td>
+     <td><sub>xs:string</sub></td>
+     <td><sub></sub></td>
+     <td><sub></sub></td>|
+     <td><sub></sub></td>
+  </tr>
+  <tr>
+     <td><sub></sub></td>
+     <td><sub></sub></td>
+     <td><sub>r:UserID</sub></td>
+     <td><sub>xs:string</sub></td>
+     <td><sub></sub></td>
+     <td><sub></sub></td>|
+     <td><sub></sub></td>
+  </tr>
+  <tr>
+     <td><sub></sub></td>
+     <td><sub></sub></td>
+     <td><sub>r:TypeOfObject</sub></td>
+     <td><sub>xs:string</sub></td>
+     <td><sub></sub></td>
+     <td><sub></sub></td>|
+     <td><sub></sub></td>
+  </tr>
+  <tr>
+     <td><sub></sub></td>
+     <td><sub>r:CodeSubsetInformation</sub></td>
+     <td><sub></sub></td>
+     <td><sub></sub></td>
+     <td><sub></sub></td>
+     <td><sub></sub></td>|
+     <td><sub></sub></td>
+  </tr>
+  <tr>
+     <td><sub></sub></td>
+     <td><sub></sub></td>
+     <td><sub>r:IncludedLevel</sub></td>
+     <td><sub></sub></td>
+     <td><sub></sub></td>
+     <td><sub></sub></td>|
+     <td><sub></sub></td>
+  </tr>
+  <tr>
+     <td><sub></sub></td>
+     <td><sub></sub></td>
+     <td><sub>r:IncludedCode</sub></td>
+     <td><sub></sub></td>
+     <td><sub></sub></td>
+     <td><sub></sub></td>|
+     <td><sub></sub></td>
+  </tr>
+  <tr>
+     <td><sub></sub></td>
+     <td><sub>r:label</sub></td>
+     <td><sub></sub></td>
+     <td><sub></sub></td>
+     <td><sub>v</sub></td>
+     <td><sub></sub></td>|
+     <td><sub></sub></td>
+  </tr>
+  <tr>
+     <td><sub></sub></td>
+     <td><sub>r:Description</sub></td>
+     <td><sub></sub></td>
+     <td><sub></sub></td>
+     <td><sub>?</sub></td>
+     <td><sub></sub></td>|
+     <td><sub>Do we need this?</sub></td>
+  </tr>
+  <tr>
+     <td><sub></sub></td>
+     <td><sub>r:ContentDateOffset</sub></td>
+     <td><sub></sub></td>
+     <td><sub></sub></td>
+     <td><sub></sub></td>
+     <td><sub>?</sub></td>|
+     <td><sub>Do we need this?</sub></td>
+  </tr>
+ <tr>
+     <td><sub></sub></td>
+     <td><sub>r:ResponseCardinality</sub></td>
+     <td><sub></sub></td>
+     <td><sub></sub></td>
+     <td><sub>v</sub></td>
+     <td><sub></sub></td>|
+     <td><sub></sub></td>
+  </tr>
+ </tbody>
+</table>
 
 CategoryDomain |||| QDDT priority 1 | QDDT priority 2 | Comment
 --- | --- | --- | --- | --- | --- | ---
