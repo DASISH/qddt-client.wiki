@@ -4,3 +4,5 @@ Here is a link to the [api ref](https://docs.google.com/spreadsheets/d/1VoHg9Xje
 
 
 [Materialize design CSS](http://materializecss.com/)
+
+[QVDB core domain model](https://github.com/DASISH/qddt-client/wiki/QVDB-core-domain-model)
