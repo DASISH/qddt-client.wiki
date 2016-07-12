@@ -20,7 +20,7 @@
       <td><sub></sub></td>
       <td><sub></sub></td>
       <td><sub>v</sub></td>
-      <td><sub></sub></td>|
+      <td><sub></sub></td>
       <td><sub>Inline in DDI as CodeDomain references a maintainable structure (codelist).</sub></td>
     </tr>
     <tr>
@@ -29,7 +29,7 @@
       <td><sub></sub></td>
       <td><sub></sub></td>
       <td><sub>?</sub></td>
-      <td><sub></sub></td>|
+      <td><sub></sub></td>
       <td><sub>Is this needed in the context of PAPI/CAPI questionnaires?</sub></td>
     </tr>
     <tr>
@@ -38,7 +38,7 @@
       <td><sub></sub></td>
       <td><sub></sub></td>
       <td><sub>v</sub></td>
-      <td><sub></sub></td>|
+      <td><sub></sub></td>
       <td><sub></sub></td>
     </tr>
     <tr>
@@ -47,7 +47,7 @@
       <td><sub></sub></td>
       <td><sub></sub></td>
       <td><sub>v</sub></td>
-      <td><sub></sub></td>|
+      <td><sub></sub></td>
       <td><sub></sub></td>
     </tr>
     <tr>
@@ -56,7 +56,7 @@
       <td><sub>r:URN</sub></td>
       <td><sub>xs:string</sub></td>
       <td><sub></sub></td>
-      <td><sub></sub></td>|
+      <td><sub></sub></td>
       <td><sub></sub></td>
     </tr>
     <tr>
@@ -65,7 +65,7 @@
       <td><sub>r:Agency</sub></td>
       <td><sub>xs:string maxLength: 253 minLength: 1</sub></td>
       <td><sub></sub></td>
-      <td><sub></sub></td>|
+      <td><sub></sub></td>
       <td><sub></sub></td>
     </tr>
     <tr>
@@ -75,7 +75,7 @@
       <td><sub>xs:string</sub></td>
       <td><sub></sub></td>
       <td><sub></sub></td>
-      <td><sub></sub></td>|
+      <td><sub></sub></td>
       <td><sub></sub></td>
     </tr>
     <tr>
@@ -84,7 +84,7 @@
       <td><sub>r:Version</sub></td>
       <td><sub>xs:string</sub></td>
       <td><sub></sub></td>
-      <td><sub></sub></td>|
+      <td><sub></sub></td>
       <td><sub></sub></td>
     </tr>
     <tr>
@@ -93,7 +93,7 @@
       <td><sub>r:UserID</sub></td>
       <td><sub>xs:string</sub></td>
       <td><sub></sub></td>
-      <td><sub></sub></td>|
+      <td><sub></sub></td>
       <td><sub></sub></td>
     </tr>
     <tr>
@@ -102,7 +102,7 @@
       <td><sub>r:TypeOfObject</sub></td>
       <td><sub>xs:string</sub></td>
       <td><sub></sub></td>
-      <td><sub></sub></td>|
+      <td><sub></sub></td>
       <td><sub></sub></td>
     </tr>
     <tr>
@@ -111,7 +111,7 @@
       <td><sub></sub></td>
       <td><sub></sub></td>
       <td><sub></sub></td>
-      <td><sub></sub></td>|
+      <td><sub></sub></td>
       <td><sub></sub></td>
     </tr>
     <tr>
@@ -120,7 +120,7 @@
       <td><sub>r:IncludedLevel</sub></td>
       <td><sub></sub></td>
       <td><sub></sub></td>
-      <td><sub></sub></td>|
+      <td><sub></sub></td>
       <td><sub></sub></td>
     </tr>
     <tr>
@@ -129,7 +129,7 @@
       <td><sub>r:IncludedCode</sub></td>
       <td><sub></sub></td>
       <td><sub></sub></td>
-      <td><sub></sub></td>|
+      <td><sub></sub></td>
       <td><sub></sub></td>
     </tr>
     <tr>
@@ -138,7 +138,7 @@
       <td><sub></sub></td>
       <td><sub></sub></td>
       <td><sub>v</sub></td>
-      <td><sub></sub></td>|
+      <td><sub></sub></td>
       <td><sub></sub></td>
     </tr>
     <tr>
@@ -147,7 +147,7 @@
       <td><sub></sub></td>
       <td><sub></sub></td>
       <td><sub>?</sub></td>
-      <td><sub></sub></td>|
+      <td><sub></sub></td>
       <td><sub>Do we need this?</sub></td>
     </tr>
     <tr>
@@ -156,7 +156,7 @@
       <td><sub></sub></td>
       <td><sub></sub></td>
       <td><sub></sub></td>
-      <td><sub>?</sub></td>|
+      <td><sub>?</sub></td>
       <td><sub>Do we need this?</sub></td>
     </tr>
     <tr>
@@ -165,7 +165,7 @@
       <td><sub></sub></td>
       <td><sub></sub></td>
       <td><sub>v</sub></td>
-      <td><sub></sub></td>|
+      <td><sub></sub></td>
       <td><sub></sub></td>
     </tr>
   </tbody>
@@ -190,7 +190,7 @@
       <td><sub></sub></td>
       <td><sub></sub></td>
       <td><sub>v</sub></td>
-      <td><sub></sub></td>|
+      <td><sub></sub></td>
       <td><sub>Inline in DDI as CategoryDomain references a maintainable structure (CategoryScheme).</sub></td>
     </tr>
     <tr>
@@ -199,7 +199,7 @@
       <td><sub></sub></td>
       <td><sub></sub></td>
       <td><sub>?</sub></td>
-      <td><sub></sub></td>|
+      <td><sub></sub></td>
       <td><sub>Is this needed in the context of PAPI/CAPI questionnaires?</sub></td>
     </tr>
     <tr>
@@ -208,7 +208,7 @@
       <td><sub></sub></td>
       <td><sub></sub></td>
       <td><sub>v</sub></td>
-      <td><sub></sub></td>|
+      <td><sub></sub></td>
       <td><sub></sub></td>
     </tr>
     <tr>
@@ -217,7 +217,7 @@
       <td><sub></sub></td>
       <td><sub></sub></td>
       <td><sub>v</sub></td>
-      <td><sub></sub></td>|
+      <td><sub></sub></td>
       <td><sub></sub></td>
     </tr>
     <tr>
@@ -226,7 +226,7 @@
       <td><sub></sub></td>
       <td><sub></sub></td>
       <td><sub></sub></td>
-      <td><sub>?</sub></td>|
+      <td><sub>?</sub></td>
       <td><sub>Do we need this?</sub></td>
     </tr>
     <tr>
@@ -235,7 +235,7 @@
       <td><sub></sub></td>
       <td><sub></sub></td>
       <td><sub>?</sub></td>
-      <td><sub></sub></td>|
+      <td><sub></sub></td>
       <td><sub>Do we need this?</sub></td>
     </tr>
     <tr>
@@ -244,7 +244,7 @@
       <td><sub></sub></td>
       <td><sub></sub></td>
       <td><sub>v</sub></td>
-      <td><sub></sub></td>|
+      <td><sub></sub></td>
       <td><sub></sub></td>
     </tr>
     <tr>
@@ -253,7 +253,7 @@
       <td><sub></sub></td>
       <td><sub></sub></td>
       <td><sub>v</sub></td>
-      <td><sub></sub></td>|
+      <td><sub></sub></td>
       <td><sub></sub></td>
     </tr>
   </tbody>
@@ -278,7 +278,7 @@
       <td><sub></sub></td>
       <td><sub></sub></td>
       <td><sub></sub></td>
-      <td><sub></sub></td>|
+      <td><sub></sub></td>
       <td><sub>ResponseDomainReference TypeofObject should be set to ManagedDateTimeRepresentation</sub></td>
     </tr>
     <tr>
@@ -287,7 +287,7 @@
       <td><sub></sub></td>
       <td><sub>xs:string</sub></td>
       <td><sub>v</sub></td>
-      <td><sub></sub></td>|
+      <td><sub></sub></td>
       <td><sub></sub></td>
     </tr>
     <tr>
@@ -296,7 +296,7 @@
       <td><sub></sub></td>
       <td><sub>xs:string maxLength: 253 minLength: 1</sub></td>
       <td><sub>v</sub></td>
-      <td><sub></sub></td>|
+      <td><sub></sub></td>
       <td><sub></sub></td>
     </tr>
     <tr>
@@ -305,7 +305,7 @@
       <td><sub></sub></td>
       <td><sub>xs:string</sub></td>
       <td><sub>v</sub></td>
-      <td><sub></sub></td>|
+      <td><sub></sub></td>
       <td><sub></sub></td>
     </tr>
     <tr>
@@ -314,7 +314,7 @@
       <td><sub></sub></td>
       <td><sub>xs:string</sub></td>
       <td><sub>v</sub></td>
-      <td><sub></sub></td>|
+      <td><sub></sub></td>
       <td><sub></sub></td>
     </tr>
     <tr>
@@ -323,7 +323,7 @@
       <td><sub></sub></td>
       <td><sub>enumeration of xs:string</sub></td>
       <td><sub>v</sub></td>
-      <td><sub></sub></td>|
+      <td><sub></sub></td>
       <td><sub>Required in DDI. Object set to ManagedDatetimeRepresentation</sub></td>
     </tr>
     <tr>
@@ -332,7 +332,7 @@
       <td><sub></sub></td>
       <td><sub></sub></td>
       <td><sub>v</sub></td>
-      <td><sub></sub></td>|
+      <td><sub></sub></td>
       <td><sub></sub></td>
     </tr>
     <tr>
@@ -341,7 +341,7 @@
       <td><sub></sub></td>
       <td><sub></sub></td>
       <td><sub>?</sub></td>
-      <td><sub></sub></td>|
+      <td><sub></sub></td>
       <td><sub>Do we need this?</sub></td>
     </tr>
     <tr>
@@ -350,7 +350,7 @@
       <td><sub></sub></td>
       <td><sub></sub></td>
       <td><sub>v</sub></td>
-      <td><sub></sub></td>|
+      <td><sub></sub></td>
       <td><sub></sub></td>
     </tr>
     <tr>
@@ -359,7 +359,7 @@
       <td><sub></sub></td>
       <td><sub></sub></td>
       <td><sub></sub></td>
-      <td><sub>?</sub></td>|
+      <td><sub>?</sub></td>
       <td><sub>Do we need this?</sub></td>
     </tr>
     <tr>
@@ -368,7 +368,7 @@
       <td><sub></sub></td>
       <td><sub></sub></td>
       <td><sub></sub></td>
-      <td><sub></sub></td>|
+      <td><sub></sub></td>
       <td><sub></sub></td>
     </tr>
     <tr>
@@ -377,7 +377,7 @@
       <td><sub></sub></td>
       <td><sub>xs:string maxLength: 253 minLength: 1</sub></td>
       <td><sub>v</sub></td>
-      <td><sub></sub></td>|
+      <td><sub></sub></td>
       <td><sub></sub></td>
     </tr>
     <tr>
@@ -386,7 +386,7 @@
       <td><sub></sub></td>
       <td><sub>xs:string</sub></td>
       <td><sub>v</sub></td>
-      <td><sub></sub></td>|
+      <td><sub></sub></td>
       <td><sub></sub></td>
     </tr>
     <tr>
@@ -395,7 +395,7 @@
       <td><sub></sub></td>
       <td><sub>xs:string</sub></td>
       <td><sub>v</sub></td>
-      <td><sub></sub></td>|
+      <td><sub></sub></td>
       <td><sub></sub></td>
     </tr>
     <tr>
@@ -404,7 +404,7 @@
       <td><sub></sub></td>
       <td><sub>xs:string</sub></td>
       <td><sub>v</sub></td>
-      <td><sub></sub></td>|
+      <td><sub></sub></td>
       <td><sub></sub></td>
     </tr>
     <tr>
@@ -413,7 +413,7 @@
       <td><sub></sub></td>
       <td><sub>xs:string</sub></td>
       <td><sub>v</sub></td>
-      <td><sub></sub></td>|
+      <td><sub></sub></td>
       <td><sub></sub></td>
     </tr>
     <tr>
@@ -422,7 +422,7 @@
       <td><sub></sub></td>
       <td><sub></sub></td>
       <td><sub>v</sub></td>
-      <td><sub></sub></td>|
+      <td><sub></sub></td>
       <td><sub>Controlled vocabulary for publication status</sub></td>
     </tr>
     <tr>
@@ -431,7 +431,7 @@
       <td><sub>r:AttributeKey</sub></td>
       <td><sub>xs:string</sub></td>
       <td><sub></sub></td>
-      <td><sub></sub></td>|
+      <td><sub></sub></td>
       <td><sub></sub></td>
     </tr>
     <tr>
@@ -440,7 +440,7 @@
       <td><sub>r:AttributeValue</sub></td>
       <td><sub>xs:string</sub></td>
       <td><sub></sub></td>
-      <td><sub></sub></td>|
+      <td><sub></sub></td>
       <td><sub></sub></td>
     </tr>
     <tr>
@@ -449,7 +449,7 @@
       <td><sub></sub></td>
       <td><sub></sub></td>
       <td><sub>v</sub></td>
-      <td><sub></sub></td>|
+      <td><sub></sub></td>
       <td><sub></sub></td>
     </tr>
     <tr>
@@ -458,7 +458,7 @@
       <td><sub>r:BasedOnReference</sub></td>
       <td><sub></sub></td>
       <td><sub></sub></td>
-      <td><sub></sub></td>|
+      <td><sub></sub></td>
       <td><sub></sub></td>
     </tr>
     <tr>
@@ -467,7 +467,7 @@
       <td><sub>r:BasedOnRationaleDescription</sub></td>
       <td><sub>string+</sub></td>
       <td><sub></sub></td>
-      <td><sub></sub></td>|
+      <td><sub></sub></td>
       <td><sub></sub></td>
     </tr>
     <tr>
@@ -476,7 +476,7 @@
       <td><sub>r:BasedOnRationaleCode</sub></td>
       <td><sub>xs:string</sub></td>
       <td><sub></sub></td>
-      <td><sub></sub></td>|
+      <td><sub></sub></td>
       <td><sub></sub></td>
     </tr>
     <tr>
@@ -485,7 +485,7 @@
       <td><sub>string+</sub></td>
       <td><sub>xs:string</sub></td>
       <td><sub>v</sub></td>
-      <td><sub></sub></td>|
+      <td><sub></sub></td>
       <td><sub></sub></td>
     </tr>
     <tr>
@@ -494,7 +494,7 @@
       <td><sub></sub></td>
       <td><sub></sub></td>
       <td><sub>v</sub></td>
-      <td><sub></sub></td>|
+      <td><sub></sub></td>
       <td><sub></sub></td>
     </tr>
     <tr>
@@ -503,7 +503,7 @@
       <td><sub></sub></td>
       <td><sub></sub></td>
       <td><sub>v</sub></td>
-      <td><sub></sub></td>|
+      <td><sub></sub></td>
       <td><sub></sub></td>
     </tr>
     <tr>
@@ -512,7 +512,7 @@
       <td><sub></sub></td>
       <td><sub></sub></td>
       <td><sub>?</sub></td>
-      <td><sub></sub></td>|
+      <td><sub></sub></td>
       <td><sub>Is this needed in the context of PAPI/CAPI questionnaires?</sub></td>
     </tr>
     <tr>
@@ -521,7 +521,7 @@
       <td><sub></sub></td>
       <td><sub></sub></td>
       <td><sub>v</sub></td>
-      <td><sub></sub></td>|
+      <td><sub></sub></td>
       <td><sub></sub></td>
     </tr>
     <tr>
@@ -530,7 +530,7 @@
       <td><sub></sub></td>
       <td><sub></sub></td>
       <td><sub>v</sub></td>
-      <td><sub></sub></td>|
+      <td><sub></sub></td>
       <td><sub></sub></td>
     </tr>
     <tr>
@@ -539,7 +539,7 @@
       <td><sub></sub></td>
       <td><sub></sub></td>
       <td><sub>v</sub></td>
-      <td><sub></sub></td>|
+      <td><sub></sub></td>
       <td><sub></sub></td>
     </tr>
   </tbody>
@@ -564,7 +564,7 @@
       <td><sub></sub></td>
       <td><sub></sub></td>
       <td><sub>v</sub></td>
-      <td><sub></sub></td>|
+      <td><sub></sub></td>
       <td><sub>ResponseDomainReference (see DateTimeDomainReference above). Type of object should be set to MangagedNumericRepresentation</sub></td>
     </tr>
     <tr>
@@ -573,7 +573,7 @@
       <td><sub></sub></td>
       <td><sub></sub></td>
       <td><sub>v</sub></td>
-      <td><sub></sub></td>|
+      <td><sub></sub></td>
       <td><sub></sub></td>
     </tr>
     <tr>
@@ -582,7 +582,7 @@
       <td><sub></sub></td>
       <td><sub>xs:string</sub></td>
       <td><sub>v</sub></td>
-      <td><sub></sub></td>|
+      <td><sub></sub></td>
       <td><sub></sub></td>
     </tr>
     <tr>
@@ -591,7 +591,7 @@
       <td><sub></sub></td>
       <td><sub>xs:string maxLength: 253 minLength: 1</sub></td>
       <td><sub>v</sub></td>
-      <td><sub></sub></td>|
+      <td><sub></sub></td>
       <td><sub></sub></td>
     </tr>
     <tr>
@@ -600,7 +600,7 @@
       <td><sub></sub></td>
       <td><sub>xs:string</sub></td>
       <td><sub>v</sub></td>
-      <td><sub></sub></td>|
+      <td><sub></sub></td>
       <td><sub></sub></td>
     </tr>
     <tr>
@@ -609,7 +609,7 @@
       <td><sub></sub></td>
       <td><sub>xs:string</sub></td>
       <td><sub>v</sub></td>
-      <td><sub></sub></td>|
+      <td><sub></sub></td>
       <td><sub></sub></td>
     </tr>
     <tr>
@@ -618,7 +618,7 @@
       <td><sub></sub></td>
       <td><sub>xs:string</sub></td>
       <td><sub>v</sub></td>
-      <td><sub></sub></td>|
+      <td><sub></sub></td>
       <td><sub></sub></td>
     </tr>
     <tr>
@@ -627,7 +627,7 @@
       <td><sub></sub></td>
       <td><sub></sub></td>
       <td><sub>v</sub></td>
-      <td><sub></sub></td>|
+      <td><sub></sub></td>
       <td><sub>Controlled vocabulary for publication status</sub></td>
     </tr>
     <tr>
@@ -636,7 +636,7 @@
       <td><sub>r:AttributeKey</sub></td>
       <td><sub>xs:string</sub></td>
       <td><sub></sub></td>
-      <td><sub></sub></td>|
+      <td><sub></sub></td>
       <td><sub></sub></td>
     </tr>
     <tr>
@@ -645,7 +645,7 @@
       <td><sub>r:AttributeValue</sub></td>
       <td><sub>xs:string</sub></td>
       <td><sub></sub></td>
-      <td><sub></sub></td>|
+      <td><sub></sub></td>
       <td><sub></sub></td>
     </tr>
     <tr>
@@ -654,7 +654,7 @@
       <td><sub></sub></td>
       <td><sub></sub></td>
       <td><sub>v</sub></td>
-      <td><sub></sub></td>|
+      <td><sub></sub></td>
       <td><sub></sub></td>
     </tr>
     <tr>
@@ -663,7 +663,7 @@
       <td><sub></sub></td>
       <td><sub></sub></td>
       <td><sub>v</sub></td>
-      <td><sub></sub></td>|
+      <td><sub></sub></td>
       <td><sub></sub></td>
     </tr>
     <tr>
@@ -672,7 +672,7 @@
       <td><sub></sub></td>
       <td><sub>string+</sub></td>
       <td><sub></sub></td>
-      <td><sub></sub></td>|
+      <td><sub></sub></td>
       <td><sub></sub></td>
     </tr>
     <tr>
@@ -681,7 +681,7 @@
       <td><sub></sub></td>
       <td><sub>xs:string</sub></td>
       <td><sub></sub></td>
-      <td><sub></sub></td>|
+      <td><sub></sub></td>
       <td><sub></sub></td>
     </tr>
     <tr>
@@ -690,7 +690,7 @@
       <td><sub></sub></td>
       <td><sub></sub></td>
       <td><sub>v</sub></td>
-      <td><sub></sub></td>|
+      <td><sub></sub></td>
       <td><sub></sub></td>
     </tr>
     <tr>
@@ -699,7 +699,7 @@
       <td><sub>r:BasedOnReference</sub></td>
       <td><sub></sub></td>
       <td><sub></sub></td>
-      <td><sub></sub></td>|
+      <td><sub></sub></td>
       <td><sub></sub></td>
     </tr>
     <tr>
@@ -708,7 +708,7 @@
       <td><sub>r:BasedOnRationaleDescription</sub></td>
       <td><sub>string+</sub></td>
       <td><sub></sub></td>
-      <td><sub></sub></td>|
+      <td><sub></sub></td>
       <td><sub></sub></td>
     </tr>
     <tr>
@@ -717,7 +717,7 @@
       <td><sub>r:BasedOnRationaleCode</sub></td>
       <td><sub>xs:string</sub></td>
       <td><sub></sub></td>
-      <td><sub></sub></td>|
+      <td><sub></sub></td>
       <td><sub></sub></td>
     </tr>
     <tr>
@@ -726,7 +726,7 @@
       <td><sub>string+</sub></td>
       <td><sub>xs:string</sub></td>
       <td><sub>v</sub></td>
-      <td><sub></sub></td>|
+      <td><sub></sub></td>
       <td><sub></sub></td>
     </tr>
     <tr>
@@ -735,7 +735,7 @@
       <td><sub></sub></td>
       <td><sub></sub></td>
       <td><sub>v</sub></td>
-      <td><sub></sub></td>|
+      <td><sub></sub></td>
       <td><sub></sub></td>
     </tr>
     <tr>
@@ -744,7 +744,7 @@
       <td><sub></sub></td>
       <td><sub></sub></td>
       <td><sub>v</sub></td>
-      <td><sub></sub></td>|
+      <td><sub></sub></td>
       <td><sub></sub></td>
     </tr>
     <tr>
@@ -753,7 +753,7 @@
       <td><sub></sub></td>
       <td><sub></sub></td>
       <td><sub>?</sub></td>
-      <td><sub></sub></td>|
+      <td><sub></sub></td>
       <td><sub>Is this needed in the context of PAPI/CAPI questionnaires?</sub></td>
     </tr>
     <tr>
@@ -762,7 +762,7 @@
       <td><sub></sub></td>
       <td><sub></sub></td>
       <td><sub>v</sub></td>
-      <td><sub></sub></td>|
+      <td><sub></sub></td>
       <td><sub></sub></td>
     </tr>
     <tr>
@@ -771,7 +771,7 @@
       <td><sub></sub></td>
       <td><sub></sub></td>
       <td><sub>v</sub></td>
-      <td><sub></sub></td>|
+      <td><sub></sub></td>
       <td><sub></sub></td>
     </tr>
     <tr>
@@ -780,7 +780,7 @@
       <td><sub>r:High</sub></td>
       <td><sub>xs:decimal</sub></td>
       <td><sub></sub></td>
-      <td><sub></sub></td>|
+      <td><sub></sub></td>
       <td><sub></sub></td>
     </tr>
     <tr>
@@ -789,7 +789,7 @@
       <td><sub>r:Low</sub></td>
       <td><sub>xs:decimal</sub></td>
       <td><sub></sub></td>
-      <td><sub></sub></td>|
+      <td><sub></sub></td>
       <td><sub></sub></td>
     </tr>
     <tr>
@@ -798,7 +798,7 @@
       <td><sub>xs:string</sub></td>
       <td><sub></sub></td>
       <td><sub>v</sub></td>
-      <td><sub></sub></td>|
+      <td><sub></sub></td>
       <td><sub>Controlled vocabulary recommended</sub></td>
     </tr>
   </tbody>
@@ -822,7 +822,7 @@
       <td><sub></sub></td>
       <td><sub></sub></td>
       <td><sub>v</sub></td>
-      <td><sub></sub></td>|
+      <td><sub></sub></td>
       <td><sub>ResponseDomainReference (see DateTimeDomainReference above). Type of object should be set to MangagedScaleRepresentation</sub></td>
     </tr>
     <tr>
@@ -831,7 +831,7 @@
       <td><sub></sub></td>
       <td><sub></sub></td>
       <td><sub></sub></td>
-      <td><sub></sub></td>|
+      <td><sub></sub></td>
       <td><sub></sub></td>
     </tr>
     <tr>
@@ -840,7 +840,7 @@
       <td><sub></sub></td>
       <td><sub>xs:string</sub></td>
       <td><sub>v</sub></td>
-      <td><sub></sub></td>|
+      <td><sub></sub></td>
       <td><sub></sub></td>
     </tr>
     <tr>
@@ -849,7 +849,7 @@
       <td><sub></sub></td>
       <td><sub>xs:string maxLength: 253 minLength: 1</sub></td>
       <td><sub>v</sub></td>
-      <td><sub></sub></td>|
+      <td><sub></sub></td>
       <td><sub></sub></td>
     </tr>
     <tr>
@@ -858,7 +858,7 @@
       <td><sub></sub></td>
       <td><sub>xs:string</sub></td>
       <td><sub>v</sub></td>
-      <td><sub></sub></td>|
+      <td><sub></sub></td>
       <td><sub></sub></td>
     </tr>
     <tr>
@@ -867,7 +867,7 @@
       <td><sub></sub></td>
       <td><sub>xs:string</sub></td>
       <td><sub>v</sub></td>
-      <td><sub></sub></td>|
+      <td><sub></sub></td>
       <td><sub></sub></td>
     </tr>
     <tr>
@@ -876,7 +876,7 @@
       <td><sub></sub></td>
       <td><sub>xs:string</sub></td>
       <td><sub>v</sub></td>
-      <td><sub></sub></td>|
+      <td><sub></sub></td>
       <td><sub></sub></td>
     </tr>
     <tr>
@@ -885,7 +885,7 @@
       <td><sub></sub></td>
       <td><sub></sub></td>
       <td><sub>v</sub></td>
-      <td><sub></sub></td>|
+      <td><sub></sub></td>
       <td><sub>Controlled vocabulary for publication status</sub></td>
     </tr>
     <tr>
@@ -894,7 +894,7 @@
       <td><sub>r:AttributeKey</sub></td>
       <td><sub>xs:string</sub></td>
       <td><sub></sub></td>
-      <td><sub></sub></td>|
+      <td><sub></sub></td>
       <td><sub></sub></td>
     </tr>
     <tr>
@@ -903,7 +903,7 @@
       <td><sub>r:AttributeValue</sub></td>
       <td><sub>xs:string</sub></td>
       <td><sub></sub></td>
-      <td><sub></sub></td>|
+      <td><sub></sub></td>
       <td><sub></sub></td>
     </tr>
     <tr>
@@ -912,7 +912,7 @@
       <td><sub></sub></td>
       <td><sub></sub></td>
       <td><sub></sub></td>
-      <td><sub>v</sub></td>|
+      <td><sub>v</sub></td>
       <td><sub></sub></td>
     </tr>
     <tr>
@@ -921,7 +921,7 @@
       <td><sub></sub></td>
       <td><sub></sub></td>
       <td><sub>v</sub></td>
-      <td><sub></sub></td>|
+      <td><sub></sub></td>
       <td><sub></sub></td>
     </tr>
     <tr>
@@ -930,7 +930,7 @@
       <td><sub>r:RationaleDescription</sub></td>
       <td><sub>string+</sub></td>
       <td><sub></sub></td>
-      <td><sub></sub></td>|
+      <td><sub></sub></td>
       <td><sub></sub></td>
     </tr>
     <tr>
@@ -939,7 +939,7 @@
       <td><sub>r:RationaleCode</sub></td>
       <td><sub>xs:string</sub></td>
       <td><sub></sub></td>
-      <td><sub></sub></td>|
+      <td><sub></sub></td>
       <td><sub></sub></td>
     </tr>
     <tr>
@@ -948,7 +948,7 @@
       <td><sub>r:RationaleDescription</sub></td>
       <td><sub>string+</sub></td>
       <td><sub></sub></td>
-      <td><sub></sub></td>|
+      <td><sub></sub></td>
       <td><sub></sub></td>
     </tr>
     <tr>
@@ -957,7 +957,7 @@
       <td><sub>r:RationaleCode</sub></td>
       <td><sub>xs:string</sub></td>
       <td><sub></sub></td>
-      <td><sub></sub></td>|
+      <td><sub></sub></td>
       <td><sub></sub></td>
     </tr>
     <tr>
@@ -966,7 +966,7 @@
       <td><sub>r:BasedOnReference</sub></td>
       <td><sub></sub></td>
       <td><sub></sub></td>
-      <td><sub></sub></td>|
+      <td><sub></sub></td>
       <td><sub></sub></td>
     </tr>
     <tr>
@@ -975,7 +975,7 @@
       <td><sub>r:BasedOnRationaleDescription</sub></td>
       <td><sub>string+</sub></td>
       <td><sub></sub></td>
-      <td><sub></sub></td>|
+      <td><sub></sub></td>
       <td><sub></sub></td>
     </tr>
     <tr>
@@ -984,7 +984,7 @@
       <td><sub>r:BasedOnRationaleCode</sub></td>
       <td><sub>xs:string</sub></td>
       <td><sub></sub></td>
-      <td><sub></sub></td>|
+      <td><sub></sub></td>
       <td><sub></sub></td>
     </tr>
     <tr>
@@ -993,7 +993,7 @@
       <td><sub>string+</sub></td>
       <td><sub>xs:string</sub></td>
       <td><sub>v</sub></td>
-      <td><sub></sub></td>|
+      <td><sub></sub></td>
       <td><sub></sub></td>
     </tr>
     <tr>
@@ -1002,7 +1002,7 @@
       <td><sub></sub></td>
       <td><sub></sub></td>
       <td><sub>v</sub></td>
-      <td><sub></sub></td>|
+      <td><sub></sub></td>
       <td><sub></sub></td>
     </tr>
     <tr>
@@ -1011,7 +1011,7 @@
       <td><sub></sub></td>
       <td><sub></sub></td>
       <td><sub>v</sub></td>
-      <td><sub></sub></td>|
+      <td><sub></sub></td>
       <td><sub></sub></td>
     </tr>
     <tr>
@@ -1020,7 +1020,7 @@
       <td><sub></sub></td>
       <td><sub></sub></td>
       <td><sub></sub></td>
-      <td><sub>?</sub></td>|
+      <td><sub>?</sub></td>
       <td><sub>Is this needed in the context of PAPI/CAPI questionnaires?</sub></td>
     </tr>
     <tr>
@@ -1029,7 +1029,7 @@
       <td><sub></sub></td>
       <td><sub></sub></td>
       <td><sub>v</sub></td>
-      <td><sub></sub></td>|
+      <td><sub></sub></td>
       <td><sub></sub></td>
     </tr>
     <tr>
@@ -1038,7 +1038,7 @@
       <td><sub></sub></td>
       <td><sub></sub></td>
       <td><sub>v</sub></td>
-      <td><sub></sub></td>|
+      <td><sub></sub></td>
       <td><sub></sub></td>
     </tr>
     <tr>
@@ -1047,7 +1047,7 @@
       <td><sub>r:NumberRange</sub></td>
       <td><sub></sub></td>
       <td><sub>v</sub></td>
-      <td><sub></sub></td>|
+      <td><sub></sub></td>
       <td><sub></sub></td>
     </tr>
     <tr>
@@ -1056,7 +1056,7 @@
       <td><sub></sub></td>
       <td><sub>r:High</sub></td>
       <td><sub></sub></td>
-      <td><sub></sub></td>|
+      <td><sub></sub></td>
       <td><sub></sub></td>
     </tr>
     <tr>
@@ -1065,7 +1065,7 @@
       <td><sub></sub></td>
       <td><sub>r:Low</sub></td>
       <td><sub></sub></td>
-      <td><sub></sub></td>|
+      <td><sub></sub></td>
       <td><sub></sub></td>
     </tr>
     <tr>
@@ -1074,7 +1074,7 @@
       <td><sub>r:Anchor</sub></td>
       <td><sub></sub></td>
       <td><sub>v</sub></td>
-      <td><sub></sub></td>|
+      <td><sub></sub></td>
       <td><sub></sub></td>
     </tr>
     <tr>
@@ -1083,7 +1083,7 @@
       <td><sub></sub></td>
       <td><sub>r:CategoryReference</sub></td>
       <td><sub></sub></td>
-      <td><sub></sub></td>|
+      <td><sub></sub></td>
       <td><sub></sub></td>
     </tr>
     <tr>
@@ -1092,7 +1092,7 @@
       <td><sub>r:Label</sub></td>
       <td><sub></sub></td>
       <td><sub>v</sub></td>
-      <td><sub></sub></td>|
+      <td><sub></sub></td>
       <td><sub></sub></td>
     </tr>
     <tr>
@@ -1101,7 +1101,7 @@
       <td><sub>r:MarkedIncrement</sub></td>
       <td><sub></sub></td>
       <td><sub>v</sub></td>
-      <td><sub></sub></td>|
+      <td><sub></sub></td>
       <td><sub></sub></td>
     </tr>
     <tr>
@@ -1110,7 +1110,7 @@
       <td><sub>r:ValueIncrement</sub></td>
       <td><sub></sub></td>
       <td><sub>v</sub></td>
-      <td><sub></sub></td>|
+      <td><sub></sub></td>
       <td><sub></sub></td>
     </tr>
     <tr>
@@ -1119,7 +1119,7 @@
       <td><sub></sub></td>
       <td><sub></sub></td>
       <td><sub></sub></td>
-      <td><sub>?</sub></td>|
+      <td><sub>?</sub></td>
       <td><sub>Relevant if scales have more than one dimension. Do we need this?</sub></td>
     </tr>
     <tr>
@@ -1128,7 +1128,7 @@
       <td><sub>r:IncludedDimension</sub></td>
       <td><sub></sub></td>
       <td><sub></sub></td>
-      <td><sub></sub></td>|
+      <td><sub></sub></td>
       <td><sub></sub></td>
     </tr>
     <tr>
@@ -1137,7 +1137,7 @@
       <td><sub></sub></td>
       <td><sub></sub></td>
       <td><sub></sub></td>
-      <td><sub>v</sub></td>|
+      <td><sub>v</sub></td>
       <td><sub>Controlled vocabulary</sub></td>
     </tr>
   </tbody>
