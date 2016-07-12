@@ -17,7 +17,7 @@
       <td><sub></sub></td>
       <td><sub></sub></td>
       <td><sub>v</sub></td>
-      <td><sub></sub></td>|
+      <td><sub></sub></td>
       <td><sub>Inline in DDI as CodeDomain references a maintainable structure (codelist).</sub></td>
     </tr>
     <tr>
@@ -26,7 +26,7 @@
       <td><sub></sub></td>
       <td><sub></sub></td>
       <td><sub>?</sub></td>
-      <td><sub></sub></td>|
+      <td><sub></sub></td>
       <td><sub>Is this needed in the context of PAPI/CAPI questionnaires?</sub></td>
     </tr>
     <tr>
@@ -35,7 +35,7 @@
       <td><sub></sub></td>
       <td><sub></sub></td>
       <td><sub>v</sub></td>
-      <td><sub></sub></td>|
+      <td><sub></sub></td>
       <td><sub></sub></td>
     </tr>
     <tr>
@@ -44,7 +44,7 @@
       <td><sub></sub></td>
       <td><sub></sub></td>
       <td><sub>v</sub></td>
-      <td><sub></sub></td>|
+      <td><sub></sub></td>
       <td><sub></sub></td>
     </tr>
     <tr>
@@ -53,7 +53,7 @@
       <td><sub>r:URN</sub></td>
       <td><sub>xs:string</sub></td>
       <td><sub></sub></td>
-      <td><sub></sub></td>|
+      <td><sub></sub></td>
       <td><sub></sub></td>
     </tr>
     <tr>
@@ -62,7 +62,7 @@
       <td><sub>r:Agency</sub></td>
       <td><sub>xs:string maxLength: 253 minLength: 1</sub></td>
       <td><sub></sub></td>
-      <td><sub></sub></td>|
+      <td><sub></sub></td>
       <td><sub></sub></td>
     </tr>
     <tr>
@@ -72,7 +72,7 @@
       <td><sub>xs:string</sub></td>
       <td><sub></sub></td>
       <td><sub></sub></td>
-      <td><sub></sub></td>|
+      <td><sub></sub></td>
       <td><sub></sub></td>
     </tr>
     <tr>
@@ -81,7 +81,7 @@
       <td><sub>r:Version</sub></td>
       <td><sub>xs:string</sub></td>
       <td><sub></sub></td>
-      <td><sub></sub></td>|
+      <td><sub></sub></td>
       <td><sub></sub></td>
     </tr>
     <tr>
@@ -90,7 +90,7 @@
       <td><sub>r:UserID</sub></td>
       <td><sub>xs:string</sub></td>
       <td><sub></sub></td>
-      <td><sub></sub></td>|
+      <td><sub></sub></td>
       <td><sub></sub></td>
     </tr>
     <tr>
@@ -99,7 +99,7 @@
       <td><sub>r:TypeOfObject</sub></td>
       <td><sub>xs:string</sub></td>
       <td><sub></sub></td>
-      <td><sub></sub></td>|
+      <td><sub></sub></td>
       <td><sub></sub></td>
     </tr>
     <tr>
@@ -108,7 +108,7 @@
       <td><sub></sub></td>
       <td><sub></sub></td>
       <td><sub></sub></td>
-      <td><sub></sub></td>|
+      <td><sub></sub></td>
       <td><sub></sub></td>
     </tr>
     <tr>
@@ -117,7 +117,7 @@
       <td><sub>r:IncludedLevel</sub></td>
       <td><sub></sub></td>
       <td><sub></sub></td>
-      <td><sub></sub></td>|
+      <td><sub></sub></td>
       <td><sub></sub></td>
     </tr>
     <tr>
@@ -126,7 +126,7 @@
       <td><sub>r:IncludedCode</sub></td>
       <td><sub></sub></td>
       <td><sub></sub></td>
-      <td><sub></sub></td>|
+      <td><sub></sub></td>
       <td><sub></sub></td>
     </tr>
     <tr>
@@ -135,7 +135,7 @@
       <td><sub></sub></td>
       <td><sub></sub></td>
       <td><sub>v</sub></td>
-      <td><sub></sub></td>|
+      <td><sub></sub></td>
       <td><sub></sub></td>
     </tr>
     <tr>
@@ -144,7 +144,7 @@
       <td><sub></sub></td>
       <td><sub></sub></td>
       <td><sub>?</sub></td>
-      <td><sub></sub></td>|
+      <td><sub></sub></td>
       <td><sub>Do we need this?</sub></td>
     </tr>
     <tr>
@@ -153,7 +153,7 @@
       <td><sub></sub></td>
       <td><sub></sub></td>
       <td><sub></sub></td>
-      <td><sub>?</sub></td>|
+      <td><sub>?</sub></td>
       <td><sub>Do we need this?</sub></td>
     </tr>
     <tr>
@@ -162,7 +162,7 @@
       <td><sub></sub></td>
       <td><sub></sub></td>
       <td><sub>v</sub></td>
-      <td><sub></sub></td>|
+      <td><sub></sub></td>
       <td><sub></sub></td>
     </tr>
   </tbody>
