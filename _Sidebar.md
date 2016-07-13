@@ -17,3 +17,4 @@ API
 * [Code Domain](https://github.com/DASISH/qddt-client/wiki/qvdb-code-domain)
 
 [QDDT User Roles](https://github.com/DASISH/qddt-client/wiki/QDDT-user-roles)
+[change types](https://github.com/DASISH/qddt-client/wiki/Change-Types)
