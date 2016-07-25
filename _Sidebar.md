@@ -12,10 +12,5 @@ API
 * [QuestionItem](https://github.com/DASISH/qddt-client/wiki/QuestionItem)
 
 [QVDB Model](https://github.com/DASISH/qddt-client/wiki/QVDB-core-domain-model)
-* [Response Domain](https://github.com/DASISH/qddt-client/wiki/qvdb-response-domain)
-* [Scale Domain](https://github.com/DASISH/qddt-client/wiki/qvdb-scale-domain)
-* [Code Domain](https://github.com/DASISH/qddt-client/wiki/qvdb-code-domain)
-* [Text Domain](https://github.com/DASISH/qddt-client/wiki/qvdb-text-domain)
-* [change types](https://github.com/DASISH/qddt-client/wiki/Change-Types)
 
 [QDDT User Roles](https://github.com/DASISH/qddt-client/wiki/QDDT-user-roles)
