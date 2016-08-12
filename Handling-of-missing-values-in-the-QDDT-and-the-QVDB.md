@@ -1,6 +1,6 @@
-# Handling of missing values in the QDDT and the QVDB
 # Principles for missing values in the ESS 
 The following missing values system is used in the ESS:
+
 **Not applicable: 6, 66, 666 etc.**, where the respondent has been routed away from the question. 
 Note regarding questionnaires: These values are not displayed in the PAPI source questionnaire.
 
