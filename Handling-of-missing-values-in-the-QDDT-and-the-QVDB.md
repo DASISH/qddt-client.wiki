@@ -16,17 +16,15 @@ For further info about the missing values in the ESS, please see section C in ht
 Usage in the ESS source questionnaire (currently in PAPI), examples: 
 In the below examples value n(8) (Don’t’know) is regarded as a value that the respondent should not see, but possible for the interviewer to tick if the respondent answers don’t know. This can be interpreted as a missing value on the level of the question.
 # Code domain example:
-TBC
+![code domain](https://github.com/DASISH/qddt-client/raw/devel/documents/images/codedomain.png)
 
 # Scale domain example:
-TBC
+![scale domain](https://github.com/DASISH/qddt-client/raw/devel/documents/images/scaledomain.png)
 
 # Numeric domain example:
-TBC
+![numeric domain](https://github.com/DASISH/qddt-client/raw/devel/documents/images/numericdomain.png)
 
 # Usage in Variables:
-TBC
-
 In variables sets of missing values are often used. Variable documentation for the resulting variable from question A1 above.  Value 77, 88 and 99 are missing values of the variable.
 
 Blank is handled as a missing values in ESS variables.
@@ -62,20 +60,24 @@ A probable answer is yes. Each component (valid/missing) is then more reusable.
 
 # Agreement regarding this was reached at meeting in the domain group at NSD 2015-10-21. Yes to both.
 # Possibilities in DDI3.2
-1. Missing  values elements for questions and variables
+## 1.Missing  values elements for questions and variables
+
 DDI 3.2 has a separate missing values structure, which allows reuse of missing values and missing values sets in variables and question structures by reference. 
+
 For Variables, this can be done by adding in VariableRepresentation a MissingValuesReference to a ManagedMissingValueRepresentation, which can be a MissingCodeRepresentation, a MissingNumericRepresentation or a MissingTextRepresentation.
+
 For questions a MissingValuesDomain Reference can be added as a substitution for a ResponseDomainReference in QuestionGrid, GridResponseDomain, QuestionItem or ResponseDomainInMixed. Each of these can only have one response domain reference. In most known instances this will need to be to the set of valid response options. ResponsDomainInMixed is an exception. This is meant to cover different response domains that can be added by reference in a StructuredMixedResponseDomain in a QuestionItem or a QuestionGrid. 
 
-2. Assigning missing values at the level of  a value set, or to individual categories
+## 2.Assigning missing values at the level of  a value set, or to individual categories
 For Variables there is a possibility to assign which values are missing using the ‘missingValue’ attribute at the level of the ValueRepresentationReference, which is on a lower hierarchical level than VariableRepresentation. This presupposes, however, that the value set already includes the missing values in addition to the valid ones, which makes the value set less reusable. 
+
 For response domains that are included in-line in a question it is possible to assign missing values at the level of the response domain. Again this presupposes, however, that the value set already includes the missing values in addition to the valid ones, which makes the value set less reusable.
 It is also possible to assign missing values at the category level, using attribute ‘isMissing’. This makes the category less reusable. 
 
-3. Missing blanks
+## 3.Missing blanks
 Attribute BlankisMissingValue = ‘true’ can be used to define blanks as missing values at the level of ManagedMissingValueRepresentation. (This option is also possible in ValueRepresentation, ValuerepresentationReference and ResponseDomains when the ManagedMissingValueRepresentation structure is not used).
 
-4. Use CV in UserAttributePair to distinguish between valid and missing value sets
+## 4.Use CV in UserAttributePair to distinguish between valid and missing value sets
 For questions one possibility is to not use the missing structure, but to add the missing values in the response domain together with the valid values. Another possibility for questions is to use the StructuredMixedresponseDomain, and split the valid and missing values into separate response domains, without using the MissingValuesDomain structure. Missing values sets like for example 7 (Refusal), 8 (Don’t know) could be entered as a CodeDomain with reference to a CodeList, for example. A controlled vocabulary in UserAttributepair could be used to distinguish between valid and missing value sets.
 
 # Conclusion 
