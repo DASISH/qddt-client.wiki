@@ -1,34 +1,34 @@
 # Handling of missing values in the QDDT and the QVDB
 # Principles for missing values in the ESS 
 The following missing values system is used in the ESS:
-Not applicable: 6, 66, 666 etc., where the respondent has been routed away from the question. 
+**Not applicable: 6, 66, 666 etc.**, where the respondent has been routed away from the question. 
 Note regarding questionnaires: These values are not displayed in the PAPI source questionnaire.
 
-Refusals: 7, 77, 777 etc., where the respondent has explicitly refused. Note regarding questionnaires: In some questions an explicit refusal code is available. Otherwise, “Refusal” shall not be included in the scale or the list of answer categories presented to the interviewer in the questionnaire:
+**Refusals: 7, 77, 777 etc.**, where the respondent has explicitly refused. Note regarding questionnaires: In some questions an explicit refusal code is available. Otherwise, “Refusal” shall not be included in the scale or the list of answer categories presented to the interviewer in the questionnaire:
 
-Don't know: 8, 88, 888 etc. Note regarding questionnaires: These codes are almost always available. They can be included in the list of answering options presented to the interviewers, or placed in administrative columns, menus etc., depending on the routines of the survey organization.
+**Don't know: 8, 88, 888 etc.** Note regarding questionnaires: These codes are almost always available. They can be included in the list of answering options presented to the interviewers, or placed in administrative columns, menus etc., depending on the routines of the survey organization.
 
-No answer: 9, 99, 999 etc. are codes for missing data not elsewhere explained, for example
+**No answer: 9, 99, 999 etc.** are codes for missing data not elsewhere explained, for example
 respondent/interviewer errors and production/system errors. Note regarding questionnaires: These values are not displayed in the PAPI source questionnaire.
 
 For further info about the missing values in the ESS, please see section C in http://www.europeansocialsurvey.org/docs/round6/survey/ESS6_data_protocol_e01_4.pdf
 
-Usage in the ESS source questionnaire (currently in PAPI), examples: 
+# Usage in the ESS source questionnaire (currently in PAPI), examples: 
 In the below examples value n(8) (Don’t’know) is regarded as a value that the respondent should not see, but possible for the interviewer to tick if the respondent answers don’t know. This can be interpreted as a missing value on the level of the question.
-# Code domain example:
+## Code domain example:
 ![code domain](https://github.com/DASISH/qddt-client/raw/devel/documents/images/codedomain.png)
 
-# Scale domain example:
+## Scale domain example:
 ![scale domain](https://github.com/DASISH/qddt-client/raw/devel/documents/images/scaledomain.png)
 
-# Numeric domain example:
+## Numeric domain example:
 ![numeric domain](https://github.com/DASISH/qddt-client/raw/devel/documents/images/numericdomain.png)
 
 # Usage in Variables:
 In variables sets of missing values are often used. Variable documentation for the resulting variable from question A1 above.  Value 77, 88 and 99 are missing values of the variable.
 
 Blank is handled as a missing values in ESS variables.
-# Variable tvtot
+## Variable tvtot
 A1. On an average weekday, how much time, in total, do you spend watching television?
 
 Values | Categories
@@ -88,15 +88,15 @@ For questions it makes in any case sense to use the StructuredMixedResponseDomai
 As the same missing sets be reused in the response domain of questions and in value representations of variable it makes sense to introduce the missing values structure for questions already (alternative 1).
 Attribute isBlankMissingValue = ‘true’ can be used to define blanks as missing values at the level of ManagedMissingValueRepresentation (alt 3). 
 
-# Agreement regarding this was reached at meeting in the domain group at NSD 2015-10-21. Yes to all.
-Questions
+## Agreement regarding this was reached at meeting in the domain group at NSD 2015-10-21. Yes to all.
+# Questions
 
-# The following missing values representations are available: 
+## The following missing values representations are available: 
 * MissingCodeRepresentation
 * MissingNumericRepresentation
 * MissingTextRepresentation
 
-# We plan to use the following response domains by reference:
+## We plan to use the following response domains by reference:
 * CategoryDomain
 * CodeDomain
 * DateTimeDomain
