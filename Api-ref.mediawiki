@@ -137,6 +137,11 @@
 |GET
 |Get-by-owner
 |-
+concept/list/by-QuestionItem/{qiId}
+|GET
+|Get-by-questionItem
+|-
+
 |Group
 |-
 |
