@@ -164,7 +164,7 @@
 |POST
 |Delete
 |-
-|Instruction|
+|Instruction
 |-
 |
 |/instruction{id}
@@ -208,7 +208,7 @@
 |POST
 |Delete
 |-
-|controlconstruct
+|ControlConstruct
 |-
 |
 |/controlconstruct{id}
