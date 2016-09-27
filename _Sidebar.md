@@ -4,6 +4,7 @@ API
 * [API ref](https://github.com/DASISH/qddt-client/wiki/Api-ref)
 * [API Queries](https://github.com/DASISH/qddt-client/wiki/Api-queries)
 * [Json Responsedomain](https://github.com/DASISH/qddt-client/wiki/Json-Responsedomain)
+* [Json Question-Construct](https://github.com/DASISH/qddt-client/wiki/Question-Construct-%28Controlconstruct%29)
 * [LIST Domain](https://github.com/DASISH/qddt-client/wiki/Managed-Representation-(LIST))
 * [Scale Domain](https://github.com/DASISH/qddt-client/wiki/Managed-representation-(Scale))
 * [NUMERIC, TEXT and DATETIME](https://github.com/DASISH/qddt-client/wiki/Managedrepresentation-(NUMERIC-TEXT-DATETIME))
