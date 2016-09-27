@@ -12,6 +12,8 @@ Control construct have the same hierarchy as concepts. meaning the same logic to
       "changeComment" : null,
       "children" : [ ],
       "indexRationale" : null,
+      "label" : null;
+      "description" : null;
       "questionItem" : null,
       "otherMaterials" : [ ],
       "preInstructions" : [ ],
