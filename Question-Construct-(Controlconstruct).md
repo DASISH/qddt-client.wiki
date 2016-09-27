@@ -18,6 +18,5 @@ Control construct have the same hierarchy as concepts. meaning the same logic to
       "otherMaterials" : [ ],
       "preInstructions" : [ ],
       "postInstructions" : [ ],
-      "logic" : null,
-      "instruction" : null
+      "logic" : null
     }
