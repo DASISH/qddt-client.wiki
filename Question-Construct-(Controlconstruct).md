@@ -19,6 +19,5 @@ Control construct have the same hierarchy as concepts. meaning the same logic to
       "preInstructions" : [ ],
       "postInstructions" : [ ],
       "logic" : null,
-      "inParameter" : [ ],
-      "outParameter" : [ ]
+      "parameters" : [ ]
     }
