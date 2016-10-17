@@ -94,4 +94,15 @@
             "hierarchyLevel" : "ENTITY",
             "categoryType" : "CATEGORY"
         }]
+	"label" : null,
+	"description" : null,
+	"inputLimit" : {
+		"minimum" : "1",
+		"maximum" : "11"
+	},
+	"classificationLevel" : "Interval",
+	"format" : null,
+	"conceptReference" : null,
+	"hierarchyLevel" : "GROUP_ENTITY",
+	"categoryType" : "SCALE"
     }
