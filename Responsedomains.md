@@ -31,8 +31,8 @@ Text
     Implemented as: Code = NULL; (no category is needed)
 
 These to be implemented later
-    * DateTime; A date or time response for a question item.
-    * Distribution;A distribution response for a question, may only be included in-line.
+    *  DateTime; A date or time response for a question item.
+* Distribution;A distribution response for a question, may only be included in-line.
     * Geographic; A geographic coordinate reading as a response for a question item.
     * GeographicLocationCode; A response domain capturing the name or category of a Geographic Location as a response for a question item, may only be included in-line.
     * GeographicStructureCode;A geographic structure category as a response for a question item, may only be included in-line.
