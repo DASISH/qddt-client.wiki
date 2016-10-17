@@ -1,4 +1,4 @@
-{
+   {
 	"id" : "a9fe6c58-57d1-1faf-8157-d1f796d8000d",
 	"modified" : [2016, 10, 17, 12, 14, 12, 80000000],
 	"modifiedBy" : {
@@ -133,4 +133,4 @@
 	"responseCardinality" : {
 		"minimum" : "1",
 		"maximum" : "1"
-}
+   }
