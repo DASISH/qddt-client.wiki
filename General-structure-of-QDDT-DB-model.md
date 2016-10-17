@@ -4,8 +4,8 @@ Comments, Groups, Agent and Useraccess is hidden
 
 * A Survey is a root element of this model. Every Survey has atleast one Study and one Instrument.
     * A Study will have of one or more Modules.
-        * A Module will have one or more Concepts.
+        * A Questionnaire module (Topic Group) will have one or more Concepts.
             * A Concept consist of one or more QuestionItems.
-                * Every QuestionItem will have a Question. 
+                * Every QuestionItem will have one or more Questions. 
                 * Every QuestionItem will have a ResponseDomain. 
-    * An Instrument will have a ordered list of Questions, contained in ControlConstructs instructionRank
+    * An Instrument will have a ordered list of Questions, contained in Question constructs (Control Constructs).
