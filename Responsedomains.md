@@ -1,17 +1,23 @@
 CodeList A special form of maintainable that allows a single codelist to be maintained outside of a CodeListScheme.
 
+
 QuestionGrid
     Structures the QuestionGrid as an NCube-like structure providing dimension information, labeling options, and response domains attached to one or more cells within the grid.
+
 QuestionItem
     Structure a single Question which may contain one or more response domains (i.e., a list of valid category responses where if "Other" is indicated a text response can be used to specify the intent of "Other").
+
 ResponseInMixed
     A structure that provides both the response domain and information on how it should be attached, or related, to other specified response domains in the question.
+
 Category
     A category (without an attached category) response for a question item.
     Implemented as: Code.Category = Code.codeValue;
+
 Code
     A coded response (where both codes and their related category value are displayed) for a question item.
     Implemented as: Code.Category = "A_NAME", Code.CodeValue = "A_VALUE"
+
 Numeric
     A numeric response (the intent is to analyze the response as a number) for a question item.
     Implemented as: Code = NULL; (no category is needed)
