@@ -2,7 +2,7 @@ CodeList A special form of maintainable that allows a single codelist to be main
 
 
 QuestionGrid
-    Structures the QuestionGrid as an NCube-like structure providing dimension information, labeling options, and response domains attached to one or more cells within the grid.
+    > Structures the QuestionGrid as an NCube-like structure providing dimension information, labeling options, and response domains attached to one or more cells within the grid.
 
 QuestionItem
     Structure a single Question which may contain one or more response domains (i.e., a list of valid category responses where if "Other" is indicated a text response can be used to specify the intent of "Other").
