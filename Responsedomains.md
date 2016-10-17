@@ -31,14 +31,14 @@ Text
     Implemented as: Code = NULL; (no category is needed)
 
 These to be implemented later
-    *  DateTime; A date or time response for a question item.
+* DateTime; A date or time response for a question item.
 * Distribution;A distribution response for a question, may only be included in-line.
-    * Geographic; A geographic coordinate reading as a response for a question item.
-    * GeographicLocationCode; A response domain capturing the name or category of a Geographic Location as a response for a question item, may only be included in-line.
-    * GeographicStructureCode;A geographic structure category as a response for a question item, may only be included in-line.
-    * Location; A location response (mark on an image, recording, or object) for a question, may only be included in-line.
-    * Nominal; A nominal (check off) response for a question grid response, may only be included in-line.
-    * Ranking; A ranking response which supports a "ranking" of categories. Generally used within a QuestionGrid, may only be included in-line. 
+* Geographic; A geographic coordinate reading as a response for a question item.
+* GeographicLocationCode; A response domain capturing the name or category of a Geographic Location as a response for a question item, may only be included in-line.
+* GeographicStructureCode;A geographic structure category as a response for a question item, may only be included in-line.
+* Location; A location response (mark on an image, recording, or object) for a question, may only be included in-line.
+* Nominal; A nominal (check off) response for a question grid response, may only be included in-line.
+* Ranking; A ranking response which supports a "ranking" of categories. Generally used within a QuestionGrid, may only be included in-line. 
 
 ![rd](https://cloud.githubusercontent.com/assets/3939393/19436332/bbf1189e-946f-11e6-893e-59aea367b8d6.png)
 [Json Responsedomain](https://github.com/DASISH/qddt-client/wiki/Json-Responsedomain)
