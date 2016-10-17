@@ -20,8 +20,10 @@
 	"changeComment" : "testing2",
 	"description" : "scale 1-11",
 	"managedRepresentation" : {
-[...](https://github.com/DASISH/qddt-client/wiki/managedRepresentation-json)}
-	,
+
+[...](https://github.com/DASISH/qddt-client/wiki/managedRepresentation-json)
+
+        },
 	"displayLayout" : "0",
 	"responseKind" : "SCALE",
 	"responseCardinality" : {
