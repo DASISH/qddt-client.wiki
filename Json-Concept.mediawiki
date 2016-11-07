@@ -1,0 +1,114 @@
+`
+    [{
+          "id" : "a9fe6c58-580b-1f5c-8158-0b10a03f0000",
+          "modified" : [2016, 11, 7, 11, 30, 20, 309000000],
+          "modifiedBy" : {},
+          "agency" : {},
+          "name" : "test ref",
+          "basedOnObject" : null,
+          "version" : {},
+          "changeKind" : "IN_DEVELOPMENT",
+          "changeComment" : null,
+          "children" : [],
+          "questionItems" : [{
+               "id" : "a9fe6c58-57e7-1ac4-8157-e7103b790001",
+               "modified" : [2016, 11, 4, 16, 11, 19, 695000000],
+               "modifiedBy" : {},
+               "agency" : {},
+               "name" : "test",
+               "basedOnObject" : null,
+               "version" : {},
+               "changeKind" : "ADDED_CONTENT",
+               "changeComment" : "rd v 2.2 ?",
+               "responseDomain" : {
+                    "id" : "a9fe6c58-57dc-1af1-8157-dd21befa0007",
+                    "modified" : [2016, 11, 4, 16, 3, 24, 213000000],
+                    "modifiedBy" : {},
+                    "agency" : {},
+                    "name" : "Rekkefølge",
+                    "basedOnObject" : null,
+                    "version" : {},
+                    "changeKind" : "CONCEPTUAL",
+                    "changeComment" : "ok",
+                    "description" : "første til siste",
+                    "managedRepresentation" : {
+                         "id" : "a9fe6c58-57dc-1af1-8157-dd21becd0006",
+                         "modified" : [2016, 11, 4, 16, 3, 24, 207000000],
+                         "modifiedBy" : {},
+                         "agency" : {},
+                         "name" : "Rekkefølge",
+                         "basedOnObject" : null,
+                         "version" : {},
+                         "changeKind" : "CONCEPTUAL",
+                         "changeComment" : "",
+                         "code" : {},
+                         "children" : [],
+                         "label" : null,
+                         "description" : "[List] group - første til siste",
+                         "inputLimit" : {
+                              "minimum" : "1",
+                              "maximum" : "3",
+                              "valid" : true
+                         },
+                         "classificationLevel" : "Ordinal",
+                         "format" : null,
+                         "conceptReference" : null,
+                         "hierarchyLevel" : "GROUP_ENTITY",
+                         "categoryType" : "LIST"
+                    },
+                    "displayLayout" : null,
+                    "responseKind" : "LIST",
+                    "responseCardinality" : {
+                         "minimum" : "1",
+                         "maximum" : "1",
+                         "valid" : true
+                    }
+               },
+               "responseDomainRevision" : 0,
+               "question" : {
+                    "id" : "a9fe6c58-57e7-1ac4-8157-e71034490000",
+                    "modified" : [2016, 10, 21, 13, 46, 21, 308000000],
+                    "modifiedBy" : {},
+                    "children" : [],
+                    "gridIdxRationale" : null,
+                    "intent" : "test ts",
+                    "question" : "testestsetse",
+                    "conceptReference" : null
+               },
+               "conceptRefs" : [{
+                         "name" : "test ref",
+                         "id" : "a9fe6c58-580b-1f5c-8158-0b10a03f0000",
+                         "topicRef" : {
+                              "name" : "Topic Group 1",
+                              "id" : "a9fe6c58-57d1-1faf-8157-d1f58f720003",
+                              "studyRef" : {
+                                   "name" : "Study 1",
+                                   "id" : "a9fe6c58-57d1-1faf-8157-d1f566780001",
+                                   "surveyRef" : {
+                                        "name" : "Survey 1",
+                                        "id" : "a9fe6c58-57d1-1faf-8157-d1f543be0000"
+                                   }
+                              }
+                         }
+                    }
+               ]
+          }
+          ],
+          "label" : null,
+          "description" : "test",
+          "comments" : [],
+          "topicRef" : {
+               "name" : "Topic Group 1",
+               "id" : "a9fe6c58-57d1-1faf-8157-d1f58f720003",
+               "studyRef" : {
+                    "name" : "Study 1",
+                    "id" : "a9fe6c58-57d1-1faf-8157-d1f566780001",
+                    "surveyRef" : {
+                         "name" : "Survey 1",
+                         "id" : "a9fe6c58-57d1-1faf-8157-d1f543be0000"
+                    }
+               }
+          },
+          }
+     ]
+`
