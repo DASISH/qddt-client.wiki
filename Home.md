@@ -1,5 +1,10 @@
 Welcome to the qddt-client wiki!
 
+Url to production-server [qddt.nsd.no](https://qddt.nsd.no)
+
+Url to dev-server [qddt-dev.nsd.no](http://qddt-dev.nsd.no/)
+
+
 Here is a link to the [api ref](https://docs.google.com/spreadsheets/d/1VoHg9Xje4KbM1dCmtqChy5r5IBwftYtuQPyOMhpZ3oE/edit#gid=0)
 
 
