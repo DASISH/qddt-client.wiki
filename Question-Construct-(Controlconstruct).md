@@ -40,3 +40,5 @@ SequenceConstruct will only contain child elements name/label/description, all o
       "parameters" : [ ],
       "controlConstructionKind" : null
     }
+
+a ControlConstruct(statement,logic,question(construct)) can only be used once in a sequence, if the user want to reuse an element in other sequences a basedon copy is needed of this element.
