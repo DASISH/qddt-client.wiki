@@ -1,10 +1,10 @@
 Control construct have the same hierarchy as concepts. meaning the same logic to build and draw a CC can be used.
 This is used by SequenceConstruct to create sequences. (the children of a sequence construct is the sequence)
 
-QuestionConstruct,
-StatementConstruct,
-LogicConstruct,
-SequenceConstruct
+    QUESTION_CONSTRUCT,
+    STATEMENT_CONSTRUCT,
+    CONDITION_CONSTRUCT,
+    SEQUENCE_CONSTRUCT
 
 All of these types are the same element in the backend a ControlConstruct
 
