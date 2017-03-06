@@ -26,9 +26,22 @@
     }
 
 
-_element_ is never saved, and it is always populated when json is returned from the server.
-So what is needed from the client is (publicationElement):
-
+What is needed from the web-client:
+(publicationElement)
  id, revisionNumber & elementKind
 
 publicationElements is an ordered list, the order you send them to the server is the order they are returend in.
+
+_element_ is never saved, and it is always populated when json is returned from the server.
+
+elementkind has these valid values:
+
+    {
+    CONCEPT,
+    CONTROL_CONSTRUCT,
+    INSTRUMENT,
+    QUESTION_ITEM,
+    STUDY,
+    SURVEY_PROGRAM,
+    TOPIC_GROUP
+    }
