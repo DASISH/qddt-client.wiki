@@ -374,7 +374,7 @@
 |topicgroup/list/by-study/{uuid}
 |GET
 |
-|
+|-
 |Publication
 |-
 |
@@ -388,9 +388,9 @@
 |Update
 |-
 |
-|publication/create/{studyId}
+|publication/create/
 |POST
-|Create-by-study
+|Create
 |-
 |
 |publication/delete/{id}
@@ -400,9 +400,9 @@
 |
 |publication/page/
 |GET
-|
+|-
 |
 |publication/page/search
 |GET
-|
+|name & status param 
 |}
