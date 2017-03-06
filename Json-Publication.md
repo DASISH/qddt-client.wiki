@@ -1,5 +1,4 @@
 
-`
     {
     "id" : "81b15c93-59e0-1392-8159-000000da0001",
     "modified" : [ 2017, 3, 6, 0, 0 ],
@@ -25,4 +24,11 @@
       "element" : {...}
 	  }],
     }
-`
+
+
+_element_ is never saved, and it is always populated when json is returned from the server.
+So what is needed from the client is (publicationElement):
+
+ id, revisionNumber & elementKind
+
+publicationElements is an ordered list, the order you send them to the server is the order they are returend in.
