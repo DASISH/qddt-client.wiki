@@ -28,7 +28,7 @@
         </r:Purpose>
         <pr:DDIProfile>
             <r:Agency>xx.yy</r:Agency>
-            <r:ID>QDDT_QI_master_profile_working_draft</r:ID>
+            <r:ID>QDDT_QC_master_profile_working_draft</r:ID>
             <r:Version>0.1</r:Version>
             <r:Description>
                 <r:Content xml:lang="en-GB">This is a master DDI profile for the DASISH Questionnaire Design and Documentation Tool(QDDT) v1.0 for the element QuestionConstruct.
@@ -233,6 +233,7 @@
             <pr:Used xpath="/DDIInstance/g:ResourcePackage/d:ControlConstructScheme/d:QuestionConstruct/d:ExternalAid/r:Version"/>
             <pr:Used xpath="/DDIInstance/g:ResourcePackage/d:ControlConstructScheme/d:QuestionConstruct/d:ExternalAid/r:URN"/>
             <pr:Used xpath="/DDIInstance/g:ResourcePackage/d:ControlConstructScheme/d:QuestionConstruct/d:ExternalAid/ExternalUrnReference"/>
+          
             <!-- @*@*@*@*@*@ InterviewerInstructionScheme @*@*@*@*@*@  -->
             <pr:Used xpath="/DDIInstance/g:ResourcePackage/d:InterviewerInstructionScheme"/> 
             
