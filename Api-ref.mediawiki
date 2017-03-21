@@ -385,7 +385,8 @@
 |
 |publication/element/
 <br>
-send _PublicationElement_
+send PublicationElement
+<br>
 return filled in PublicationElement
 |POST
 |Fetch
