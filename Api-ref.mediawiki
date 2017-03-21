@@ -384,8 +384,8 @@
 |-
 |
 |publication/element/
-p.. send @PublicationElement@ 
-return filled in @PublicationElement@
+send _PublicationElement_
+return filled in PublicationElement
 |POST
 |Fetch
 |-
