@@ -383,7 +383,7 @@
 |Fetch
 |-
 |
-|publication/element/
+|publication/element/          
 send _PublicationElement_
 return filled in PublicationElement
 |POST
