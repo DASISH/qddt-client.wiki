@@ -384,6 +384,7 @@
 |-
 |
 |publication/element/
+
 send PublicationElement 
 return filled in PublicationElement
 |POST
