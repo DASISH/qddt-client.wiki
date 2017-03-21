@@ -383,6 +383,11 @@
 |Fetch
 |-
 |
+|publication/element/
+|POST
+|Fetch
+|-
+|
 |publication
 |POST
 |Update
