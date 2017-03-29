@@ -12,24 +12,26 @@
     isMaintainable="true">
     <r:Agency>xx.yy</r:Agency>
     <r:ID>QDDT_master_profile_QC_working_draft</r:ID>
-    <r:Version>0.1</r:Version>
-    <r:URN>urn:ddi:xx.yy:QDDT_master_profile_QuestionConstruct_working_draft:0.1</r:URN>
+    <r:Version>0.2</r:Version>
+    <r:URN>urn:ddi:xx.yy:QDDT_master_profile_QC_working_draft:0.2</r:URN>
     <r:Citation>
         <r:Title>
-            <r:String xml:lang="en-GB">Definition for a DDI (3.2) master profile for a QuestionConstruct - working draft</r:String>
+            <r:String xml:lang="en-GB">Definition for a DDI(3.2) master profile for a QuestionConstruct - working draft</r:String>
         </r:Title>
     </r:Citation>
-    <g:ResourcePackage isMaintainable="true" versionDate="2017-02-24">
+    <g:ResourcePackage isMaintainable="true" versionDate="2017-03-10">
         <r:Agency>xx.yy</r:Agency>
         <r:ID>QDDT_QC_master_profile_RP_working_draft</r:ID>
-        <r:Version>0.1</r:Version>
+        <r:Version>0.2</r:Version>
+        <r:URN>urn:ddi:xx.yy:QDDT_QC_master_profile_RP_working_draft:0.2</r:URN>
         <r:Purpose>
             <r:Content xml:lang="en-GB">Resource package containing a master DDI profile for QuestionConstruct - working draft</r:Content>
         </r:Purpose>
         <pr:DDIProfile>
             <r:Agency>xx.yy</r:Agency>
             <r:ID>QDDT_QC_master_profile_working_draft</r:ID>
-            <r:Version>0.1</r:Version>
+            <r:Version>0.2</r:Version>
+            <r:URN>urn:ddi:xx.yy:QDDT_QC_master_profile_working_draft:0.2</r:URN>
             <r:Description>
                 <r:Content xml:lang="en-GB">This is a master DDI profile for the DASISH Questionnaire Design and Documentation Tool(QDDT) v1.0 for the element QuestionConstruct.
                     The profile includes specified elements for QuestionConstruct and its referenced elements. It also contains a reference to a DDI profile for QuestionItem.
@@ -38,7 +40,7 @@
             <r:Purpose>
                 <r:Content xml:lang="en-GB">The purpose of the master profile is for developers to look at, and could also be used to check the tool’s compliance with the profile</r:Content>
             </r:Purpose>
-            <pr:XPathVersion>0.1</pr:XPathVersion>
+            <pr:XPathVersion>1.0</pr:XPathVersion>
             <pr:DDINamespace>3.2</pr:DDINamespace>
             <pr:XMLPrefixMap>
                 <pr:XMLPrefix>c</pr:XMLPrefix>
@@ -206,15 +208,21 @@
                 </pr:Instructions>
             </pr:Used>
             <pr:Used xpath="/DDIInstance/g:ResourcePackage/d:ControlConstructScheme/d:QuestionConstruct/r:BasedOnObject"/>
+            <pr:Used xpath="/DDIInstance/g:ResourcePackage/d:ControlConstructScheme/d:QuestionConstruct/r:BasedOnObject/r:BasedOnReference"/>
             <pr:Used xpath="/DDIInstance/g:ResourcePackage/d:ControlConstructScheme/d:QuestionConstruct/r:BasedOnObject/r:BasedOnReference/r:Agency"/>
-            <pr:Used xpath="/DDIInstance/g:ResourcePackaged/d:ControlConstructScheme/d:QuestionConstruct/r:BasedOnObject/r:BasedOnReference/r:ID"/>
+            <pr:Used xpath="/DDIInstance/g:ResourcePackage/d:ControlConstructScheme/d:QuestionConstruct/r:BasedOnObject/r:BasedOnReference/r:ID"/>
             <pr:Used xpath="/DDIInstance/g:ResourcePackage/d:ControlConstructScheme/d:QuestionConstruct/r:BasedOnObject/r:BasedOnReference/r:Version"/>
             <pr:Used xpath="/DDIInstance/g:ResourcePackage/d:ControlConstructScheme/d:QuestionConstruct/r:BasedOnObject/r:BasedOnReference/r:URN"/>
-            <pr:Used xpath="/DDIInstance/g:ResourcePackage/d:ControlConstructScheme/d:QuestionConstruct/r:BasedOnObject/r:BasedOnReference/r:TypeOfObject"/>
             <pr:Used xpath="/DDIInstance/g:ResourcePackage/d:ControlConstructScheme/d:QuestionConstruct/r:BasedOnObject/r:BasedOnReference/r:TypeOfObject" defaultValue="QuestionConstruct" fixedValue="true"/>
             <pr:Used xpath="/DDIInstance/g:ResourcePackage/d:ControlConstructScheme/d:QuestionConstruct/r:BasedOnObject/r:BasedOnRationaleDescription"/>
             <pr:Used xpath="/DDIInstance/g:ResourcePackage/d:ControlConstructScheme/d:QuestionConstruct/r:BasedOnObject/r:BasedOnRationaleCode"/>
-            <pr:Used xpath="/DDIInstance/g:ResourcePackage/d:ControlConstructScheme/d:QuestionConstruct/d:QuestionConstructName"/>
+            <pr:Used xpath="/DDIInstance/g:ResourcePackage/d:ControlConstructScheme/d:QuestionConstruct/d:ConstructName"/>
+            <pr:Used xpath="/DDIInstance/g:ResourcePackage/d:ControlConstructScheme/d:QuestionConstruct/r:QuestionReference"/>
+            <pr:Used xpath="/DDIInstance/g:ResourcePackage/d:ControlConstructScheme/d:QuestionConstruct/r:QuestionReference/r:Agency"/>
+            <pr:Used xpath="/DDIInstance/g:ResourcePackage/d:ControlConstructScheme/d:QuestionConstruct/r:QuestionReference/r:ID"/>
+            <pr:Used xpath="/DDIInstance/g:ResourcePackage/d:ControlConstructScheme/d:QuestionConstruct/r:QuestionReference/r:Version"/>
+            <pr:Used xpath="/DDIInstance/g:ResourcePackage/d:ControlConstructScheme/d:QuestionConstruct/r:QuestionReference/r:URN"/>
+            <pr:Used xpath="/DDIInstance/g:ResourcePackage/d:ControlConstructScheme/d:QuestionConstruct/r:QuestionReference/r:TypeOfObject" defaultValue="QuestionItem" fixedValue="true"/>
             <pr:Used xpath="/DDIInstance/g:ResourcePackage/d:ControlConstructScheme/d:QuestionConstruct/d:InterviewerInstructionReference"/>
             <pr:Used xpath="/DDIInstance/g:ResourcePackage/d:ControlConstructScheme/d:QuestionConstruct/d:InterviewerInstructionReference/r:Agency"/>
             <pr:Used xpath="/DDIInstance/g:ResourcePackage/d:ControlConstructScheme/d:QuestionConstruct/d:InterviewerInstructionReference/r:ID"/>
@@ -232,7 +240,7 @@
             <pr:Used xpath="/DDIInstance/g:ResourcePackage/d:ControlConstructScheme/d:QuestionConstruct/d:ExternalAid/r:ID"/>
             <pr:Used xpath="/DDIInstance/g:ResourcePackage/d:ControlConstructScheme/d:QuestionConstruct/d:ExternalAid/r:Version"/>
             <pr:Used xpath="/DDIInstance/g:ResourcePackage/d:ControlConstructScheme/d:QuestionConstruct/d:ExternalAid/r:URN"/>
-            <pr:Used xpath="/DDIInstance/g:ResourcePackage/d:ControlConstructScheme/d:QuestionConstruct/d:ExternalAid/ExternalUrnReference"/>
+            <pr:Used xpath="/DDIInstance/g:ResourcePackage/d:ControlConstructScheme/d:QuestionConstruct/d:ExternalAid/r:ExternalUrnReference"/>
           
             <!-- @*@*@*@*@*@ InterviewerInstructionScheme @*@*@*@*@*@  -->
             <pr:Used xpath="/DDIInstance/g:ResourcePackage/d:InterviewerInstructionScheme"/> 
@@ -248,34 +256,22 @@
             
             <!-- @*@*@*@*@*@ Instruction @*@*@*@*@*@  --> 
             <pr:Used xpath="/DDIInstance/g:ResourcePackage/d:InterviewerInstructionScheme/d:Instruction"/>
-            <pr:Used xpath="/DDIInstance/g:ResourcePackage/d:InterviewerInstructionScheme/d:Instruction/r:URN"/>
             <pr:Used xpath="/DDIInstance/g:ResourcePackage/d:InterviewerInstructionScheme/d:Instruction/r:Agency"/>
             <pr:Used xpath="/DDIInstance/g:ResourcePackage/d:InterviewerInstructionScheme/d:Instruction/r:ID"/>
             <pr:Used xpath="/DDIInstance/g:ResourcePackage/d:InterviewerInstructionScheme/d:Instruction/r:Version"/>
-            <pr:Used xpath="/DDIInstance/g:ResourcePackage/d:InterviewerInstructionScheme/d:Instruction/r:VersionRationale"/>
-            <pr:Used xpath="/DDIInstance/g:ResourcePackage/d:InterviewerInstructionScheme/d:Instruction/r:VersionRationale/r:RationaleDescription"/>
-            <pr:Used xpath="/DDIInstance/g:ResourcePackage/d:InterviewerInstructionScheme/d:Instruction/r:VersionRationale/r:RationaleDescription/r:String"/>
-            <pr:Used xpath="/DDIInstance/g:ResourcePackage/d:InterviewerInstructionScheme/d:Instruction/r:VersionRationale/r:RationaleCode"/>
-            <pr:Used xpath="/DDIInstance/g:ResourcePackage/d:InterviewerInstructionScheme/d:Instruction/r:BasedOnObject"/>
-            <pr:Used xpath="/DDIInstance/g:ResourcePackage/d:InterviewerInstructionScheme/d:Instruction/r:BasedOnObject/r:BasedOnReference"/>
-            <pr:Used xpath="/DDIInstance/g:ResourcePackage/d:InterviewerInstructionScheme/d:Instruction/r:BasedOnObject/r:BasedOnReference/r:TypeOfObject" defaultValue="Instruction" fixedValue="true"/>
-            <pr:Used xpath="/DDIInstance/g:ResourcePackage/d:InterviewerInstructionScheme/d:Instruction/r:BasedOnObject/r:BasedOnRationaleDescription"/>
-            <pr:Used xpath="/DDIInstance/g:ResourcePackage/d:InterviewerInstructionScheme/d:Instruction/r:BasedOnObject/r:BasedOnRationaleDescription/r:String"/>
-            <pr:Used xpath="/DDIInstance/g:ResourcePackage/d:InterviewerInstructionScheme/d:Instruction/r:BasedOnObject/r:BasedOnRationaleCode"/>
+            <pr:Used xpath="/DDIInstance/g:ResourcePackage/d:InterviewerInstructionScheme/d:Instruction/r:URN"/>
             <pr:Used xpath="/DDIInstance/g:ResourcePackage/d:InterviewerInstructionScheme/d:Instruction/d:InstructionName"/>
-            <pr:Used xpath="/DDIInstance/g:ResourcePackage/d:InterviewerInstructionScheme/d:QuestionItem/d:InstructionName/r:String"/>
-            <pr:Used xpath="/DDIInstance/g:ResourcePackage/d:InterviewerInstructionScheme/d:QuestionItem/d:InstructionText"/>
-            <pr:Used xpath="/DDIInstance/g:ResourcePackage/d:InterviewerInstructionScheme/d:QuestionItem/d:InstructionText/d:LiteralText"/>
-            <pr:Used xpath="/DDIInstance/g:ResourcePackage/d:InterviewerInstructionScheme/d:QuestionItem/d:InstructionText/d:LiteralText/d:Text"/>
+            <pr:Used xpath="/DDIInstance/g:ResourcePackage/d:InterviewerInstructionScheme/d:Instruction/d:InstructionText"/>
+            <pr:Used xpath="/DDIInstance/g:ResourcePackage/d:InterviewerInstructionScheme/d:Instruction/d:InstructionText/d:LiteralText"/>
+            <pr:Used xpath="/DDIInstance/g:ResourcePackage/d:InterviewerInstructionScheme/d:Instruction/d:InstructionText/d:LiteralText/d:Text"/>
             
             <!-- @*@*@*@*@*@ DDIProfileReference @*@*@*@*@*@  --> 
             <pr:Used xpath="/DDIInstance/g:ResourcePackage/pr:DDIProfileReference"/>
             <pr:Used xpath="/DDIInstance/g:ResourcePackage/pr:DDIProfileReference/r:Agency" defaultValue="xx.yy"/>
             <pr:Used xpath="/DDIInstance/g:ResourcePackage/pr:DDIProfileReference/r:ID" defaultValue="QDDT_QI_master_profile_working_draft" fixedValue="true"/>
-            <pr:Used xpath="/DDIInstance/g:ResourcePackage/pr:DDIProfileReferencer:Version" defaultValue="0.1" fixedValue="true" />
-            <pr:Used xpath="/DDIInstance/g:ResourcePackage/pr:DDIProfileReference/r:URN" defaultValue="xx.yy:QDDT_QI_master_profile_working_draft:0.1"/>
+            <pr:Used xpath="/DDIInstance/g:ResourcePackage/pr:DDIProfileReferencer:Version" defaultValue="0.2" fixedValue="true"/>
+            <pr:Used xpath="/DDIInstance/g:ResourcePackage/pr:DDIProfileReference/r:URN" defaultValue="xx.yy:QDDT_QI_master_profile_working_draft:0.2"/>
             <pr:Used xpath="/DDIInstance/g:ResourcePackage/pr:DDIProfileReference/r:TypeOfObject" defaultValue="DDIProfile" fixedValue="true"/>
         </pr:DDIProfile>
     </g:ResourcePackage>
     </DDIInstance>
-            
