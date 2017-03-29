@@ -12,8 +12,8 @@
     isMaintainable="true">
     <r:Agency>xx.yy</r:Agency>
     <r:ID>QDDT_master_profile_QI_working_draft</r:ID>
-    <r:Version>0.1</r:Version>
-    <r:URN>urn:ddi:xx.yy:QDDT_master_profile_QuestionItem_working_draft:0.1</r:URN>
+    <r:Version>0.2</r:Version>
+    <r:URN>urn:ddi:xx.yy:QDDT_master_profile_QI_working_draft:0.2</r:URN>
     <r:Citation>
         <r:Title>
             <r:String xml:lang="en-GB">Definition for a DDI (3.2) master profile for a QuestionItem - working draft</r:String>
@@ -29,18 +29,19 @@
             </r:ContributorName>
         </r:Contributor>
     </r:Citation> 
-    <g:ResourcePackage isMaintainable="true" versionDate="2017-02-22">
+    <g:ResourcePackage isMaintainable="true" versionDate="2017-03-10">
         <r:Agency>xx.yy</r:Agency>
         <r:ID>QDDT_QI_master_profile_RP_working_draft</r:ID>
-        <r:Version>0.1</r:Version>
-        <r:URN>urn:ddi:xx.yy:QDDT_QI_master_profile_RP_working_draft:0.1</r:URN>
+        <r:Version>0.2</r:Version>
+        <r:URN>urn:ddi:xx.yy:QDDT_QI_master_profile_RP_working_draft:0.2</r:URN>
         <r:Purpose>
             <r:Content xml:lang="en-GB">Resource package containing a master DDI profile for QuestionItem - working draft</r:Content>
         </r:Purpose>
         <pr:DDIProfile>
             <r:Agency>xx.yy</r:Agency>
             <r:ID>QDDT_QI_master_profile_working_draft</r:ID>
-            <r:Version>0.1</r:Version>
+            <r:Version>0.2</r:Version>
+            <r:URN>urn:ddi:xx.yy:QDDT_QI_master_profile_working_draft:0.2</r:URN>
             <r:Description>
                 <r:Content xml:lang="en-GB">This is a master DDI profile for the DASISH Questionnaire Design and Documentation Tool(QDDT) v1.0 for the element QuestionItem - working draft.
                     The profile includes specified elements for QuestionItem and its referenced elements
@@ -49,7 +50,7 @@
             <r:Purpose>
                 <r:Content xml:lang="en-GB">The purpose of the master profile is for developers to look at, and could also be used to check the tool’s compliance with the profile</r:Content>
             </r:Purpose>
-            <pr:XPathVersion>0.1</pr:XPathVersion>
+            <pr:XPathVersion>1.0</pr:XPathVersion>
             <pr:DDINamespace>3.2</pr:DDINamespace>
             <pr:XMLPrefixMap>
                 <pr:XMLPrefix>c</pr:XMLPrefix>
@@ -215,11 +216,11 @@
                 </pr:Instructions>
             </pr:Used>
             <pr:Used xpath="/DDIInstance/g:ResourcePackage/d:QuestionScheme/d:QuestionItem/r:BasedOnObject"/>
+            <pr:Used xpath="/DDIInstance/g:ResourcePackage/d:QuestionScheme/d:QuestionItem/r:BasedOnObject/r:BasedOnReference"/>
             <pr:Used xpath="/DDIInstance/g:ResourcePackage/d:QuestionScheme/d:QuestionItem/r:BasedOnObject/r:BasedOnReference/r:Agency"/>
             <pr:Used xpath="/DDIInstance/g:ResourcePackage/d:QuestionScheme/d:QuestionItem/r:BasedOnObject/r:BasedOnReference/r:ID"/>
             <pr:Used xpath="/DDIInstance/g:ResourcePackage/d:QuestionScheme/d:QuestionItem/r:BasedOnObject/r:BasedOnReference/r:Version"/>
             <pr:Used xpath="/DDIInstance/g:ResourcePackage/d:QuestionScheme/d:QuestionItem/r:BasedOnObject/r:BasedOnReference/r:URN"/>
-            <pr:Used xpath="/DDIInstance/g:ResourcePackage/d:QuestionScheme/d:QuestionItem/r:BasedOnObject/r:BasedOnReference/r:TypeOfObject"/>
             <pr:Used xpath="/DDIInstance/g:ResourcePackage/d:QuestionScheme/d:QuestionItem/r:BasedOnObject/r:BasedOnReference/r:TypeOfObject" defaultValue="QuestionItem" fixedValue="true"/>
             <pr:Used xpath="/DDIInstance/g:ResourcePackage/d:QuestionScheme/d:QuestionItem/r:BasedOnObject/r:BasedOnRationaleDescription"/>
             <pr:Used xpath="/DDIInstance/g:ResourcePackage/d:QuestionScheme/d:QuestionItem/r:BasedOnObject/r:BasedOnRationaleCode"/>
@@ -298,12 +299,12 @@
             <pr:Used xpath="/DDIInstance/g:ResourcePackage/d:QuestionScheme/d:QuestionItem/d:StructuredMixedResponseDomain/d:ResponseDomainInMixed/d:MissingValueDomainReference/r:ID"/>
             <pr:Used xpath="/DDIInstance/g:ResourcePackage/d:QuestionScheme/d:QuestionItem/d:StructuredMixedResponseDomain/d:ResponseDomainInMixed/d:MissingValueDomainReference/r:Version"/>
             <pr:Used xpath="/DDIInstance/g:ResourcePackage/d:QuestionScheme/d:QuestionItem/d:StructuredMixedResponseDomain/d:ResponseDomainInMixed/d:MissingValueDomainReference/r:URN"/>
-            <pr:Used xpath="/DDIInstance/g:ResourcePackage/d:QuestionScheme/d:QuestionItem/d:StructuredMixedResponseDomain/d:ResponseDomainInMixed/d:MissingValueDomainReference/r:TypeOfObject" defaultValue="ManagedMissingCodeRepresentation" fixedValue="true"/>
+            <pr:Used xpath="/DDIInstance/g:ResourcePackage/d:QuestionScheme/d:QuestionItem/d:StructuredMixedResponseDomain/d:ResponseDomainInMixed/d:MissingValueDomainReference/r:TypeOfObject" defaultValue="MissingCodeRepresentation" fixedValue="true"/>
             <pr:Used xpath="/DDIInstance/g:ResourcePackage/d:QuestionScheme/d:QuestionItem/r:ConceptReference/r:Agency"/>
             <pr:Used xpath="/DDIInstance/g:ResourcePackage/d:QuestionScheme/d:QuestionItem/r:ConceptReference/r:ID"/>
             <pr:Used xpath="/DDIInstance/g:ResourcePackage/d:QuestionScheme/d:QuestionItem/r:ConceptReference/r:Version"/>
             <pr:Used xpath="/DDIInstance/g:ResourcePackage/d:QuestionScheme/d:QuestionItem/r:ConceptReference/r:URN"/>
-            <pr:Used xpath="/DDIInstance/g:ResourcePackage/d:QuestionScheme/d:QuestionItem/r:ConceptReference/r:URN/r:TypeOfObject" defaultValue="Concept" fixedValue="true"/>
+            <pr:Used xpath="/DDIInstance/g:ResourcePackage/d:QuestionScheme/d:QuestionItem/r:ConceptReference/r:TypeOfObject" defaultValue="Concept" fixedValue="true"/>
             <pr:Used xpath="/DDIInstance/g:ResourcePackage/d:QuestionScheme/d:QuestionItemReference"/>
             <pr:Used xpath="/DDIInstance/g:ResourcePackage/d:QuestionScheme/d:QuestionItemReference/r:Agency"/>
             <pr:Used xpath="/DDIInstance/g:ResourcePackage/d:QuestionScheme/d:QuestionItemReference/r:ID"/>
@@ -331,6 +332,7 @@
             <pr:Used xpath="/DDIInstance/g:ResourcePackage/l:CodeListScheme/l:CodeList/r:URN"/>
             <pr:Used xpath="/DDIInstance/g:ResourcePackage/l:CodeListScheme/l:CodeList/r:VersionRationale"/>
             <pr:Used xpath="/DDIInstance/g:ResourcePackage/l:CodeListScheme/l:CodeList/r:BasedOnObject"/>
+            <pr:Used xpath="/DDIInstance/g:ResourcePackage/l:CodeListScheme/l:CodeList/r:BasedOnObject/r:BasedOnReference"/>
             <pr:Used xpath="/DDIInstance/g:ResourcePackage/l:CodeListScheme/l:CodeList/r:BasedOnObject/r:BasedOnReference/r:Agency"/>
             <pr:Used xpath="/DDIInstance/g:ResourcePackage/l:CodeListScheme/l:CodeList/r:BasedOnObject/r:BasedOnReference/r:ID"/>
             <pr:Used xpath="/DDIInstance/g:ResourcePackage/l:CodeListScheme/l:CodeList/r:BasedOnObject/r:BasedOnReference/r:Version"/>
@@ -347,7 +349,6 @@
             <pr:Used xpath="/DDIInstance/g:ResourcePackage/l:CodeListScheme/l:CodeList/r:CategorySchemeReference/URN"/>
             <pr:Used xpath="/DDIInstance/g:ResourcePackage/l:CodeListScheme/l:CodeList/r:CategorySchemeReference/TypeOfObject" defaultValue="CategoryScheme" fixedValue="true"/>
             <pr:Used xpath="/DDIInstance/g:ResourcePackage/l:CodeListScheme/l:CodeList/l:Code"/>
-            <pr:Used xpath="/DDIInstance/g:ResourcePackage/l:CodeListScheme/l:CodeList/l:Code/r:URN"/>
             <pr:Used xpath="/DDIInstance/g:ResourcePackage/l:CodeListScheme/l:CodeList/l:Code/r:Agency"/>
             <pr:Used xpath="/DDIInstance/g:ResourcePackage/l:CodeListScheme/l:CodeList/l:Code/r:ID"/>
             <pr:Used xpath="/DDIInstance/g:ResourcePackage/l:CodeListScheme/l:CodeList/l:Code/r:Version"/>
@@ -380,11 +381,16 @@
             <pr:Used xpath="/DDIInstance/g:ResourcePackage/l:CategoryScheme/l:Category/r:Version/r:URN"/>
             <pr:Used xpath="/DDIInstance/g:ResourcePackage/l:CategoryScheme/l:Category/r:VersionRationale"/>   
             <pr:Used xpath="/DDIInstance/g:ResourcePackage/l:CategoryScheme/l:Category/r:BasedOnObject"/>
+            <pr:Used xpath="/DDIInstance/g:ResourcePackage/l:CategoryScheme/l:Category/r:BasedOnObject/r:BasedOnReference/r:Agency"/>
+            <pr:Used xpath="/DDIInstance/g:ResourcePackage/l:CategoryScheme/l:Category/r:BasedOnObject/r:BasedOnReference/r:ID"/>
+            <pr:Used xpath="/DDIInstance/g:ResourcePackage/l:CategoryScheme/l:Category/r:BasedOnObject/r:BasedOnReference/r:Version"/>
+            <pr:Used xpath="/DDIInstance/g:ResourcePackage/l:CategoryScheme/l:Category/r:BasedOnObject/r:BasedOnReference/r:URN"/>
             <pr:Used xpath="/DDIInstance/g:ResourcePackage/l:CategoryScheme/l:Category/r:BasedOnObject/r:BasedOnReference"/>
             <pr:Used xpath="/DDIInstance/g:ResourcePackage/l:CategoryScheme/l:Category/r:BasedOnObject/r:BasedOnReference/r:TypeOfObject" defaultValue="Category" fixedValue="true"/>
             <pr:Used xpath="/DDIInstance/g:ResourcePackage/l:CategoryScheme/l:Category/r:BasedOnObject/r:BasedOnRationaleDescription"/>
-            <pr:Used xpath="/DDIInstance/g:ResourcePackage/l:CategoryScheme/l:Category/r:BasedOnObject//r:BasedOnRationaleCode"/>
+            <pr:Used xpath="/DDIInstance/g:ResourcePackage/l:CategoryScheme/l:Category/r:BasedOnObject/r:BasedOnRationaleCode"/>
             <pr:Used xpath="/DDIInstance/g:ResourcePackage/l:CategoryScheme/l:Category/l:CategoryName"/>
+            <pr:Used xpath="/DDIInstance/g:ResourcePackage/l:CategoryScheme/l:Category/r:Label"/>
             <pr:Used xpath="/DDIInstance/g:ResourcePackage/l:CategoryScheme/l:Category/r:Description"/>
             
             <!-- @*@*@*@*@*@ ManagedRepresentationScheme @*@*@*@*@*@  -->
@@ -408,9 +414,13 @@
             <pr:Used xpath="/DDIInstance/g:ResourcePackage/r:ManagedRepresentationScheme/r:ManagedScaleRepresentation/r:VersionRationale"/>
             <pr:Used xpath="/DDIInstance/g:ResourcePackage/r:ManagedRepresentationScheme/r:ManagedScaleRepresentation/r:BasedOnObject"/>
             <pr:Used xpath="/DDIInstance/g:ResourcePackage/r:ManagedRepresentationScheme/r:ManagedScaleRepresentation/r:BasedOnObject/r:BasedOnReference"/>
+            <pr:Used xpath="/DDIInstance/g:ResourcePackage/r:ManagedRepresentationScheme/r:ManagedScaleRepresentation/r:BasedOnObject/r:BasedOnReference/r:Agency"/>
+            <pr:Used xpath="/DDIInstance/g:ResourcePackage/r:ManagedRepresentationScheme/r:ManagedScaleRepresentation/r:BasedOnObject/r:BasedOnReference/r:ID"/>
+            <pr:Used xpath="/DDIInstance/g:ResourcePackage/r:ManagedRepresentationScheme/r:ManagedScaleRepresentation/r:BasedOnObject/r:BasedOnReference/r:Version"/>
+            <pr:Used xpath="/DDIInstance/g:ResourcePackage/r:ManagedRepresentationScheme/r:ManagedScaleRepresentation/r:BasedOnObject/r:BasedOnReference/r:URN"/>
             <pr:Used xpath="/DDIInstance/g:ResourcePackage/r:ManagedRepresentationScheme/r:ManagedScaleRepresentation/r:BasedOnObject/r:BasedOnReference/r:TypeOfObject" defaultValue="ManagedScaleRepresentation" fixedValue="true"/>
             <pr:Used xpath="/DDIInstance/g:ResourcePackage/r:ManagedRepresentationScheme/r:ManagedScaleRepresentation/r:BasedOnObject/r:BasedOnRationaleDescription"/>
-            <pr:Used xpath="/DDIInstance/g:ResourcePackage/r:ManagedRepresentationScheme/r:ManagedScaleRepresentation/r:BasedOnObject//r:BasedOnRationaleCode"/>
+            <pr:Used xpath="/DDIInstance/g:ResourcePackage/r:ManagedRepresentationScheme/r:ManagedScaleRepresentation/r:BasedOnObject/r:BasedOnRationaleCode"/>
             <pr:Used xpath="/DDIInstance/g:ResourcePackage/r:ManagedRepresentationScheme/r:ManagedScaleRepresentation/r:ManagedScaleRepresentationName"/>  
             <pr:Used xpath="/DDIInstance/g:ResourcePackage/r:ManagedRepresentationScheme/r:ManagedScaleRepresentation/r:Description"/>
             <pr:Used xpath="/DDIInstance/g:ResourcePackage/r:ManagedRepresentationScheme/r:ManagedScaleRepresentation/r:ScaleDimension"/>
@@ -427,13 +437,14 @@
             <pr:Used xpath="/DDIInstance/g:ResourcePackage/r:ManagedRepresentationScheme/r:ManagedNumericRepresentation/r:URN"/>
             <pr:Used xpath="/DDIInstance/g:ResourcePackage/r:ManagedRepresentationScheme/r:ManagedNumericRepresentation/r:Version"/>
             <pr:Used xpath="/DDIInstance/g:ResourcePackage/r:ManagedRepresentationScheme/r:ManagedNumericRepresentation/r:VersionRationale"/>
-            <pr:Used xpath="/DDIInstance/g:ResourcePackage/r:ManagedRepresentationScheme/r:ManagedNumericRepresentation/r:VersionRationale/r:RationaleDescription"/>
-            <pr:Used xpath="/DDIInstance/g:ResourcePackage/r:ManagedRepresentationScheme/r:ManagedNumericRepresentation/r:VersionRationale/r:RationaleCode"/>
             <pr:Used xpath="/DDIInstance/g:ResourcePackage/r:ManagedRepresentationScheme/r:ManagedNumericRepresentation/r:BasedOnObject"/>
+            <pr:Used xpath="/DDIInstance/g:ResourcePackage/r:ManagedRepresentationScheme/r:ManagedNumericRepresentation/r:BasedOnObject/r:BasedOnReference/r:Agency"/>
+            <pr:Used xpath="/DDIInstance/g:ResourcePackage/r:ManagedRepresentationScheme/r:ManagedNumericRepresentation/r:BasedOnObject/r:BasedOnReference/r:ID"/>
+            <pr:Used xpath="/DDIInstance/g:ResourcePackage/r:ManagedRepresentationScheme/r:ManagedNumericRepresentation/r:BasedOnObject/r:BasedOnReference/r:Version"/>
+            <pr:Used xpath="/DDIInstance/g:ResourcePackage/r:ManagedRepresentationScheme/r:ManagedNumericRepresentation/r:BasedOnObject/r:BasedOnReference/r:URN"/>
             <pr:Used xpath="/DDIInstance/g:ResourcePackage/r:ManagedRepresentationScheme/r:ManagedNumericRepresentation/r:BasedOnObject/r:BasedOnReference"/>
             <pr:Used xpath="/DDIInstance/g:ResourcePackage/r:ManagedRepresentationScheme/r:ManagedNumericRepresentation/r:BasedOnObject/r:BasedOnReference/r:TypeOfObject" defaultValue="ManagedNumericRepresentation" fixedValue="true"/>
             <pr:Used xpath="/DDIInstance/g:ResourcePackage/r:ManagedRepresentationScheme/r:ManagedNumericRepresentation/r:BasedOnObject/r:BasedOnRationaleDescription"/>
-            <pr:Used xpath="/DDIInstance/g:ResourcePackage/r:ManagedRepresentationScheme/r:ManagedNumericRepresentation/r:BasedOnObject/r:BasedOnRationaleDescription/r:String"/>
             <pr:Used xpath="/DDIInstance/g:ResourcePackage/r:ManagedRepresentationScheme/r:ManagedNumericRepresentation/r:BasedOnObject/r:BasedOnRationaleCode"/>
             <pr:Used xpath="/DDIInstance/g:ResourcePackage/r:ManagedRepresentationScheme/r:ManagedNumericRepresentation/r:ManagedNumericRepresentationName"/> 
             <pr:Used xpath="/DDIInstance/g:ResourcePackage/r:ManagedRepresentationScheme/r:ManagedNumericRepresentation/r:Description"/>
@@ -450,9 +461,13 @@
             <pr:Used xpath="/DDIInstance/g:ResourcePackage/r:ManagedRepresentationScheme/r:ManagedTextRepresentation/r:VersionRationale"/>
             <pr:Used xpath="/DDIInstance/g:ResourcePackage/r:ManagedRepresentationScheme/r:ManagedTextRepresentation/r:BasedOnObject"/>
             <pr:Used xpath="/DDIInstance/g:ResourcePackage/r:ManagedRepresentationScheme/r:ManagedTextRepresentation/r:BasedOnObject/r:BasedOnReference"/>
+            <pr:Used xpath="/DDIInstance/g:ResourcePackage/r:ManagedRepresentationScheme/r:ManagedTextRepresentation/r:BasedOnObject/r:BasedOnReference/r:Agency"/>
+            <pr:Used xpath="/DDIInstance/g:ResourcePackage/r:ManagedRepresentationScheme/r:ManagedTextRepresentation/r:BasedOnObject/r:BasedOnReference/r:ID"/>
+            <pr:Used xpath="/DDIInstance/g:ResourcePackage/r:ManagedRepresentationScheme/r:ManagedTextRepresentation/r:BasedOnObject/r:BasedOnReference/Version"/>
+            <pr:Used xpath="/DDIInstance/g:ResourcePackage/r:ManagedRepresentationScheme/r:ManagedTextRepresentation/r:BasedOnObject/r:BasedOnReference/r:URN"/>
             <pr:Used xpath="/DDIInstance/g:ResourcePackage/r:ManagedRepresentationScheme/r:ManagedTextRepresentation/r:BasedOnObject/r:BasedOnReference/r:TypeOfObject" defaultValue="ManagedTextRepresentation" fixedValue="true"/>
             <pr:Used xpath="/DDIInstance/g:ResourcePackage/r:ManagedRepresentationScheme/r:ManagedTextRepresentation/r:BasedOnObject/r:BasedOnRationaleDescription"/>
-            <pr:Used xpath="/DDIInstance/g:ResourcePackage/r:ManagedRepresentationScheme/r:ManagedTextRepresentation/r:BasedOnObject//r:BasedOnRationaleCode"/>
+            <pr:Used xpath="/DDIInstance/g:ResourcePackage/r:ManagedRepresentationScheme/r:ManagedTextRepresentation/r:BasedOnObject/r:BasedOnRationaleCode"/>
             <pr:Used xpath="/DDIInstance/g:ResourcePackage/r:ManagedRepresentationScheme/r:ManagedTextRepresentation/r:ManagedTextRepresentationName"/>
             <pr:Used xpath="/DDIInstance/g:ResourcePackage/r:ManagedRepresentationScheme/r:ManagedTextRepresentation/r:Description"/>
             
@@ -464,47 +479,64 @@
                 </r:Content>
             </pr:Instructions>
             </pr:Used>
-            <pr:Used xpath="/DDIInstance/g:ResourcePackage/r:ManagedRepresentationScheme/r:ManagedMissingValuesRepresentation/r:URN"/>
             <pr:Used xpath="/DDIInstance/g:ResourcePackage/r:ManagedRepresentationScheme/r:ManagedMissingValuesRepresentation/r:Agency"/>
             <pr:Used xpath="/DDIInstance/g:ResourcePackage/r:ManagedRepresentationScheme/r:ManagedMissingValuesRepresentation/r:ID"/>
             <pr:Used xpath="/DDIInstance/g:ResourcePackage/r:ManagedRepresentationScheme/r:ManagedMissingValuesRepresentation/r:Version"/>
+            <pr:Used xpath="/DDIInstance/g:ResourcePackage/r:ManagedRepresentationScheme/r:ManagedMissingValuesRepresentation/r:URN"/>
             <pr:Used xpath="/DDIInstance/g:ResourcePackage/r:ManagedRepresentationScheme/r:ManagedMissingValuesRepresentation/r:VersionRationale"/>
             <pr:Used xpath="/DDIInstance/g:ResourcePackage/r:ManagedRepresentationScheme/r:ManagedMissingValuesRepresentation/r:BasedOnObject"/>
+            <pr:Used xpath="/DDIInstance/g:ResourcePackage/r:ManagedRepresentationScheme/r:ManagedMissingValuesRepresentation/r:BasedOnObject/r:Agency"/>
+            <pr:Used xpath="/DDIInstance/g:ResourcePackage/r:ManagedRepresentationScheme/r:ManagedMissingValuesRepresentation/r:BasedOnObject/r:ID"/>
+            <pr:Used xpath="/DDIInstance/g:ResourcePackage/r:ManagedRepresentationScheme/r:ManagedMissingValuesRepresentation/r:BasedOnObject/r:Version"/>
+            <pr:Used xpath="/DDIInstance/g:ResourcePackage/r:ManagedRepresentationScheme/r:ManagedMissingValuesRepresentation/r:BasedOnObject/r:URN"/>
             <pr:Used xpath="/DDIInstance/g:ResourcePackage/r:ManagedRepresentationScheme/r:ManagedMissingValuesRepresentation/r:BasedOnObject/r:BasedOnReference"/>
             <pr:Used xpath="/DDIInstance/g:ResourcePackage/r:ManagedRepresentationScheme/r:ManagedMissingValuesRepresentation/r:BasedOnObject/r:BasedOnReference/r:TypeOfObject" defaultValue="ManagedMissingValuesRepresentation" fixedValue="true"/>
             <pr:Used xpath="/DDIInstance/g:ResourcePackage/r:ManagedRepresentationScheme/r:ManagedMissingValuesRepresentation/r:BasedOnObject/r:BasedOnRationaleDescription"/>
-            <pr:Used xpath="/DDIInstance/g:ResourcePackage/r:ManagedRepresentationScheme/r:ManagedMissingValuesRepresentation/r:BasedOnObject//r:BasedOnRationaleCode"/>
+            <pr:Used xpath="/DDIInstance/g:ResourcePackage/r:ManagedRepresentationScheme/r:ManagedMissingValuesRepresentation/r:BasedOnObject/r:BasedOnRationaleCode"/>
             <pr:Used xpath="/DDIInstance/g:ResourcePackage/r:ManagedRepresentationScheme/r:ManagedMissingValuesRepresentation/r:ManagedMissingValuesRepresentationName"/>
             <pr:Used xpath="/DDIInstance/g:ResourcePackage/r:ManagedRepresentationScheme/r:ManagedMissingValuesRepresentation/r:Description"/>
             <pr:Used xpath="/DDIInstance/g:ResourcePackage/r:ManagedRepresentationScheme/r:ManagedMissingValuesRepresentation/r:MissingCodeRepresentation"/>
             <pr:Used xpath="/DDIInstance/g:ResourcePackage/r:ManagedRepresentationScheme/r:ManagedMissingValuesRepresentation/r:MissingCodeRepresentation/r:CodelistReference"/>
-            <pr:Used xpath="/DDIInstance/g:ResourcePackage/r:ManagedRepresentationScheme/r:ManagedMissingValuesRepresentation/r:MissingCodeRepresentation/r:CodeListReference/r:URN"/>
             <pr:Used xpath="/DDIInstance/g:ResourcePackage/r:ManagedRepresentationScheme/r:ManagedMissingValuesRepresentation/r:MissingCodeRepresentation/r:CodeListReference/r:Agency"/>
             <pr:Used xpath="/DDIInstance/g:ResourcePackage/r:ManagedRepresentationScheme/r:ManagedMissingValuesRepresentation/r:MissingCodeRepresentation/r:CodeListReference/r:ID"/>
             <pr:Used xpath="/DDIInstance/g:ResourcePackage/r:ManagedRepresentationScheme/r:ManagedMissingValuesRepresentation/r:MissingCodeRepresentation/r:CodeListReference/r:Version"/>
+            <pr:Used xpath="/DDIInstance/g:ResourcePackage/r:ManagedRepresentationScheme/r:ManagedMissingValuesRepresentation/r:MissingCodeRepresentation/r:CodeListReference/r:URN"/>
             <pr:Used xpath="/DDIInstance/g:ResourcePackage/r:ManagedRepresentationScheme/r:ManagedMissingValuesRepresentation/r:MissingCodeRepresentation/r:CodeListReference/r:TypeOfObject" defaultValue="CodeList" fixedValue="true"/> 
             
+            <!-- @*@*@*@*@*@ ConceptScheme @*@*@*@*@*@  -->
+            <pr:Used xpath="/DDIInstance/g:ResourcePackage/c:ConceptScheme"/>
+            
+            <!-- @*@*@*@*@*@ ConceptScheme and identification @*@*@*@*@*@  -->
+            <pr:Used xpath="/DDIInstance/g:ResourcePackage/c:ConceptScheme/r:Agency"/>  
+            <pr:Used xpath="/DDIInstance/g:ResourcePackage/c:ConceptScheme/r:ID"/>     
+            <pr:Used xpath="/DDIInstance/g:ResourcePackage/c:ConceptScheme/r:Version"/>
+            <pr:Used xpath="/DDIInstance/g:ResourcePackage/c:ConceptScheme/r:URN"/>
+            
+            <!-- @*@*@*@*@*@ ConceptScheme and generic elements @*@*@*@*@*@  -->
+            <pr:Used xpath="/DDIInstance/g:ResourcePackage/c:ConceptScheme/c:ConceptSchemeName"/>
+            
             <!-- @*@*@*@*@*@ Concept @*@*@*@*@*@  -->
-            <pr:Used xpath="/DDIInstance/g:ResourcePackage/c:Concept"/>
-            <pr:Used xpath="/DDIInstance/g:ResourcePackage/c:Concept/r:Agency"/>
-            <pr:Used xpath="/DDIInstance/g:ResourcePackage/c:Concept/r:ID"/>
-            <pr:Used xpath="/DDIInstance/g:ResourcePackage/c:Concept/r:Version"/>
-            <pr:Used xpath="/DDIInstance/g:ResourcePackage/c:Concept/r:VersionRationale"/>
-            <pr:Used xpath="/DDIInstance/g:ResourcePackage/c:Concept/r:URN"/>
-            <pr:Used xpath="/DDIInstance/g:ResourcePackage/c:Concept/r:VersionRationale"/>
-            <pr:Used xpath="/DDIInstance/g:ResourcePackage/c:Concept/r:BasedOnObject"/>
-            <pr:Used xpath="/DDIInstance/g:ResourcePackage/c:Concept/r:BasedOnObject/r:BasedOnReference"/> 
-            <pr:Used xpath="/DDIInstance/g:ResourcePackage/c:Concept/r:BasedOnObject/r:BasedOnReference/r:TypeOfObject" defaultValue="Concept" fixedValue="true"/>
-            <pr:Used xpath="/DDIInstance/g:ResourcePackage/c:Concept/r:BasedOnObject/r:BasedOnRationaleDescription"/>
-            <pr:Used xpath="/DDIInstance/g:ResourcePackage/c:Concept/r:BasedOnObject//r:BasedOnRationaleCode"/>
-            <pr:Used xpath="/DDIInstance/g:ResourcePackage/c:Concept/c:ConceptName"/>
-            <pr:Used xpath="/DDIInstance/g:ResourcePackage/c:Concept/c:SubclassOfReference"/>   
-            <pr:Used xpath="/DDIInstance/g:ResourcePackage/c:Concept/c:SubclassOfReference/r:Agency"/>	
-            <pr:Used xpath="/DDIInstance/g:ResourcePackage/c:Concept/c:SubclassOfReference/r:ID"/>	
-            <pr:Used xpath="/DDIInstance/g:ResourcePackage/c:Concept/c:SubclassOfReference/r:URN"/>	
-            <pr:Used xpath="/DDIInstance/g:ResourcePackage/c:Concept/c:SubclassOfReference/r:Version"/>	
-            <pr:Used xpath="/DDIInstance/g:ResourcePackage/c:Concept/c:SubclassOfReference/r:TypeOfObject" defaultValue="Concept" fixedValue="true"/>	      
+            <pr:Used xpath="/DDIInstance/g:ResourcePackage/c:ConceptScheme/c:Concept"/>
+            <pr:Used xpath="/DDIInstance/g:ResourcePackage/c:ConceptScheme/c:Concept/r:Agency"/>
+            <pr:Used xpath="/DDIInstance/g:ResourcePackage/c:ConceptScheme/c:Concept/r:ID"/>
+            <pr:Used xpath="/DDIInstance/g:ResourcePackage/c:ConceptScheme/c:Concept/r:Version"/>
+            <pr:Used xpath="/DDIInstance/g:ResourcePackage/c:ConceptScheme/c:Concept/r:URN"/>
+            <pr:Used xpath="/DDIInstance/g:ResourcePackage/c:ConceptScheme/c:Concept/r:VersionRationale"/>
+            <pr:Used xpath="/DDIInstance/g:ResourcePackage/c:ConceptScheme/c:Concept/r:BasedOnObject"/>
+            <pr:Used xpath="/DDIInstance/g:ResourcePackage/c:ConceptScheme/c:Concept/r:BasedOnObject/r:BasedOnReference/r:Agency"/> 
+            <pr:Used xpath="/DDIInstance/g:ResourcePackage/c:ConceptScheme/c:Concept/r:BasedOnObject/r:BasedOnReference/r:ID"/> 
+            <pr:Used xpath="/DDIInstance/g:ResourcePackage/c:ConceptScheme/c:Concept/r:BasedOnObject/r:BasedOnReference/r:Version"/> 
+            <pr:Used xpath="/DDIInstance/g:ResourcePackage/c:ConceptScheme/c:Concept/r:BasedOnObject/r:BasedOnReference/r:URN"/> 
+            <pr:Used xpath="/DDIInstance/g:ResourcePackage/c:ConceptScheme/c:Concept/r:BasedOnObject/r:BasedOnReference/r:TypeOfObject" defaultValue="Concept" fixedValue="true"/>
+            <pr:Used xpath="/DDIInstance/g:ResourcePackage/c:ConceptScheme/c:Concept/r:BasedOnObject/r:BasedOnRationaleDescription"/>
+            <pr:Used xpath="/DDIInstance/g:ResourcePackage/c:ConceptScheme/c:Concept/r:BasedOnObject/r:BasedOnRationaleCode"/>
+            <pr:Used xpath="/DDIInstance/g:ResourcePackage/c:ConceptScheme/c:Concept/c:ConceptName"/>
+            <pr:Used xpath="/DDIInstance/g:ResourcePackage/c:ConceptScheme/c:Concept/c:SubclassOfReference"/>   
+            <pr:Used xpath="/DDIInstance/g:ResourcePackage/c:ConceptScheme/c:Concept/c:SubclassOfReference/r:Agency"/>	
+            <pr:Used xpath="/DDIInstance/g:ResourcePackage/c:ConceptScheme/c:Concept/c:SubclassOfReference/r:ID"/>	
+            <pr:Used xpath="/DDIInstance/g:ResourcePackage/c:ConceptScheme/c:Concept/c:SubclassOfReference/r:Version"/>	
+            <pr:Used xpath="/DDIInstance/g:ResourcePackage/c:ConceptScheme/c:Concept/c:SubclassOfReference/r:URN"/>	
+            <pr:Used xpath="/DDIInstance/g:ResourcePackage/c:ConceptScheme/c:Concept/c:SubclassOfReference/r:TypeOfObject" defaultValue="Concept" fixedValue="true"/>	      
         </pr:DDIProfile>
     </g:ResourcePackage>
     </DDIInstance>
-            
