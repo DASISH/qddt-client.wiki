@@ -18,4 +18,4 @@ API
 
 DDI master profiles QDDT
 * [QuestionConstruct](https://github.com/DASISH/qddt-client/wiki/QDDT-master-profile-QuestionConstruct,-working-draft,-HO,-2017-03-10)
-* [QuestionItem](https://github.com/DASISH/qddt-client/wiki/QDDT-master-profile-QuestionItem,-working-draft,-HO,-2017-02-22)
+* [QuestionItem](https://github.com/DASISH/qddt-client/wiki/QDDT-master-profile-QuestionItem,-working-draft,-HO,-2017-03-10)
