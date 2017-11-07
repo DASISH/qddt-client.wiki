@@ -2,7 +2,7 @@ Welcome to the qddt-client wiki!
 
 Url to production-server [qddt.nsd.no](https://qddt.nsd.no)
 
-Url to dev-server [qddt-dev.nsd.no](http://qddt-dev.nsd.no/)
+Url to dev-server [qddt-test.nsd.no](https://qddt-test.nsd.no/)
 
 [Developer Guide](https://github.com/DASISH/qddt-client/wiki/Developer-Guide)
 
