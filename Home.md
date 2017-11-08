@@ -18,5 +18,6 @@ Here is a link to the [api ref](https://docs.google.com/spreadsheets/d/1VoHg9Xje
 [save type](https://github.com/DASISH/qddt-client/wiki/Save-type-Controlled-vocabularies)
 
 DDI master profiles QDDT
+* [Sequence](https://github.com/DASISH/qddt-client/wiki/QDDT-master-profile-QDDT master profile Sequence, working draft, HO, 2017-03-10_draft3)
 * [QuestionConstruct](https://github.com/DASISH/qddt-client/wiki/QDDT-master-profile-QuestionConstruct,-working-draft,-HO,-2017-03-10)
 * [QuestionItem](https://github.com/DASISH/qddt-client/wiki/QDDT-master-profile-QuestionItem,-working-draft,-HO,-2017-03-10)
