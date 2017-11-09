@@ -15,7 +15,7 @@ Here is a link to the [api ref](https://docs.google.com/spreadsheets/d/1VoHg9Xje
 
 [General-structure-of-QDDT-DB-model](https://github.com/DASISH/qddt-client/wiki/General-structure-of-QDDT-DB-model)
 
-[save type](https://github.com/DASISH/qddt-client/wiki/Save-type-Controlled-vocabularies)
+[Controlled Vocabularies](https://github.com/DASISH/qddt-client/wiki/Save-type-Controlled-vocabularies)
 
 DDI master profiles QDDT
 
