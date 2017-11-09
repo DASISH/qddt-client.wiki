@@ -1,1 +1,0 @@
-[Save type Controlled vocabularies](https://github.com/DASISH/qddt-client/raw/devel/documents/savetype.pdf)
