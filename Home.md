@@ -1,6 +1,4 @@
-### Welcome to the qddt-client wiki!
-
-[General]
+Welcome to the qddt-client wiki!
 
 Url to production-server [qddt.nsd.no](https://qddt.nsd.no)
 
