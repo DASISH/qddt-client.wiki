@@ -19,6 +19,8 @@ Here is a link to the [api ref](https://docs.google.com/spreadsheets/d/1VoHg9Xje
 
 DDI master profiles QDDT
 
-* [QuestionConstruct](https://github.com/DASISH/qddt-client/wiki/QDDT-master-profile-QuestionConstruct,-working-draft,-HO,-2017-03-10)
-* [QuestionItem](https://github.com/DASISH/qddt-client/wiki/QDDT-master-profile-QuestionItem,-working-draft,-HO,-2017-03-10)
-* [Sequence](https://github.com/DASISH/qddt-client/wiki/QDDT-master-profile-QDDT-master-profile-Sequence,-working-draft,-HO,-2017-03-10_draft3)
+* [QuestionItem](https://github.com/DASISH/qddt-client/blob/devel/documents/QDDT%20master%20profile%20QuestionItem%2C%20working%20draft%2C%20HO%2C%202017-06-27_draft3.xml)
+
+* [QuestionConstruct](https://github.com/DASISH/qddt-client/blob/devel/documents/QDDT%20master%20profile%20QuestionConstruct%2C%20working%20draft%2C%20HO%2C%202017-06-27_draft3.xml)
+
+* [Sequence](https://github.com/DASISH/qddt-client/blob/devel/documents/QDDT%20master%20profile%20Sequence%2C%20working%20draft%2C%20HO%2C%202017-03-10_draft3.xml)
