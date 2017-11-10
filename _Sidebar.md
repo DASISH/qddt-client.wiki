@@ -12,6 +12,6 @@ API
 * [responseCardinality](https://github.com/DASISH/qddt-client/wiki/Usage-of-inputLimit-responseCardinality-in-different-classes)
 * [QuestionItem](https://github.com/DASISH/qddt-client/wiki/QuestionItem)
 
-[QDDT User Roles](https://github.com/DASISH/qddt-client/wiki/QDDT-user-roles)
+[QDDT User Acess Rights](https://github.com/DASISH/qddt-client/blob/devel/documents/QDDT.User.Access.Rights-1.pdf)
 
 
