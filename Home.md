@@ -4,7 +4,7 @@ Url to production-server [qddt.nsd.no](https://qddt.nsd.no)
 
 Url to dev-server [qddt-test.nsd.no](https://qddt-test.nsd.no/)
 
-For developers 
+For developers: 
 
 [Developer Guide](https://github.com/DASISH/qddt-client/wiki/Developer-Guide)
 
@@ -13,6 +13,8 @@ Here is a link to the [api ref](https://docs.google.com/spreadsheets/d/1VoHg9Xje
 [Materialize design CSS](http://materializecss.com/)
 
 [General-structure-of-QDDT-DB-model](https://github.com/DASISH/qddt-client/wiki/General-structure-of-QDDT-DB-model)
+
+For users:
 
 [QVDB-QDDT-core-domain-model](https://github.com/DASISH/qddt-client/blob/devel/documents/QVDB_QDDT%20class%20domain%20model.pdf)
 
