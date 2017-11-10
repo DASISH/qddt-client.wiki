@@ -11,7 +11,7 @@ Here is a link to the [api ref](https://docs.google.com/spreadsheets/d/1VoHg9Xje
 
 [Materialize design CSS](http://materializecss.com/)
 
-[QVDB-QDDT-core-domain-model](https://github.com/DASISH/qddt-client/blob/devel/documents/QVDB_QDDT class domain model.pdf)
+[QVDB-QDDT-core-domain-model]()
 
 [General-structure-of-QDDT-DB-model](https://github.com/DASISH/qddt-client/wiki/General-structure-of-QDDT-DB-model)
 
