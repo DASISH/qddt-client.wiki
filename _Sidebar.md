@@ -1,7 +1,7 @@
 [Home](https://github.com/DASISH/qddt-client/wiki)
 
 API
-* [API ref](https://github.com/DASISH/qddt-client/wiki/Api-ref)
+* [API ref](https://github.com/DASISH/qddt-client/wiki/Rest-Api-Ref)
 * [API Queries](https://github.com/DASISH/qddt-client/wiki/Api-queries)
 * [Json Responsedomain](https://github.com/DASISH/qddt-client/wiki/Json-Responsedomain)
 * [Json Question-Construct](https://github.com/DASISH/qddt-client/wiki/Question-Construct-%28Controlconstruct%29)
