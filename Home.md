@@ -24,8 +24,8 @@ For users:
 
 DDI master profiles QDDT
 
-* [QuestionItem](https://github.com/DASISH/qddt-client/blob/devel/documents/QDDT%20master%20profile%20QuestionItem%2C%20working%20draft%2C%20HO%2C%202017-06-27_draft3.xml)
+* [QuestionItem](https://github.com/DASISH/qddt-client/blob/devel/documents/QDDT%20master%20profile%20QuestionItem%2C%20working%20draft%2C%20HO%2C%202017-06-27_draft4.xml)
 
-* [QuestionConstruct](https://github.com/DASISH/qddt-client/blob/devel/documents/QDDT%20master%20profile%20QuestionConstruct%2C%20working%20draft%2C%20HO%2C%202017-06-27_draft3.xml)
+* [QuestionConstruct](https://github.com/DASISH/qddt-client/blob/devel/documents/QDDT%20master%20profile%20QuestionConstruct%2C%20working%20draft%2C%20HO%2C%202017-06-27_draft4.xml)
 
 * [Sequence](https://github.com/DASISH/qddt-client/blob/devel/documents/QDDT%20master%20profile%20Sequence%2C%20working%20draft%2C%20HO%2C%202017-03-10_draft3.xml)
