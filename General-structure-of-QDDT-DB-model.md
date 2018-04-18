@@ -5,7 +5,7 @@ Comments, Groups, Agent and UserAccess is hidden
 
 * A Survey is a root element of this model. Every Survey has atleast one Study and one Instrument.
   * A Study will have of one or more Modules.
-    * An [Instrument](https://github.com/DASISH/qddt-client/wiki/Instrument) will have a ordered list of Questions, contained in Question constructs (Control Constructs).
+    * An [Instrument](https://github.com/DASISH/qddt-client/wiki/Instrument) will have a ordered list of Questions, contained in Question constructs ([Control Constructs](https://github.com/DASISH/qddt-client/wiki/Question-Construct-(ControlConstruct))).
     * A Questionnaire module (Topic Group) will have one or more Concepts.
       * A Concept consist of one or more [QuestionItems](https://github.com/DASISH/qddt-client/wiki/QuestionItem).
         * Every QuestionItem will have a [Responsedomain](https://github.com/DASISH/qddt-client/wiki/Responsedomains). 
