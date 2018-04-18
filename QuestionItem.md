@@ -1,4 +1,4 @@
-![questionItem model](http://i.imgur.com/0cpul6n.png)
+![questionItem model](https://github.com/DASISH/qddt-service/blob/master/docs/diagrams/questionitem.png)
 
 QuestionItem is a wrapper of question, responsedomain and their versions.
 
