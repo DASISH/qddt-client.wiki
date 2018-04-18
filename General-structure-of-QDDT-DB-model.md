@@ -8,5 +8,4 @@ Comments, Groups, Agent and UserAccess is hidden
     * An Instrument will have a ordered list of Questions, contained in Question constructs (Control Constructs).
     * A Questionnaire module (Topic Group) will have one or more Concepts.
       * A Concept consist of one or more QuestionItems.
-        * Every QuestionItem will have one or more Questions. 
-          * Every QuestionItem will have a [Responsedomain](https://github.com/DASISH/qddt-client/wiki/Responsedomains). 
+        * Every QuestionItem will have a [Responsedomain](https://github.com/DASISH/qddt-client/wiki/Responsedomains). 
