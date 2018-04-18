@@ -1,7 +1,7 @@
 This is a simplified view of the datamodel
 Comments, Groups, Agent and UserAccess is hidden
 
-[[https://github.com/DASISH/qddt-service/blob/master/docs/qddt-data-model-simple.jpg|alt=
+[[https://github.com/DASISH/qddt-service/blob/master/docs/qddt-data-model-simple.jpg]]
 
 * A Survey is a root element of this model. Every Survey has atleast one Study and one Instrument.
   * A Study will have of one or more Modules.
