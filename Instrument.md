@@ -1,0 +1,1 @@
+![Instrument](https://github.com/DASISH/qddt-service/blob/master/docs/diagrams/instrument.png)
