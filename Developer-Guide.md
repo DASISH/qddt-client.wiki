@@ -46,7 +46,7 @@ The core components of QDDT client is in Directory src/. The components include
 │   ├───construct-question  
 │   ├───construct-sequence  
 │   ├───controlconstruct  
-│   ├───core  
+│   ├───core  --> hold components for login, errors interceptors and  guards.  
 │   ├───home  
 │   │   ├───concept  
 │   │   ├───copysource  
@@ -55,24 +55,23 @@ The core components of QDDT client is in Directory src/. The components include
 │   │   └───topic  
 │   ├───instrument  
 │   ├───menu  
-│   ├───preview  
+│   ├───preview  --> has lots of components for displaying DDI elements, they are used all over the place.  
 │   ├───publication  
 │   ├───question  
 │   ├───responsedomain  
 │   ├───selectors  
 │   ├───selectors-dialog  
-│   ├───shared  
-│   ├───template  
+│   ├───shared  --> is used if a component is referenced by many modules.  
+│   ├───template  --> holds components that are used to simplify list details views used in the left side menu.  
 │   └───user  
 ├───assets  
 └───environments  
 
-Each component has a [modules](https://angular.io/docs/ts/latest/guide/architecture.html#!#modules) which pack all functionality of one component together.  
-Shared is used if a component is referenced by many modules.  
-Core hold components for login, errors interceptors and  guards.  
-Preview has lots of components for displaying DDI elements, they are used all over the place.  
 Selectors and Selectors-dialog are componentes made to search and select different elements and revisions.  
-Template holds components that are used to simplify list details views used in the left side menu.  
+
+
+Each component has a [modules](https://angular.io/docs/ts/latest/guide/architecture.html#!#modules) which pack all functionality of one component together.  
+
 
 # Running unit tests
 
