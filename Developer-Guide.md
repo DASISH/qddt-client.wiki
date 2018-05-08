@@ -55,14 +55,14 @@ The core components of QDDT client is in Directory src/. The components include
 │   │   └───topic  
 │   ├───instrument  
 │   ├───menu  
-│   ├───preview  --> has lots of components for displaying DDI elements, they are used all over the place.  
+│   ├───preview  --> has lots of components for displaying DDI elements, they are used all over.  
 │   ├───publication  
 │   ├───question  
 │   ├───responsedomain  
 │   ├───selectors  
 │   ├───selectors-dialog  
 │   ├───shared  --> is used if a component is referenced by many modules.  
-│   ├───template  --> holds components that are used to simplify list details views used in the left side menu.  
+│   ├───template  --> components that are used to simplify list details views used in the left side menu.  
 │   └───user  
 ├───assets  
 └───environments  
