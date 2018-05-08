@@ -58,20 +58,20 @@ The core components of QDDT client is in Directory src/. The components include
 ├───assets  
 └───environments  
 
-Each component has a [modules](https://angular.io/docs/ts/latest/guide/architecture.html#!#modules) which pack all functionality of one component together. 
-Shared is used if a component is referenced by many modules.
-Core hold components for login, errors interceptors and  guards
-Preview has lots of components for displaying DDI elements, they are used all over the place.
-Selectors and Selectors-dialog are componentes made to search and select different elements and revisions.
-Template holds components that are used to simplify list details views used in the left side menu.
+Each component has a [modules](https://angular.io/docs/ts/latest/guide/architecture.html#!#modules) which pack all functionality of one component together.  
+Shared is used if a component is referenced by many modules.  
+Core hold components for login, errors interceptors and  guards.  
+Preview has lots of components for displaying DDI elements, they are used all over the place.  
+Selectors and Selectors-dialog are componentes made to search and select different elements and revisions.  
+Template holds components that are used to simplify list details views used in the left side menu.  
 
-Running unit tests
+# Running unit tests
 
-ng test
+## ng test
 
 Tests will execute after a build is executed via Karma, and it will automatically watch your files for changes. You can run tests a single time via --watch=false or --single-run.
 Running end-to-end tests
 
-ng e2e
+## ng e2e
 
 Before running the tests make sure you are serving the app via ng serve. End-to-end tests are run via Protractor.
