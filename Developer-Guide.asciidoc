@@ -30,7 +30,7 @@ The code completely follows the requirement of Angular style. It's reached by [c
 QDDT client uses the [angular-cli](https://cli.angular.io/) project setup.
 
 # Components
-The core components of QDDT client is in Directory src/. The components include 
+The core components of QDDT client is in Directory src/. The components include   
 ├───app  
 │   ├───category  
 │   ├───category-missing  
