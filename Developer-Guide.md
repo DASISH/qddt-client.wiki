@@ -37,19 +37,7 @@ The core components of QDDT client is in Directory src/. The components include
 │   ├───construct-question  
 │   ├───construct-sequence  
 │   ├───controlconstruct  
-│   │   ├───condition  
-│   │   ├───instruction  
-│   │   ├───statement  
-│   │   └───universe  
 │   ├───core  
-│   │   ├───errorhandler  
-│   │   ├───global  
-│   │   ├───guard  
-│   │   ├───interceptor  
-│   │   ├───login  
-│   │   ├───pagenotfound  
-│   │   ├───resetpassword  
-│   │   └───user  
 │   ├───home  
 │   │   ├───concept  
 │   │   ├───copysource  
@@ -59,48 +47,15 @@ The core components of QDDT client is in Directory src/. The components include
 │   ├───instrument  
 │   ├───menu  
 │   ├───preview  
-│   │   ├───concept  
-│   │   ├───controlconstruct  
-│   │   ├───instrument  
-│   │   ├───publication  
-│   │   ├───questionitem  
-│   │   ├───responsedomain  
-│   │   ├───study  
-│   │   ├───surveyprogram  
-│   │   └───topicgroup  
 │   ├───publication  
 │   ├───question  
 │   ├───responsedomain  
 │   ├───selectors  
-│   │   ├───searchcollection  
-│   │   ├───searchcollectionrevisoin  
-│   │   ├───selectitemrevision  
-│   │   └───selectrevision  
 │   ├───selectors-dialog  
-│   │   ├───missing  
-│   │   ├───question  
-│   │   └───responsdomain  
 │   ├───shared  
-│   │   ├───author  
-│   │   ├───autocomplete  
-│   │   ├───classes  
-│   │   ├───comment  
-│   │   ├───compare  
-│   │   ├───conceptref  
-│   │   ├───confim-delete  
-│   │   ├───directive  
-│   │   ├───footer  
-│   │   ├───form-errors  
-│   │   ├───pagination  
-│   │   ├───rational  
-│   │   ├───revision  
-│   │   ├───table  
-│   │   ├───toc  
-│   │   └───version  
 │   ├───template  
 │   └───user  
 ├───assets  
-│   └───images  
 └───environments  
 
 Each component has a [modules](https://angular.io/docs/ts/latest/guide/architecture.html#!#modules) which pack all functionality of one component together. However, SharedModule is used if a component is referenced by many modules.
