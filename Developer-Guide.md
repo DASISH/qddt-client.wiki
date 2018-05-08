@@ -20,9 +20,12 @@ git clone https://github.com/DASISH/qddt-client.git
 # install the project's dependencies
 npm install
 # watches your files and uses livereload by default
-npm start
-# prod build
-npm run build.prod
+ng serve
+# build stage
+ng build --c=stage
+# build production
+ng build --prod
+
 ```
 The two arguments of commandline is api and base. Argument api is used to specify the address of the QDDT backend link. Argument base is used to add a base path before the Angular router. For example,
 ```bash
