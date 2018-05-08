@@ -24,7 +24,7 @@ npm run build.prod -- --base=/qddt-client/ --api=https://qddt-test.nsd.no/api/
 ```
 
 # Code style
-The code completely follows the requirement of Angular style. It's reached by [codelyzer](https://github.com/mgechev/codelyzer).
+The code completely follows the requirement of Angular style. It's reached by [tslint](https://palantir.github.io/tslint/).
 
 # Application Structure
 QDDT client uses the [angular-cli](https://github.com/angular/angular-cli/wiki) project setup.
