@@ -16,11 +16,12 @@ Here is a link to the [api ref](https://docs.google.com/spreadsheets/d/1VoHg9Xje
 
 ## For users:
 
-[QVDB-QDDT-core-domain-model](https://github.com/DASISH/qddt-client/blob/devel/documents/QVDB_QDDT%20class%20domain%20model.pdf)
 
-[Controlled Vocabularies](https://github.com/DASISH/qddt-client/blob/devel/documents/Controlled%20Vocabularies%20used%20in%20the%20QDDT%20v2.pdf)
+* [Domian Model QVDB / QDDT ](https://github.com/DASISH/qddt-client/blob/devel/documents/QVDB_QDDT_domain_model.pdf) 
+* [Controlled Vocabularies](https://github.com/DASISH/qddt-client/blob/devel/documents/Controlled_Vocabularies_v2.pdf)
+* [Versioning](https://github.com/DASISH/qddt-client/blob/devel/documents/Versioning_in_the_QDDT_v2.pdf)
 
-[Versioning in the QDDT](https://github.com/DASISH/qddt-client/blob/devel/documents/Versioning%20in%20the%20QDDT%20v2.1.pdf)
+* [QDDT User Acess Rights](https://github.com/DASISH/qddt-client/blob/devel/documents/User_Access_Rights.pdf)
 
 ### DDI master profiles QDDT
 
