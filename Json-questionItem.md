@@ -10,6 +10,7 @@ responseDomainName is included in the questionItem Json to simplify list view of
     responseDomainRevision:15
 
 conceptRefs are not always filed in .
+ [responsdomains](https://github.com/DASISH/qddt-client/wiki/Json-Responsedomain)
 
     {
         "id": "8b85b739-c30c-4bef-bf79-e3ca20099e3f",
@@ -24,7 +25,7 @@ conceptRefs are not always filed in .
         "changeComment": "New element status",
         "comments": [],
         "classKind": "QUESTION_ITEM",
-        "responseDomain": {},
+        "responseDomain": {…},
         "responseDomainRevision": 15,
         "responseDomainName": "Scale 11-2",
         "question": "Hvor langt ville du dratt den?",
