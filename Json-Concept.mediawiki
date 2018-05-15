@@ -8,8 +8,9 @@
 
 
     {
-        "id" : "11111111-1111-1111-1111-11111111111111",
-      "name" : "Fjerde- original",
+      "archived" : false
+      "id" : "11111111-1111-1111-1111-11111111111111",
+      "name" : "concept name",
       "modified" : 1525539588572,
       "modifiedBy" : {},
       "agency" : {},
@@ -26,8 +27,8 @@
         "elementId" : "8b85b739-c30c-4bef-bf79-e3ca20099e3f",
         "elementRevision" : 16,
         "name" : "Q001",
-        "element" : {} ,
-        "version" : {}    
+        "version" : {} ,   
+        "element" : {} 
       } ],
       "comments" : [ ],
       "children" : [ ],
@@ -43,5 +44,4 @@
           }
         }
       },
-      "archived" : false
     }
