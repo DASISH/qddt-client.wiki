@@ -7,16 +7,16 @@ This is the content of a responsedomain
     responseCardinality : {minimum: "1", maximum: "1"}
     responseKind : "SCALE"|"LIST"|"NUMBER"|"TEXT"|"DATETIME"|"MIXED"
 
-
+Different responskind will use responseCardinality differently and displayLayout is only in use by SCALE domains.
 
     {
 	"id" : "a9fe6c58-57d1-1faf-8157-d1f796d8000d",
 	"modified" :1525529633936 ,
-	"modifiedBy" : {},
-	"agency" : {},
+	"modifiedBy" : {…},
+	"agency" : {…},
 	"name" : "First RD",
 	"basedOnObject" : null,
-	"version" : {"major" : 3,"minor" : 0,"versionLabel" : ""},
+	"version" : {…},
 	"changeKind" : "CONCEPTUAL",
 	"changeComment" : "testing2",
 	"description" : "scale 1-11",
