@@ -1,4 +1,12 @@
 
+    classKind:"QUESTION_ITEM"
+    conceptRefs:[{name: "Fjerde- original", id: "839cc19e-b966-4bcc-afe9-7994a9828722",…},…]
+    intent:"question intent"
+    question:"question text?"
+    responseDomain:{id: "74b9be7d-dd7a-4ffd-9340-1456fce4517b", modified: 1525037373929,…}
+    responseDomainName:"Scale 11-2"
+    responseDomainRevision:15
+
 
     {
         "id": "8b85b739-c30c-4bef-bf79-e3ca20099e3f",
