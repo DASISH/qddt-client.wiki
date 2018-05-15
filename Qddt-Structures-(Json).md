@@ -18,6 +18,9 @@ And many entities will have the following, which indicates that these entities c
 
 In the overview I will omit these elements, so it will be easier to see what is unique with each class
 
+* [Agency](https://github.com/DASISH/qddt-client/wiki/Json-agency)
+* [User](https://github.com/DASISH/qddt-client/wiki/Json-user)
+
 * [Audit Responsedomain](https://github.com/DASISH/qddt-client/wiki/Json-audit-responsedomain)
 * [Concept](https://github.com/DASISH/qddt-client/wiki/Json-Concept)
 * [Publication](https://github.com/DASISH/qddt-client/wiki/Json-Publication)
