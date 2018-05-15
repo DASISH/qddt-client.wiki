@@ -12,8 +12,8 @@ All entities in QDDT will have the following attributes.
 
 And many entities will have the following, which indicates that these entities can reference a source entity that are their origin. Since all entities in QDDT are revisioned we also need to know which revision of an entity that the current entity originates from.
 
-    basedOnObject : null 
-    basedOnRevision : null 
+    basedOnObject : 11111111-1111-1111-1111-11111111111113
+    basedOnRevision : 1234
 
 In the overview I will omit these elements, so it will be easier to see what is unique with each class
 
