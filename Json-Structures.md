@@ -15,6 +15,7 @@ And many entities will have the following, which indicates that these entities c
     basedOnObject : null 
     basedOnRevision : null 
 
+In the overview I will omit these elements, so it will be easier to see what is unique with each class
 
 * [Audit Responsedomain](https://github.com/DASISH/qddt-client/wiki/Json-audit-responsedomain)
 * [Concept](https://github.com/DASISH/qddt-client/wiki/Json-Concept)
