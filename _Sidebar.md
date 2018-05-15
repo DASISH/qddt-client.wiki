@@ -3,7 +3,7 @@
 API
 * [API ref](https://github.com/DASISH/qddt-client/wiki/Rest-Api-Ref)
 * [API Queries](https://github.com/DASISH/qddt-client/wiki/Api-queries)
-* [Json Structures](https://github.com/DASISH/qddt-client/wiki/Json-Structures)
+* [Qddt data structures (Json)](https://github.com/DASISH/qddt-client/wiki/Qddt-Structures-(Json))
 
 
 []()
