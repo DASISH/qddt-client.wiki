@@ -1,114 +1,303 @@
+    archived:false
+    children:[]
+    classKind:"CONCEPT"
+    conceptQuestionItems:[,…]
+    description:"A very long description of a concept."
+    label:null 
+    topicRef:{name: "Tredje tester save,,,", id: "ec3f3011-dbaf-4810-9976-d8ee514cf30b",…}
+
+
 `
-    [{
-          "id" : "a9fe6c58-580b-1f5c-8158-0b10a03f0000",
-          "modified" : [2016, 11, 7, 11, 30, 20, 309000000],
-          "modifiedBy" : {},
-          "agency" : {},
-          "name" : "test ref",
-          "basedOnObject" : null,
-          "version" : {},
-          "changeKind" : "IN_DEVELOPMENT",
-          "changeComment" : null,
-          "children" : [],
-          "questionItems" : [{
-               "id" : "a9fe6c58-57e7-1ac4-8157-e7103b790001",
-               "modified" : [2016, 11, 4, 16, 11, 19, 695000000],
-               "modifiedBy" : {},
-               "agency" : {},
-               "name" : "test",
-               "basedOnObject" : null,
-               "version" : {},
-               "changeKind" : "ADDED_CONTENT",
-               "changeComment" : "rd v 2.2 ?",
-               "responseDomain" : {
-                    "id" : "a9fe6c58-57dc-1af1-8157-dd21befa0007",
-                    "modified" : [2016, 11, 4, 16, 3, 24, 213000000],
-                    "modifiedBy" : {},
-                    "agency" : {},
-                    "name" : "Rekkefølge",
-                    "basedOnObject" : null,
-                    "version" : {},
-                    "changeKind" : "CONCEPTUAL",
-                    "changeComment" : "ok",
-                    "description" : "første til siste",
-                    "managedRepresentation" : {
-                         "id" : "a9fe6c58-57dc-1af1-8157-dd21becd0006",
-                         "modified" : [2016, 11, 4, 16, 3, 24, 207000000],
-                         "modifiedBy" : {},
-                         "agency" : {},
-                         "name" : "Rekkefølge",
-                         "basedOnObject" : null,
-                         "version" : {},
-                         "changeKind" : "CONCEPTUAL",
-                         "changeComment" : "",
-                         "code" : {},
-                         "children" : [],
-                         "label" : null,
-                         "description" : "[List] group - første til siste",
-                         "inputLimit" : {
-                              "minimum" : "1",
-                              "maximum" : "3",
-                              "valid" : true
-                         },
-                         "classificationLevel" : "Ordinal",
-                         "format" : null,
-                         "conceptReference" : null,
-                         "hierarchyLevel" : "GROUP_ENTITY",
-                         "categoryType" : "LIST"
-                    },
-                    "displayLayout" : null,
-                    "responseKind" : "LIST",
-                    "responseCardinality" : {
-                         "minimum" : "1",
-                         "maximum" : "1",
-                         "valid" : true
-                    }
-               },
-               "responseDomainRevision" : 0,
-               "question" : {
-                    "id" : "a9fe6c58-57e7-1ac4-8157-e71034490000",
-                    "modified" : [2016, 10, 21, 13, 46, 21, 308000000],
-                    "modifiedBy" : {},
-                    "children" : [],
-                    "gridIdxRationale" : null,
-                    "intent" : "test ts",
-                    "question" : "testestsetse",
-                    "conceptReference" : null
-               },
-               "conceptRefs" : [{
-                         "name" : "test ref",
-                         "id" : "a9fe6c58-580b-1f5c-8158-0b10a03f0000",
-                         "topicRef" : {
-                              "name" : "Topic Group 1",
-                              "id" : "a9fe6c58-57d1-1faf-8157-d1f58f720003",
-                              "studyRef" : {
-                                   "name" : "Study 1",
-                                   "id" : "a9fe6c58-57d1-1faf-8157-d1f566780001",
-                                   "surveyRef" : {
-                                        "name" : "Survey 1",
-                                        "id" : "a9fe6c58-57d1-1faf-8157-d1f543be0000"
-                                   }
-                              }
-                         }
-                    }
-               ]
-          }
-          ],
-          "label" : null,
-          "description" : "test",
-          "comments" : [],
-          "topicRef" : {
-               "name" : "Topic Group 1",
-               "id" : "a9fe6c58-57d1-1faf-8157-d1f58f720003",
-               "studyRef" : {
-                    "name" : "Study 1",
-                    "id" : "a9fe6c58-57d1-1faf-8157-d1f566780001",
-                    "surveyRef" : {
-                         "name" : "Survey 1",
-                         "id" : "a9fe6c58-57d1-1faf-8157-d1f543be0000"
-                    }
-               }
-          },
-          }
+
+    [	{
+	  "id" : "839cc19e-b966-4bcc-afe9-7994a9828722",
+	  "name" : "Fjerde- original",
+	  "modified" : 1525539588572,
+	  "modifiedBy" : {
+		"id" : "83d4c312-4ff9-11e5-885d-feff819cdc9f",
+		"username" : "stig",
+		"email" : "stig.norland@nsd.no",
+		"agencyUserName" : "stig@int.esseric"
+	  },
+	  "agency" : {
+		"id" : "1359ded2-9f18-11e5-8994-feff819cdc9f",
+		"name" : "int.esseric",
+		"modified" : 1514761200000
+	  },
+	  "basedOnObject" : null,
+	  "basedOnRevision" : null,
+	  "version" : {
+		"major" : 1,
+		"minor" : 2,
+		"versionLabel" : "",
+		"revision" : null
+	  },
+	  "changeKind" : "TYPO",
+	  "classKind" : "CONCEPT",
+	  "label" : null,
+	  "description" : "\n\nBecause both of your tables have their own ID columns, Hibernate will want them to both be @Entity types. @Embeddables do not have their own ID. So, first step is to change Course to be @Entity, with corresponding @TableName, etc.\n\nThis leads to the second issue, which is that the collection of Course objects shouldn't be an @ElementCollection, it should be a @OneToMany entity collection, with a @JoinColumn specifying that COLLEGE_ID will is the foreign key from TBL_COURSE.\n\nFinally, by having a collection of Course in College, as well as a College id in Course, you are implying that you want a bidirectional association. Among other impacts of that, you should not have the ID of the college in Course. You should simply have the College reference. If you don't need to navigate from Course->College, you may want to remove that for now, until you've gained a better understanding of Hibernate's object mapping.",
+	  "conceptQuestionItems" : [ {
+		"elementKind" : "QUESTION_ITEM",
+		"elementId" : "8b85b739-c30c-4bef-bf79-e3ca20099e3f",
+		"elementRevision" : 16,
+		"name" : "Q001",
+		"element" : {
+		  "id" : "8b85b739-c30c-4bef-bf79-e3ca20099e3f",
+		  "modified" : 1525037428671,
+		  "modifiedBy" : {
+			"id" : "83d4c312-4ff9-11e5-885d-feff819cdc9f",
+			"username" : "stig",
+			"name" : "stig",
+			"agency" : null,
+			"email" : "stig.norland@nsd.no",
+			"enabled" : true
+		  },
+		  "agency" : {
+			"id" : "1359ded2-9f18-11e5-8994-feff819cdc9f",
+			"name" : "int.esseric",
+			"modified" : 1514761200000
+		  },
+		  "name" : "Q001",
+		  "basedOnObject" : null,
+		  "basedOnRevision" : null,
+		  "version" : {
+			"major" : 1,
+			"minor" : 0,
+			"versionLabel" : "",
+			"revision" : null
+		  },
+		  "changeKind" : "CREATED",
+		  "changeComment" : "New element status",
+		  "comments" : [ ],
+		  "classKind" : "QUESTION_ITEM",
+		  "responseDomain" : {
+			"id" : "74b9be7d-dd7a-4ffd-9340-1456fce4517b",
+			"modified" : 1525037373929,
+			"modifiedBy" : {
+			  "id" : "83d4c312-4ff9-11e5-885d-feff819cdc9f",
+			  "username" : "stig",
+			  "name" : "stig",
+			  "agency" : null,
+			  "email" : "stig.norland@nsd.no",
+			  "enabled" : true
+			},
+			"agency" : {
+			  "id" : "1359ded2-9f18-11e5-8994-feff819cdc9f",
+			  "name" : "int.esseric",
+			  "modified" : 1514761200000
+			},
+			"name" : "Scale 11-2",
+			"basedOnObject" : null,
+			"basedOnRevision" : null,
+			"version" : {
+			  "major" : 1,
+			  "minor" : 1,
+			  "versionLabel" : "",
+			  "revision" : 15
+			},
+			"changeKind" : "TYPO",
+			"changeComment" : "rtdhfg",
+			"comments" : [ ],
+			"classKind" : "RESPONSEDOMAIN",
+			"description" : "test",
+			"managedRepresentation" : {
+			  "id" : "dfad6007-990e-4ec3-9ba1-e5a5d1dc0eb8",
+			  "modified" : 1525037373930,
+			  "modifiedBy" : {
+				"id" : "83d4c312-4ff9-11e5-885d-feff819cdc9f",
+				"username" : "stig",
+				"name" : "stig",
+				"agency" : null,
+				"email" : "stig.norland@nsd.no",
+				"enabled" : true
+			  },
+			  "agency" : {
+				"id" : "1359ded2-9f18-11e5-8994-feff819cdc9f",
+				"name" : "int.esseric",
+				"modified" : 1514761200000
+			  },
+			  "name" : "Scale 11-2",
+			  "basedOnObject" : null,
+			  "basedOnRevision" : null,
+			  "version" : {
+				"major" : 1,
+				"minor" : 1,
+				"versionLabel" : "",
+				"revision" : null
+			  },
+			  "changeKind" : "TYPO",
+			  "changeComment" : "rtdhfg",
+			  "comments" : [ ],
+			  "classKind" : "CATEGORY",
+			  "code" : {
+				"codeValue" : "",
+				"alignment" : null
+			  },
+			  "children" : [ {
+				"id" : "b681c216-3748-4690-b599-5b710bd8dd9d",
+				"modified" : 1525037357852,
+				"modifiedBy" : {
+				  "id" : "83d4c312-4ff9-11e5-885d-feff819cdc9f",
+				  "username" : "stig",
+				  "name" : "stig",
+				  "agency" : null,
+				  "email" : "stig.norland@nsd.no",
+				  "enabled" : true
+				},
+				"agency" : {
+				  "id" : "1359ded2-9f18-11e5-8994-feff819cdc9f",
+				  "name" : "int.esseric",
+				  "modified" : 1514761200000
+				},
+				"name" : "Første",
+				"basedOnObject" : null,
+				"basedOnRevision" : null,
+				"version" : {
+				  "major" : 1,
+				  "minor" : 0,
+				  "versionLabel" : "",
+				  "revision" : null
+				},
+				"changeKind" : "CREATED",
+				"changeComment" : "New element status",
+				"comments" : [ ],
+				"classKind" : "CATEGORY",
+				"code" : {
+				  "codeValue" : "1",
+				  "alignment" : "text-left"
+				},
+				"children" : [ ],
+				"label" : "Første",
+				"description" : "Code",
+				"inputLimit" : {
+				  "minimum" : "1",
+				  "maximum" : "1"
+				},
+				"classificationLevel" : null,
+				"format" : null,
+				"hierarchyLevel" : "ENTITY",
+				"categoryType" : "CATEGORY"
+			  }, {
+				"id" : "d11bc051-2d6d-4eee-aeac-9f3d9e9e9318",
+				"modified" : 1525037357861,
+				"modifiedBy" : {
+				  "id" : "83d4c312-4ff9-11e5-885d-feff819cdc9f",
+				  "username" : "stig",
+				  "name" : "stig",
+				  "agency" : null,
+				  "email" : "stig.norland@nsd.no",
+				  "enabled" : true
+				},
+				"agency" : {
+				  "id" : "1359ded2-9f18-11e5-8994-feff819cdc9f",
+				  "name" : "int.esseric",
+				  "modified" : 1514761200000
+				},
+				"name" : "Andre",
+				"basedOnObject" : null,
+				"basedOnRevision" : null,
+				"version" : {
+				  "major" : 1,
+				  "minor" : 0,
+				  "versionLabel" : "",
+				  "revision" : null
+				},
+				"changeKind" : "CREATED",
+				"changeComment" : "New element status",
+				"comments" : [ ],
+				"classKind" : "CATEGORY",
+				"code" : {
+				  "codeValue" : "11",
+				  "alignment" : "text-right"
+				},
+				"children" : [ ],
+				"label" : "Andre",
+				"description" : "Code",
+				"inputLimit" : {
+				  "minimum" : "1",
+				  "maximum" : "1"
+				},
+				"classificationLevel" : null,
+				"format" : null,
+				"hierarchyLevel" : "ENTITY",
+				"categoryType" : "CATEGORY"
+			  } ],
+			  "label" : "",
+			  "description" : "[Scale] group - test",
+			  "inputLimit" : {
+				"minimum" : "1",
+				"maximum" : "11"
+			  },
+			  "classificationLevel" : "Interval",
+			  "format" : null,
+			  "hierarchyLevel" : "GROUP_ENTITY",
+			  "categoryType" : "SCALE"
+			},
+			"displayLayout" : "0",
+			"responseKind" : "SCALE",
+			"responseCardinality" : {
+			  "minimum" : "1",
+			  "maximum" : "1"
+			}
+		  },
+		  "responseDomainRevision" : 15,
+		  "responseDomainName" : "Scale 11-2",
+		  "question" : "Hvor langt ville du dratt den?",
+		  "intent" : null,
+		  "conceptRefs" : [ {
+			"name" : "Fjerde- original",
+			"id" : "839cc19e-b966-4bcc-afe9-7994a9828722",
+			"topicRef" : {
+			  "name" : "Tredje tester save,,,",
+			  "id" : "ec3f3011-dbaf-4810-9976-d8ee514cf30b",
+			  "studyRef" : {
+				"name" : "Andre",
+				"id" : "39a235c1-930e-4bb3-89ba-63c5e616fe78",
+				"surveyRef" : {
+				  "name" : "Første",
+				  "id" : "b28d8203-81c4-4c79-8cde-6d049b8e6b79"
+				}
+			  }
+			}
+		  }, {
+			"name" : "Fjerde",
+			"id" : "e71d4de8-f323-437d-943b-1716c7d2e723",
+			"topicRef" : {
+			  "name" : "Module 2",
+			  "id" : "0d61cb77-a7ed-4bce-881f-5ea4a6df3a94",
+			  "studyRef" : {
+				"name" : "Study 2",
+				"id" : "1fe4eff3-9351-459e-96e7-fd196b43eb1a",
+				"surveyRef" : {
+				  "name" : "Survey 2",
+				  "id" : "4a4ded49-5035-480f-8f2b-c910c537f091"
+				}
+			  }
+			}
+		  } ]
+		},
+		"version" : {
+		  "major" : 1,
+		  "minor" : 0,
+		  "versionLabel" : "",
+		  "revision" : 16
+		}
+	  } ],
+	  "comments" : [ ],
+	  "children" : [ ],
+	  "topicRef" : {
+		"name" : "Tredje tester save,,,",
+		"id" : "ec3f3011-dbaf-4810-9976-d8ee514cf30b",
+		"studyRef" : {
+		  "name" : "Andre",
+		  "id" : "39a235c1-930e-4bb3-89ba-63c5e616fe78",
+		  "surveyRef" : {
+			"name" : "Første",
+			"id" : "b28d8203-81c4-4c79-8cde-6d049b8e6b79"
+		  }
+		}
+	  },
+	  "archived" : false
+	}
      ]
 `
