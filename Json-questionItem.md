@@ -1,12 +1,15 @@
+Questions are always bound to a revisioned responsdomain. 
+responseDomainName is included in the questionItem Json to simplify list view of questions.
 
     classKind:"QUESTION_ITEM"
-    conceptRefs:[{name: "Fjerde- original", id: "839cc19e-b966-4bcc-afe9-7994a9828722",…},…]
+    conceptRefs:[{…},…]
     intent:"question intent"
     question:"question text?"
-    responseDomain:{id: "74b9be7d-dd7a-4ffd-9340-1456fce4517b", modified: 1525037373929,…}
+    responseDomain:{id: "74b9be7d-dd7a-4ffd-9340-1456fce4517b",…}
     responseDomainName:"Scale 11-2"
     responseDomainRevision:15
 
+conceptRefs are not always filed in .
 
     {
         "id": "8b85b739-c30c-4bef-bf79-e3ca20099e3f",
