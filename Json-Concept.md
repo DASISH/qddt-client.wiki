@@ -30,7 +30,7 @@ ConceptQuestionItems are an arary of [ElementRef](https://github.com/DASISH/qddt
         "elementRevision" : 16,
         "name" : "Q001",
         "version" : {} ,   
-        "element" : {} 
+        "element" : {…} 
       } ],
       "comments" : [ ],
       "children" : [ ],
