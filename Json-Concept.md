@@ -7,7 +7,7 @@
     topicRef:{name: "Module name", id: "11111111-1111-1111-1111-11111111111111"…}
 
 A concept can have 0 or more sub concept, these can be found under **children**
-ConceptQuestionItems are an array of [ElementRef](https://github.com/DASISH/qddt-client/wiki/Json-ElementRef). An elementRef will always have an id and revisionnumber, and as along as you query a single entity (no search that returns a list or page) the elementRef should be populated with the referenced entity
+ConceptQuestionItems are an array of [ElementRef](https://github.com/DASISH/qddt-client/wiki/Json-ElementRef). An elementRef will always have an id and revisionnumber, and as along as you query a single entity (no search that returns a list or page) the elementRef should be populated with the referenced entity -> [QuestionItem](https://github.com/DASISH/qddt-client/wiki/Json-questionItem)
 
     {
       "archived" : false
