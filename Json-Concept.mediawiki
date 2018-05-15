@@ -8,40 +8,40 @@
 
 
     {
-	  "id" : "11111111-1111-1111-1111-11111111111111",
-	  "name" : "Fjerde- original",
-	  "modified" : 1525539588572,
-	  "modifiedBy" : {},
-	  "agency" : {},
-	  "basedOnObject" : null,
-	  "basedOnRevision" : null,
-	  "version" : {},
-	  "changeKind" : "TYPO",
-	  "classKind" : "CONCEPT",
-	  "label" : null,
-	  "description" : "a very long description.",
-	  "conceptQuestionItems" : [ 
-	  {
-		"elementKind" : "QUESTION_ITEM",
-		"elementId" : "8b85b739-c30c-4bef-bf79-e3ca20099e3f",
-		"elementRevision" : 16,
-		"name" : "Q001",
-		"element" : {} ,
-		"version" : {}	
-	  } ],
-	  "comments" : [ ],
-	  "children" : [ ],
-	  "topicRef" : {
-		"name" : "Module name",
-		"id" : "ec3f3011-dbaf-4810-9976-d8ee514cf30b",
-		"studyRef" : {
-		  "name" : "Study name",
-		  "id" : "39a235c1-930e-4bb3-89ba-63c5e616fe78",
-		  "surveyRef" : {
-			"name" : "SurveyProgram name",
-			"id" : "b28d8203-81c4-4c79-8cde-6d049b8e6b79"
-		  }
-		}
-	  },
-	  "archived" : false
+        "id" : "11111111-1111-1111-1111-11111111111111",
+      "name" : "Fjerde- original",
+      "modified" : 1525539588572,
+      "modifiedBy" : {},
+      "agency" : {},
+      "basedOnObject" : null,
+      "basedOnRevision" : null,
+      "version" : {},
+      "changeKind" : "TYPO",
+      "classKind" : "CONCEPT",
+      "label" : null,
+      "description" : "a very long description.",
+      "conceptQuestionItems" : [ 
+      {
+        "elementKind" : "QUESTION_ITEM",
+        "elementId" : "8b85b739-c30c-4bef-bf79-e3ca20099e3f",
+        "elementRevision" : 16,
+        "name" : "Q001",
+        "element" : {} ,
+        "version" : {}    
+      } ],
+      "comments" : [ ],
+      "children" : [ ],
+      "topicRef" : {
+        "name" : "Module name",
+        "id" : "ec3f3011-dbaf-4810-9976-d8ee514cf30b",
+        "studyRef" : {
+          "name" : "Study name",
+          "id" : "39a235c1-930e-4bb3-89ba-63c5e616fe78",
+          "surveyRef" : {
+            "name" : "SurveyProgram name",
+            "id" : "b28d8203-81c4-4c79-8cde-6d049b8e6b79"
+          }
+        }
+      },
+      "archived" : false
     }
