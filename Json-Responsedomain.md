@@ -19,6 +19,7 @@ This is the content of a responsedomain
     responseKind : "SCALE"
     version : {major: 1, minor: 2, versionLabel: "", revision: null}
 
+AS you can see
 
     {
 	"id" : "a9fe6c58-57d1-1faf-8157-d1f796d8000d",
