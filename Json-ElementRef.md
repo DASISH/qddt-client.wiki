@@ -6,5 +6,5 @@ This structure is used several places in QDDT, it is a reference to a entity rev
       "elementRevision" : 16,
       "name" : "Q001",
       "version" : { major: 1, minor: 0, versionLabel: "", revision: 16} ,   
-      "element" : {} 
+      "element" : {…} 
     }
