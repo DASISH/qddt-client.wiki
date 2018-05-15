@@ -3,15 +3,15 @@
 API
 * [API ref](https://github.com/DASISH/qddt-client/wiki/Rest-Api-Ref)
 * [API Queries](https://github.com/DASISH/qddt-client/wiki/Api-queries)
-* [Json Responsedomain](https://github.com/DASISH/qddt-client/wiki/Json-Responsedomain)
-* [Json Question-Construct](https://github.com/DASISH/qddt-client/wiki/Question-Construct-%28Controlconstruct%29)
-* [LIST Domain](https://github.com/DASISH/qddt-client/wiki/Managed-Representation-(LIST))
-* [Scale Domain](https://github.com/DASISH/qddt-client/wiki/Managed-representation-(Scale))
-* [NUMERIC, TEXT and DATETIME](https://github.com/DASISH/qddt-client/wiki/Managedrepresentation-(NUMERIC-TEXT-DATETIME))
-* [responsedomain audit Json](https://github.com/DASISH/qddt-client/wiki/responsedomain-audit-Json)
-* [responseCardinality](https://github.com/DASISH/qddt-client/wiki/Usage-of-inputLimit-responseCardinality-in-different-classes)
-* [QuestionItem](https://github.com/DASISH/qddt-client/wiki/QuestionItem)
+* [Json Structures](https://github.com/DASISH/qddt-client/wiki/Json-Structures)
 
-[QDDT User Acess Rights](https://github.com/DASISH/qddt-client/blob/devel/documents/QDDT.User.Access.Rights-1.pdf)
 
+[QDDT User Acess Rights](https://github.com/DASISH/qddt-client/blob/devel/documents/User_Access_Rights.pdf)
+[Controlled Vocabularies](https://github.com/DASISH/qddt-client/blob/devel/documents/Controlled_Vocabularies_v2.pdf)
+[Xml profile Question Construct](https://github.com/DASISH/qddt-client/blob/devel/documents/QDDT_master_profile_QuestionConstruct_draft4.xml)
+[Xml profile QuestionItem](https://github.com/DASISH/qddt-client/blob/devel/documents/QDDT_master_profile_QuestionItem_draft4.xml)
+[Xml profile Sequence](https://github.com/DASISH/qddt-client/blob/devel/documents/QDDT_master_profile_Sequence_draft3.xml)
+[Domian Model QVDB / QDDT ](https://github.com/DASISH/qddt-client/blob/devel/documents/QVDB_QDDT_domain_model.pdf) 
+[Versioning](https://github.com/DASISH/qddt-client/blob/devel/documents/Versioning_in_the_QDDT_v2.pdf)
+[]()
 
