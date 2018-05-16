@@ -46,7 +46,7 @@ TEXT -> minimum and maximum length of response (if maximum is greater than 80 or
 
 NUMERIC -> valid range (i.e. number between 10 and 100)
 
-These to be implemented later
+### These to be implemented later
 * DateTime; A date or time response for a question item.
 * Distribution;A distribution response for a question, may only be included in-line.
 * Geographic; A geographic coordinate reading as a response for a question item.
