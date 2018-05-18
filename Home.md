@@ -19,7 +19,7 @@ Here is a link to the [api ref](https://docs.google.com/spreadsheets/d/1VoHg9Xje
 
 * [Domian Model QVDB / QDDT ](https://github.com/DASISH/qddt-client/blob/devel/documents/QVDB_QDDT_domain_model.pdf) 
 * [Controlled Vocabularies](https://github.com/DASISH/qddt-client/blob/devel/documents/Controlled_Vocabularies_v2.pdf)
-* [Versioning](https://github.com/DASISH/qddt-client/blob/devel/documents/Versioning_in_the_QDDT_v1.pdf)
+* [Versioning](https://github.com/DASISH/qddt-client/blob/devel/documents/Versioning%20in%20the%20QDDT%20v1.pdf)
 
 * [QDDT User Acess Rights](https://github.com/DASISH/qddt-client/blob/devel/documents/User_Access_Rights.pdf)
 
