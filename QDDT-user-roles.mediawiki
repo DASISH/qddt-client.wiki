@@ -1,5 +1,5 @@
 {| class="wikitable"
-!style="text-align:left;"| Role!!Administrator !!Survey-super user !!User !!Viewer !!Public 
+!style="text-align:left;"| Role!!ToolAdmin!!Editor !!ConceptualEditor!!Viewer !!Guest
 |-
 |Actor within ESS
 |NSD 
