@@ -27,14 +27,14 @@
 |Add elements	
 |✓	
 |✓	
-|?	
+|Concept & Module Only
 |✗	
 |✗
 |-
 |Edit elements
 |✓
 |✓
-|?
+|Concept & Module Only
 |✗
 |✗
 |-
