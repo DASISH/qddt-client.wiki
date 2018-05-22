@@ -40,7 +40,7 @@
 |-
 |Delete elements
 |✓
-|✓
+|✓ (except Survey & Study)
 |✗
 |✗
 |✗
