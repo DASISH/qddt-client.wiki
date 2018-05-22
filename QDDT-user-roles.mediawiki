@@ -20,21 +20,21 @@
 |Upload documents 	
 |✓	
 |✓	
-|✓	
+|Module only	
 |✗	
 |✗
 |-
 |Add elements	
 |✓	
 |✓	
-|Concept & Module Only
+|Concept & Module only
 |✗	
 |✗
 |-
 |Edit elements
 |✓
 |✓
-|Concept & Module Only
+|Concept & Module only
 |✗
 |✗
 |-
