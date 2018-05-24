@@ -26,6 +26,6 @@ Here is a link to the [api ref](https://docs.google.com/spreadsheets/d/1VoHg9Xje
 ### DDI master profiles QDDT
 * [Xml profile QuestionItem](https://github.com/DASISH/qddt-client/blob/devel/documents/https://github.com/DASISH/qddt-client/blob/devel/documents/QDDT master profile QuestionItem v1.xml)
 
-* [Xml profile QuestionConstruct](https://github.com/DASISH/qddt-client/blob/devel/documents/QDDT master profile QuestionConstruct v1.xml)
+* [Xml profile QuestionConstruct](https://github.com/DASISH/qddt-client/blob/devel/documents/QDDT%20master%20profile%20QuestionConstruct%20v1.xml)
 
 * [Xml profile Sequence](https://github.com/DASISH/qddt-client/blob/devel/documents/QDDT master profile Sequence v1.xml)
