@@ -24,7 +24,8 @@ Here is a link to the [api ref](https://docs.google.com/spreadsheets/d/1VoHg9Xje
 * [QDDT User Acess Rights](https://github.com/DASISH/qddt-client/blob/devel/documents/QDDT%20User%20Access%20Rights%20v1.pdf)
 
 ### DDI master profiles QDDT
+* [Xml profile QuestionItem](https://github.com/DASISH/qddt-client/blob/devel/documents/https://github.com/DASISH/qddt-client/blob/devel/documents/QDDT master profile QuestionItem v1.xml)
 
-* [Xml profile Question Construct](https://github.com/DASISH/qddt-client/blob/devel/documents/QDDT_master_profile_QuestionConstruct_draft4.xml)
-* [Xml profile QuestionItem](https://github.com/DASISH/qddt-client/blob/devel/documents/QDDT_master_profile_QuestionItem_draft4.xml)
-* [Xml profile Sequence](https://github.com/DASISH/qddt-client/blob/devel/documents/QDDT_master_profile_Sequence_draft3.xml)
+* [Xml profile QuestionConstruct](https://github.com/DASISH/qddt-client/blob/devel/documents/QDDT master profile QuestionConstruct v1.xml)
+
+* [Xml profile Sequence](https://github.com/DASISH/qddt-client/blob/devel/documents/QDDT master profile Sequence v1.xml)
