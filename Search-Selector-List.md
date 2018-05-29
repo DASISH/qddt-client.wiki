@@ -1,0 +1,1 @@
+![](https://github.com/DASISH/qddt-client/document/images/selector-list-01.png)
