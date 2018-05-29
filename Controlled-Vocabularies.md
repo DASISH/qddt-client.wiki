@@ -1,0 +1,1 @@
+[Controlled Vocabularies](https://github.com/DASISH/qddt-client/blob/devel/documents/Controlled%20Vocabularies%20used%20in%20the%20QDDT%20v2.pdf)
