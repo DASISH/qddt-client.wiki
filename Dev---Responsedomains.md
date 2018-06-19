@@ -61,37 +61,3 @@ NUMERIC -> valid range (i.e. number between 10 and 100)
 ![Complete rd](https://cloud.githubusercontent.com/assets/3939393/19436128/b88360a0-946e-11e6-9b57-27249f623da9.png)
 
 ![schematic of responsedomain](https://cloud.githubusercontent.com/assets/3939393/19312630/9df59dd6-9093-11e6-9206-d840ad3a5f92.png)
-
-This is the content of a responsedomain
-
-    classKind : "RESPONSEDOMAIN" 
-    description : "test" 
-    displayLayout : "0" 
-    managedRepresentation : {id: "dfad6007-990e-4ec3-9ba1-e5a5d1dc0eb8", modified…} 
-    responseCardinality : {minimum: "1", maximum: "1"}
-    responseKind : "SCALE"|"LIST"|"NUMBER"|"TEXT"|"DATETIME"|"MIXED"
-
-Different responskind will use responseCardinality differently and displayLayout is only in use by SCALE domains.
-
-    {
-	"id" : "a9fe6c58-57d1-1faf-8157-d1f796d8000d",
-	"modified" :1525529633936 ,
-	"modifiedBy" : {…},
-	"agency" : {…},
-	"name" : "First RD",
-	"basedOnObject" : null,
-	"version" : {…},
-	"changeKind" : "CONCEPTUAL",
-	"changeComment" : "testing2",
-	"description" : "scale 1-11",
-	"managedRepresentation" : {
-
-[...](https://github.com/DASISH/qddt-client/wiki/managedRepresentation-json)
-
-        },
-	"displayLayout" : "0",
-	"responseKind" : "SCALE",
-	"responseCardinality" : {
-		"minimum" : "1",
-		"maximum" : "1"
-    }
