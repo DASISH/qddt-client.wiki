@@ -33,3 +33,64 @@
 	  "authors" : [ ],
 	  "archived" : false
 	}
+
+
+
+	[ {
+	  "id" : "49e43773-bbba-43ad-89d9-d24408df00be",
+	  "name" : "Tredje Modul",
+	  "modified" : 1525765863572,
+	  "modifiedBy" : {},
+	  "agency" : {},
+	  "basedOnObject" : null,
+	  "basedOnRevision" : null,
+	  "version" : {},
+	  "changeKind" : "TYPO",
+	  "classKind" : "TOPIC_GROUP",
+	  "abstractDescription" : "“We showed that we all carry genetic variants for depression, but those with a higher burden are more susceptible,” Professor Wray said.\n\n“We know that many life experiences also contribute to the risk of depression, but identifying the genetic factors opens new doors for research into the biological drivers.\n\n“We also want to understand the factors that contribute to differences between people in their responses to anti-depressants, so we need to recruit more people into studies that analyse the genomes of depression sufferers.”\n\nThe study analysed DNA from more than 135,000 people with major depressive disorders and more than 344,000 control samples.",
+	  "topicQuestionItems" : [ ],
+	  "authors" : [ ],
+	  "otherMaterials" : [ {
+		"originalOwner" : "49e43773-bbba-43ad-89d9-d24408df00be",
+		"originalName" : "Tesla-in-space.jpeg",
+		"fileName" : "TESLA-IN-SPACE_JPEG00",
+		"fileType" : "image/jpeg",
+		"size" : 41129,
+		"description" : null
+	  } ],
+	  "comments" : [ ... ],
+	  "studyRef" : {
+		"name" : "Andre Studie",
+		"id" : "9f08a62f-3448-4532-bbc7-40ba0ef58541",
+		"surveyRef" : {
+		  "name" : "Første Survey",
+		  "id" : "4771614f-f5bf-4a02-a639-82596910dbc3"
+		}
+	  },
+	  "archived" : false
+	}, {
+	  "id" : "b7188b30-e17f-4640-9243-e93a44062667",
+	  "name" : "Arkiver module?",
+	  "modified" : 1525338535778,
+	  "modifiedBy" : {},
+	  "agency" : {},
+	  "basedOnObject" : null,
+	  "basedOnRevision" : null,
+	  "version" : {},
+	  "changeKind" : "ARCHIVED",
+	  "classKind" : "TOPIC_GROUP",
+	  "abstractDescription" : "reterstd",
+	  "topicQuestionItems" : [ ],
+	  "authors" : [ ],
+	  "otherMaterials" : [ ],
+	  "comments" : [ ],
+	  "studyRef" : {
+		"name" : "Andre Studie",
+		"id" : "9f08a62f-3448-4532-bbc7-40ba0ef58541",
+		"surveyRef" : {
+		  "name" : "Første Survey",
+		  "id" : "4771614f-f5bf-4a02-a639-82596910dbc3"
+		}
+	  },
+	  "archived" : true
+	} ]
