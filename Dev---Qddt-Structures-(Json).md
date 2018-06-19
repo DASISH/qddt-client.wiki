@@ -17,7 +17,7 @@ And many entities will have the following, which indicates that these entities c
     basedOnRevision : 1234
 
 In the overview I will omit these elements, so it will be easier to see what is unique with each class
-* [Survey]()
+* [Survey](https://github.com/DASISH/qddt-client/wiki/Json-Concept)
   * [Study]()
     * [Instrument]()
     * [Module]()
