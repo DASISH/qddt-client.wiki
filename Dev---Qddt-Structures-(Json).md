@@ -25,7 +25,7 @@ In the overview I will omit these elements, so it will be easier to see what is 
 * [Concept](https://github.com/DASISH/qddt-client/wiki/Json-Concept)
 * [Publication](https://github.com/DASISH/qddt-client/wiki/Json-Publication)
 
-* [Responsedomain](https://github.com/DASISH/qddt-client/wiki/Json-Responsedomain)
+* [Responsedomain](https://github.com/DASISH/qddt-client/wiki/Dev---Responsedomains)
   * [Scale](https://github.com/DASISH/qddt-client/wiki/Json-Managed-representation-(Scale))
   * [List](https://github.com/DASISH/qddt-client/wiki/Json-Managed-Representation-(LIST))
   * [Simple](https://github.com/DASISH/qddt-client/wiki/Json-Managed-Representation-(NUMERIC-TEXT-DATETIME))
