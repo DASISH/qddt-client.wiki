@@ -1,4 +1,5 @@
 **Survey**
+
 	{
 	  "id" : "84c4d878-f938-498f-8e08-cfe0b83bd832",
 	  "modified" : 1529411052547,
@@ -30,7 +31,7 @@
 		"authors" : [ ],
 		"archived" : false
 	  } ],
-	  "description" : "Observable classes\n\nAll observable classes (https://github.com/ReactiveX/rxjs/tree/5.5.8/src/observable) have been removed from v6, in favor of existing or new operators that perform the same operations as the class methods. For example, ArrayObservable.create(myArray) can be replaced by from(myArray), or the new operator fromArray().\n\n    ConnectableObservable is hidden from direct use in v6 and is accessible only through operators multicast, publish, publishReplay, and publishLast.\n\n    SubscribeOnObservable is hidden from direct use in v6 and is accessible only through operator subscribeOn.\n",
+	  "description" : "Observable classes\n\nAll observable classes onnectableObservable is hidden from direct use in v6 and is accessible only through operators multicast, publish, publishReplay",
 	  "authors" : [ ],
 	  "archived" : false
 	}
