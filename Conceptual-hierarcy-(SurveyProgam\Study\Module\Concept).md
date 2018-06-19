@@ -1,4 +1,4 @@
-**Survey**
+**Survey \ Study **
 
 	{
 	  "id" : "84c4d878-f938-498f-8e08-cfe0b83bd832",
