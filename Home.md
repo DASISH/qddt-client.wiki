@@ -1,18 +1,16 @@
 # Welcome to the qddt-client wiki!
 
-Url to production-server [qddt.nsd.no](https://qddt.nsd.no)
-
-Url to dev-server [qddt-test.nsd.no](https://qddt-test.nsd.no/)
+[qddt.nsd.no - (production)](https://qddt.nsd.no)  [qddt-test.nsd.no (dev)](https://qddt-test.nsd.no/)
 
 ## For developers: 
 
-[Developer Guide](https://github.com/DASISH/qddt-client/wiki/Developer-Guide)
-
-Here is a link to the [api ref](https://docs.google.com/spreadsheets/d/1VoHg9Xje4KbM1dCmtqChy5r5IBwftYtuQPyOMhpZ3oE/edit#gid=0)
-
-[Materialize design CSS](http://materializecss.com/)
-
-[General-structure-of-QDDT-DB-model](https://github.com/DASISH/qddt-client/wiki/General-structure-of-QDDT-DB-model)
+* [Getting started](https://github.com/DASISH/qddt-client/wiki/Dev---Getting-started)
+* [Qddt-Structures-(Json)](https://github.com/DASISH/qddt-client/wiki/Dev---Qddt-Structures-(Json))
+* [General-structure-of-QDDT](https://github.com/DASISH/qddt-client/wiki/Dev---General-structure-of-QDDT)
+* [Rest api](https://github.com/DASISH/qddt-client/wiki/QDDT---Rest-api)
+* [User-roles](https://github.com/DASISH/qddt-client/wiki/QDDT-user-roles)
+* [api ref](https://docs.google.com/spreadsheets/d/1VoHg9Xje4KbM1dCmtqChy5r5IBwftYtuQPyOMhpZ3oE/edit#gid=0)
+* [Materialize design CSS](http://materializecss.com/)
 
 ## For users:
 
@@ -27,7 +25,5 @@ Here is a link to the [api ref](https://docs.google.com/spreadsheets/d/1VoHg9Xje
 
 ### DDI master profiles QDDT
 * [Xml profile QuestionItem](https://github.com/DASISH/qddt-client/blob/devel/documents/QDDT%20master%20profile%20QuestionItem%20v1.xml)
-
 * [Xml profile QuestionConstruct](https://github.com/DASISH/qddt-client/blob/devel/documents/QDDT%20master%20profile%20QuestionConstruct%20v1.xml)
-
 * [Xml profile Sequence](https://github.com/DASISH/qddt-client/blob/devel/documents/QDDT%20master%20profile%20Sequence%20v1.xml)
