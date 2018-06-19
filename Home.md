@@ -23,6 +23,7 @@ Here is a link to the [api ref](https://docs.google.com/spreadsheets/d/1VoHg9Xje
 * [QDDT User Acess Rights](https://github.com/DASISH/qddt-client/blob/devel/documents/QDDT%20User%20Access%20Rights%20v1.pdf)
 * [Saving-hierarchal-structures](https://github.com/DASISH/qddt-client/wiki/User-guide---Saving-hierarchal-structures)
 * [Search-Selector-List](https://github.com/DASISH/qddt-client/wiki/User-guide---Search-Selector-List)
+* [Sequence-example](https://github.com/DASISH/qddt-client/wiki/User-guide---Sequence-example)
 
 ### DDI master profiles QDDT
 * [Xml profile QuestionItem](https://github.com/DASISH/qddt-client/blob/devel/documents/QDDT%20master%20profile%20QuestionItem%20v1.xml)
