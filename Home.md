@@ -1,7 +1,7 @@
 # Welcome to the qddt-client wiki!
 
 [qddt.nsd.no - (production)](https://qddt.nsd.no/)  
-[qddt-test.nsd.no (dev)](https://qddt-test.nsd.no/)
+[qddt-test.nsd.no - (dev)](https://qddt-test.nsd.no/)
 
 ## For developers: 
 
