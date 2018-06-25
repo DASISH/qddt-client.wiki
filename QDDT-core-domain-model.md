@@ -1,4 +1,4 @@
-# QVDB core domain model **v1.4**
+# QDDT core domain model **v1.5**
 
 
 * [Sequence example](https://github.com/DASISH/qddt-client/wiki/User-guide---Sequence-example)
