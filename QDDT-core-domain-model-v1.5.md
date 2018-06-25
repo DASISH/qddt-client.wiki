@@ -1,1 +1,1 @@
-https://github.com/DASISH/qddt-client/blob/devel/documents/QDDT%20core%20domain%20model%20v1.5.JPG
+![model](https://raw.githubusercontent.com/DASISH/qddt-client/devel/documents/QDDT%20core%20domain%20model%20v1.5.JPG)
