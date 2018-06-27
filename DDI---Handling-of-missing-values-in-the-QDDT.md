@@ -82,7 +82,7 @@ For questions one possibility is to not use the missing structure, but to add th
 
 # Conclusion 
 
-For variables it makes in our view very much sense to use the reusable missing values structure to represent the missing values (alternative 1). A good point in DDI is that it is added at the level of the variable representation. Then Variable can inherit the value domain from RepresentedVariable, which is the more reusable part of Variable. Missing values can be added by reference in VariableRepresentation.
+For variables it makes in our view very much sense to use the reusable missing values structure to represent the missing values (alternative 1). A good point in DDI is that it is added at the level of the variable representation. Then Variable can inherit the value domain from RepresentedVariable, which is the more reusable part of Variable. Missing values can be added by reference in VariableRepresentation. This is a recommendation for the QVDB.
 For questions it makes in any case sense to use the StructuredMixedResponseDomain in the case that missing values exist. This is also recommended in the DDI.
 
 As the same missing sets be reused in the response domain of questions and in value representations of variable it makes sense to introduce the missing values structure for questions already (alternative 1).
@@ -91,10 +91,12 @@ Attribute isBlankMissingValue = ‘true’ can be used to define blanks as missi
 ## Agreement regarding this was reached at meeting in the domain group at NSD 2015-10-21. Yes to all.
 # Questions
 
-## The following missing values representations are available: 
-* MissingCodeRepresentation
+## The following missing values representations are available in DDI 3.2: 
+* MissingCodeRepresentation 
 * MissingNumericRepresentation
 * MissingTextRepresentation
+
+MissingCodeRepresentation is used in the QDDT
 
 ## We plan to use the following response domains by reference:
 * CategoryDomain
