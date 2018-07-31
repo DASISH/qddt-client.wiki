@@ -19,6 +19,10 @@ openjdk (1.8.0.151-1 used in project)
 git clone https://github.com/DASISH/qddt-client.git
 # install the project's dependencies
 npm install
+
+#install angular/cli globally
+npm install -g @angular/cli
+
 # watches your files and uses livereload by default
 ng serve
 # build stage
