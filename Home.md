@@ -37,8 +37,8 @@ The QDDT is being developed primarily with the European Social Survey in mind.  
 ### General:
 * [Domian Model QVDB / QDDT ](https://github.com/DASISH/qddt-client/blob/devel/documents/QVDB_QDDT_domain_model.pdf)
 * [Domain model QDDT (extract of QVDB / QDDT model)](https://github.com/DASISH/qddt-client/wiki/QDDT-core-domain-model-v1.5) 
-* [Controlled Vocabularies](https://github.com/DASISH/qddt-client/blob/devel/documents/Controlled_Vocabularies_v1.pdf)
-* [Versioning](https://github.com/DASISH/qddt-client/blob/devel/documents/Versioning%20in%20the%20QDDT%20v1.pdf)
+* [QDDT Controlled Vocabularies](https://github.com/DASISH/qddt-client/blob/devel/documents/Controlled_Vocabularies_v1.pdf)
+* [QDDT Versioning](https://github.com/DASISH/qddt-client/blob/devel/documents/Versioning%20in%20the%20QDDT%20v1.pdf)
 * [QDDT User Acess Rights](https://github.com/DASISH/qddt-client/blob/devel/documents/QDDT%20User%20Roles%20and%20Characteristics%20v1.1.pdf)
 * [Saving-hierarchal-structures](https://github.com/DASISH/qddt-client/wiki/User-guide---Saving-hierarchal-structures)
 * [Search-Selector-List](https://github.com/DASISH/qddt-client/wiki/User-guide---Search-Selector-List)
