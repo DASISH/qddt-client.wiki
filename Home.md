@@ -42,9 +42,9 @@ The QDDT is being developed primarily with the European Social Survey in mind.  
 * [QDDT User Acess Rights](https://github.com/DASISH/qddt-client/blob/devel/documents/QDDT%20User%20Roles%20and%20Characteristics%20v1.1.pdf)
 * [Saving-hierarchal-structures](https://github.com/DASISH/qddt-client/wiki/User-guide---Saving-hierarchal-structures)
 * [Search-Selector-List](https://github.com/DASISH/qddt-client/wiki/User-guide---Search-Selector-List)
-* [Sequence-example](https://github.com/DASISH/qddt-client/wiki/User-guide---Sequence-example)
-* [Missing values-example](https://github.com/DASISH/qddt-client/wiki/DDI---Example-of-defining-missing-values-of-a-response-domain)
-* [Handling of missing values in the QDDT](https://github.com/DASISH/qddt-client/wiki/DDI---Handling-of-missing-values-in-the-QDDT)
+* [Example: Sequence](https://github.com/DASISH/qddt-client/wiki/User-guide---Sequence-example)
+* [Example: Missing values](https://github.com/DASISH/qddt-client/wiki/DDI---Example-of-defining-missing-values-of-a-response-domain)
+* [QDDT Handling of missing values](https://github.com/DASISH/qddt-client/wiki/DDI---Handling-of-missing-values-in-the-QDDT)
 
 ### For European Social Survey:
 
