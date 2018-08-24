@@ -43,7 +43,7 @@ The QDDT is being developed primarily with the European Social Survey in mind.  
 * [Search-Selector-List](https://github.com/DASISH/qddt-client/wiki/User-guide---Search-Selector-List)
 * [Sequence-example](https://github.com/DASISH/qddt-client/wiki/User-guide---Sequence-example)
 
-### ESS specific:
+### For European Social Survey:
 
 ### DDI master profiles QDDT
 * [Xml profile QuestionItem](https://github.com/DASISH/qddt-client/blob/devel/documents/QDDT%20master%20profile%20QuestionItem%20v1.xml)
