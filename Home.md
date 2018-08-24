@@ -1,3 +1,4 @@
+![](/DASISH/qddt-client/wiki/images/seriss-logo.jpg)
 # Welcome to the qddt-client wiki!
 
 [qddt.nsd.no - (production)](https://qddt.nsd.no/)  
