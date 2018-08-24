@@ -43,10 +43,13 @@ The QDDT is being developed primarily with the European Social Survey in mind.  
 * [Saving-hierarchal-structures](https://github.com/DASISH/qddt-client/wiki/User-guide---Saving-hierarchal-structures)
 * [Search-Selector-List](https://github.com/DASISH/qddt-client/wiki/User-guide---Search-Selector-List)
 * [Sequence-example](https://github.com/DASISH/qddt-client/wiki/User-guide---Sequence-example)
+* [Missing values of a response domain](https://github.com/DASISH/qddt-client/wiki/DDI---Example-of-defining-missing-values-of-a-response-domain)
+* [Handling of missing values in the QDDT](https://github.com/DASISH/qddt-client/wiki/DDI---Handling-of-missing-values-in-the-QDDT)
 
 ### For European Social Survey:
 
 ### DDI master profiles QDDT
+* DDI specification (https://www.ddialliance.org/explore-documentation)
 * [Xml profile QuestionItem](https://github.com/DASISH/qddt-client/blob/devel/documents/QDDT%20master%20profile%20QuestionItem%20v1.xml)
 * [Xml profile QuestionConstruct](https://github.com/DASISH/qddt-client/blob/devel/documents/QDDT%20master%20profile%20QuestionConstruct%20v1.xml)
 * [Xml profile Sequence](https://github.com/DASISH/qddt-client/blob/devel/documents/QDDT%20master%20profile%20Sequence%20v1.xml)
