@@ -49,7 +49,7 @@ The QDDT is being developed primarily with the European Social Survey in mind.  
 ### For European Social Survey:
 
 ### DDI master profiles QDDT
-* DDI specification (https://www.ddialliance.org/explore-documentation)
+* [DDI specification] (https://www.ddialliance.org/explore-documentation)
 * [Xml profile QuestionItem](https://github.com/DASISH/qddt-client/blob/devel/documents/QDDT%20master%20profile%20QuestionItem%20v1.xml)
 * [Xml profile QuestionConstruct](https://github.com/DASISH/qddt-client/blob/devel/documents/QDDT%20master%20profile%20QuestionConstruct%20v1.xml)
 * [Xml profile Sequence](https://github.com/DASISH/qddt-client/blob/devel/documents/QDDT%20master%20profile%20Sequence%20v1.xml)
