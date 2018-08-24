@@ -1,5 +1,5 @@
 ![](/DASISH/qddt-client/wiki/images/seriss-logo.jpg)
-# Welcome to the QDDT wiki!
+# Welcome to the QDDT wiki! ![](/DASISH/qddt-client/wiki/images/qddt-text.png)
 
 This project has received funding from   the European Union’s FP7 Infrastructures programme under grant agreement No 283646  and the European Union’s Horizon 2020 research and innovation programme under grant agreement No 654221.
 
