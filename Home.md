@@ -42,14 +42,14 @@ The QDDT is being developed primarily with the European Social Survey in mind.  
 * [QDDT User Acess Rights](https://github.com/DASISH/qddt-client/blob/devel/documents/QDDT%20User%20Roles%20and%20Characteristics%20v1.1.pdf)
 * [Saving-hierarchal-structures](https://github.com/DASISH/qddt-client/wiki/User-guide---Saving-hierarchal-structures)
 * [Search-Selector-List](https://github.com/DASISH/qddt-client/wiki/User-guide---Search-Selector-List)
-* [Example: Sequence](https://github.com/DASISH/qddt-client/wiki/User-guide---Sequence-example)
-* [Example: Missing values](https://github.com/DASISH/qddt-client/wiki/DDI---Example-of-defining-missing-values-of-a-response-domain)
+* [Example questionnaire to DDI: Sequence](https://github.com/DASISH/qddt-client/wiki/User-guide---Sequence-example)
+* [Example questionnaire to DDI: Missing values](https://github.com/DASISH/qddt-client/wiki/DDI---Example-of-defining-missing-values-of-a-response-domain)
 * [QDDT Handling of missing values](https://github.com/DASISH/qddt-client/wiki/DDI---Handling-of-missing-values-in-the-QDDT)
 
 ### For European Social Survey:
 
 ### DDI master profiles QDDT
-* [DDI specification] (https://www.ddialliance.org/explore-documentation)
+* [DDI specification](https://www.ddialliance.org/explore-documentation)
 * [Xml profile QuestionItem](https://github.com/DASISH/qddt-client/blob/devel/documents/QDDT%20master%20profile%20QuestionItem%20v1.xml)
 * [Xml profile QuestionConstruct](https://github.com/DASISH/qddt-client/blob/devel/documents/QDDT%20master%20profile%20QuestionConstruct%20v1.xml)
 * [Xml profile Sequence](https://github.com/DASISH/qddt-client/blob/devel/documents/QDDT%20master%20profile%20Sequence%20v1.xml)
