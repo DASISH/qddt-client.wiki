@@ -6,7 +6,7 @@ This project has received funding from   the European Union’s FP7 Infrastructu
 The EC is not responsible for the content of this site. Neither the EC nor the project beneficiaries are liable for any use made of the information contained herein or for the content of linked external websites or pages.
 
 ### Sites
-[qddt.nsd.no - (production)](https://qddt.nsd.no/)  
+[qddt.nsd.no - (production)](https://qddt.nsd.no/,true)  
 [qddt-test.nsd.no - (dev)](https://qddt-test.nsd.no/)
 
 ## Purpose of the QDDT
