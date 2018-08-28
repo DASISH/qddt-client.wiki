@@ -3,7 +3,7 @@ Comments, Groups, Agent and UserAccess is omitted
 
 [[https://github.com/DASISH/qddt-service/blob/master/docs/diagrams/qddt-data-model-simple.jpg]]
 
-* A [Survey](https://github.com/DASISH/qddt-client/wiki/Json--Survey-Study-Module-Concept)) is a root element of this model. Every Survey has atleast one Study.
+* A [Survey](https://github.com/DASISH/qddt-client/wiki/Json--Survey-Study-Module-Concept) is a root element of this model. Every Survey has atleast one Study.
   * A Study will have of one or more Modules and atleast one Instrument.
     * An [Instrument](https://github.com/DASISH/qddt-client/wiki/Dev---Instrument) will have a ordered list of Questions, contained in Question constructs ([Control Constructs](https://github.com/DASISH/qddt-client/wiki/Dev---Question-Construct-(ControlConstruct))).
     * A Module (Topic Group) will have one or more Concepts.
