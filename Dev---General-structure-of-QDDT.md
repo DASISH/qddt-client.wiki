@@ -1,5 +1,5 @@
 This is a simplified view of the datamodel
-Comments, Groups, Agent and UserAccess is hidden
+Comments, Groups, Agent and UserAccess is omitted
 
 [[https://github.com/DASISH/qddt-service/blob/master/docs/diagrams/qddt-data-model-simple.jpg]]
 
