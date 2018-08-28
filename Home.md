@@ -22,7 +22,7 @@ The tool is intended to form part of a suite of tools documenting different stag
 The QDDT is being developed primarily with the European Social Survey in mind.   However, it is anticipated that the tool will also be usable by other national and cross-national surveys including SERISS partners SHARE, GGP and EVS and the International Social Survey Programme (ISSP).  The tool’s reusable database model can also be extended to other questionnaire development and documentation
 
 
-## For developers: 
+## For developers 
 
 * [Getting started](https://github.com/DASISH/qddt-client/wiki/Dev---Getting-started)
 * [Qddt-Structures-(Json)](https://github.com/DASISH/qddt-client/wiki/Dev---Qddt-Structures-(Json))
@@ -34,7 +34,7 @@ The QDDT is being developed primarily with the European Social Survey in mind.  
 
 ## For users:
 
-### General:
+### General
 * [Domian Model QVDB / QDDT ](https://github.com/DASISH/qddt-client/blob/devel/documents/QVDB_QDDT_domain_model.pdf)
 * [Domain model QDDT (extract of QVDB / QDDT model)](https://github.com/DASISH/qddt-client/wiki/QDDT-core-domain-model-v1.5) 
 * [QDDT Versioning](https://github.com/DASISH/qddt-client/blob/devel/documents/Versioning%20in%20the%20QDDT%20v1.pdf)
@@ -46,7 +46,7 @@ The QDDT is being developed primarily with the European Social Survey in mind.  
 * [Example questionnaire to DDI: Missing values](https://github.com/DASISH/qddt-client/wiki/DDI---Example-of-defining-missing-values-of-a-response-domain)
 * [QDDT Handling of missing values](https://github.com/DASISH/qddt-client/wiki/DDI---Handling-of-missing-values-in-the-QDDT)
 
-### For European Social Survey:
+### For European Social Survey
 
 ### DDI master profiles QDDT
 * [DDI specification](https://www.ddialliance.org/explore-documentation)
