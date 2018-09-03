@@ -48,7 +48,7 @@ The QDDT is being developed primarily with the European Social Survey in mind.  
 * [QDDT Handling of missing values](https://github.com/DASISH/qddt-client/wiki/DDI---Handling-of-missing-values-in-the-QDDT)
 
 ### For European Social Survey
-* [User guide] (https://github.com/DASISH/qddt-client/blob/devel/documents/Annex%202%20QDDT%20User%20manual.pdf)
+* [User guide](https://github.com/DASISH/qddt-client/blob/devel/documents/Annex%202%20QDDT%20User%20manual.pdf)
 
 ### DDI master profiles QDDT
 * [DDI specification](https://www.ddialliance.org/explore-documentation)
