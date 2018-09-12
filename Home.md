@@ -31,7 +31,7 @@ The QDDT is being developed primarily with the European Social Survey in mind.  
 * [User-roles](https://github.com/DASISH/qddt-client/blob/devel/documents/QDDT%20User%20Roles%20and%20Characteristics%20v1.pdf)
 * [api ref](https://docs.google.com/spreadsheets/d/1VoHg9Xje4KbM1dCmtqChy5r5IBwftYtuQPyOMhpZ3oE/edit#gid=0)
 * [Materialize design CSS](http://materializecss.com/)
-* [QDDT backend documentation](https://dasish.github.io/qddt-service/index.html)
+* [QDDT service (backend) documentation](https://dasish.github.io/qddt-service/)
 
 
 ## For users:
