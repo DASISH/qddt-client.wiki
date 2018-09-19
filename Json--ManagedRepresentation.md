@@ -39,7 +39,6 @@
 				"codeValue": "0",
 				"alignment": "text-left"
 			},
-			"children": [],
 			"label": "Extermely negative",
 			"description": "",
 			"inputLimit": {
@@ -49,7 +48,8 @@
 			"classificationLevel": null,
 			"format": null,
 			"hierarchyLevel": "ENTITY",
-			"categoryType": "CATEGORY"
+			"categoryType": "CATEGORY",
+			"children": []
 		}, {
 			"id": "35fb2008-411f-4d06-8b6d-e6b5a0bbb494",
 			"modified": 1537278235864,
@@ -67,7 +67,6 @@
 				"codeValue": "10",
 				"alignment": "text-left"
 			},
-			"children": [],
 			"label": "Extremely positive",
 			"description": "",
 			"inputLimit": {
@@ -77,7 +76,8 @@
 			"classificationLevel": null,
 			"format": null,
 			"hierarchyLevel": "ENTITY",
-			"categoryType": "CATEGORY"
+			"categoryType": "CATEGORY",
+			"children": []
 		}
 	],
     }
