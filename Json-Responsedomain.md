@@ -22,7 +22,7 @@ Different responskind will use responseCardinality differently and displayLayout
 	"description" : "scale 1-11",
 	"managedRepresentation" : {
 
-[...](https://github.com/DASISH/qddt-client/wiki/managedRepresentation-json)
+[...ManagedRepresentation](https://github.com/DASISH/qddt-client/wiki/Json--ManagedRepresentation)
 
         },
 	"displayLayout" : "0",
