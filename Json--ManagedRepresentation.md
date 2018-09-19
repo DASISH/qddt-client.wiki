@@ -12,6 +12,16 @@
 	"comments": [],
 	"classKind": "CATEGORY",
 	"code": {...},
+	"label": "",
+	"description": "ScaleDomain",
+	"inputLimit": {
+		"minimum": "0",
+		"maximum": "10"
+	},
+	"classificationLevel": "Interval",
+	"format": null,
+	"hierarchyLevel": "GROUP_ENTITY",
+	"categoryType": "SCALE",
 	"children": [{
 			"id": "086daf9b-db00-4122-ae67-73b5f9586bc7",
 			"modified": 1537278368441,
@@ -70,14 +80,4 @@
 			"categoryType": "CATEGORY"
 		}
 	],
-	"label": "",
-	"description": "ScaleDomain",
-	"inputLimit": {
-		"minimum": "0",
-		"maximum": "10"
-	},
-	"classificationLevel": "Interval",
-	"format": null,
-	"hierarchyLevel": "GROUP_ENTITY",
-	"categoryType": "SCALE"
-  },
+    }
