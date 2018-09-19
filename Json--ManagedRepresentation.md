@@ -1,5 +1,4 @@
-`
-{
+   {
 	"id": "b69b9158-243f-4098-973d-7e8f50db5893",
 	"modified": 1537279475384,
 	"modifiedBy": {...},
@@ -81,6 +80,4 @@
 	"format": null,
 	"hierarchyLevel": "GROUP_ENTITY",
 	"categoryType": "SCALE"
-},
-
-`
+  },
