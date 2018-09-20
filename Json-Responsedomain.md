@@ -10,8 +10,8 @@ This is the content of a responsedomain
 Different responskind will use responseCardinality differently and displayLayout is only in use by SCALE domains.
 
     {
-	"id" : "a9fe6c58-57d1-1faf-8157-d1f796d8000d",
-	"modified" :1525529633936 ,
+        "id" : "a9fe6c58-57d1-1faf-8157-d1f796d8000d",
+        "modified" :1525529633936 ,
 	"modifiedBy" : {…},
 	"agency" : {…},
 	"name" : "First RD",
@@ -28,9 +28,9 @@ Different responskind will use responseCardinality differently and displayLayout
 * [NUMERIC-TEXT-DATETIME](https://github.com/DASISH/qddt-client/wiki/Json-Managed-Representation-(NUMERIC-TEXT-DATETIME))
 
     },
-	"displayLayout" : "0",
-	"responseKind" : "SCALE",
-	"responseCardinality" : {
-		"minimum" : "1",
-		"maximum" : "1"
+    "displayLayout" : "0",
+    "responseKind" : "SCALE",
+    "responseCardinality" : {
+        "minimum" : "1",
+	"maximum" : "1"
     }
