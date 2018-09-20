@@ -26,10 +26,9 @@ Different responskind will use responseCardinality differently and displayLayout
 * [SCALE](https://github.com/DASISH/qddt-client/wiki/Json-Managed-representation-(Scale))
 * [SCALE-complete](https://github.com/DASISH/qddt-client/wiki/Json-Managed-Representation-(SCALE)--complete)
 * [NUMERIC-TEXT-DATETIME](https://github.com/DASISH/qddt-client/wiki/Json-Managed-Representation-(NUMERIC-TEXT-DATETIME))
-''
 
-     },
-       "displayLayout" : "0",
-       "responseKind" : "SCALE",
-       "responseCardinality" : { "minimum" : "1", "maximum" : "1" }
-     }
+
+        "displayLayout" : "0",
+        "responseKind" : "SCALE",
+        "responseCardinality" : { "minimum" : "1", "maximum" : "1" }
+      }
