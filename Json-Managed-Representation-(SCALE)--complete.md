@@ -1,108 +1,85 @@
     {
-    "id" : "a9fe6c58-57d1-1faf-8157-d1f796a0000c",
-    "modified" : [2016, 10, 17, 12, 13, 46, 651000000],
-    "modifiedBy" : {},
-    "agency" : {},
-    "name" : "category scheme for First RD",
-    "basedOnObject" : null,
-    "version" : {"major" : 1,"minor" : 0,"versionLabel" : ""},
-    "changeKind" : "IN_DEVELOPMENT",
-    "changeComment" : null,
-    "code" : {},
-    "children" : [{
-            "id" : "a9fe6c58-57d1-1faf-8157-d1f7961d0009",
-            "modified" : [2016, 10, 17, 11, 27, 26, 612000000],
-            "modifiedBy" : {},
-            "agency" : {},
-            "name" : "Siste",
-            "basedOnObject" : null,
-            "version" : {"major" : 1,"minor" : 0,"versionLabel" : ""},
-            "changeKind" : "IN_DEVELOPMENT",
-            "changeComment" : null,
-            "code" : {
-                "id" : "a9fe6c58-57d1-1faf-8157-d1f796d8000e",
-                "modified" : [2016, 10, 17, 12, 13, 46, 651000000],
-                "modifiedBy" : {},
-                "codeValue" : "11"
+        "id": "b69b9158-243f-4098-973d-7e8f50db5893",
+        "modified": 1537279475384,
+        "modifiedBy": {...},
+        "agency": {...},
+        "name": "0 - 10 EXTR NEG VS: EXTR POS",
+        "basedOnObject": null,
+        "basedOnRevision": null,
+        "version": {...},
+        "changeKind": "CREATED",
+        "changeComment": "New element status",
+        "comments": [],
+        "classKind": "CATEGORY",
+        "code": {
+            "codeValue": "",
+            "alignment": null
+        },
+        "label": "",
+        "description": "ScaleDomain",
+        "inputLimit": {
+            "minimum": "0",
+            "maximum": "10"
+        },
+        "classificationLevel": "Interval",
+        "format": null,
+        "hierarchyLevel": "GROUP_ENTITY",
+        "categoryType": "SCALE"
+        "children": [{
+            "id": "086daf9b-db00-4122-ae67-73b5f9586bc7",
+            "modified": 1537278368441,
+            "modifiedBy": {...},
+            "agency": {...},
+            "name": "Extermely negative",
+            "basedOnObject": null,
+            "basedOnRevision": null,
+            "version": {...},
+            "changeKind": "CREATED",
+            "changeComment": "New element status",
+            "comments": [],
+            "classKind": "CATEGORY",
+            "code": {
+                "codeValue": "0",
+                "alignment": "text-left"
             },
-            "children" : [],
-            "label" : "Siste",
-            "description" : null,
-            "inputLimit" : {
-                "minimum" : "0",
-                "maximum" : "1"
+            "children": [],
+            "label": "Extermely negative",
+            "description": "",
+            "inputLimit": {
+                "minimum": "1",
+                "maximum": "1"
             },
-            "classificationLevel" : null,
-            "format" : null,
-            "conceptReference" : null,
-            "hierarchyLevel" : "ENTITY",
-            "categoryType" : "CATEGORY"
+            "classificationLevel": null,
+            "format": null,
+            "hierarchyLevel": "ENTITY",
+            "categoryType": "CATEGORY"
         }, {
-            "id" : "a9fe6c58-57d1-1faf-8157-d1f7962d000b",
-            "modified" : [2016, 10, 17, 11, 27, 26, 618000000],
-            "modifiedBy" : {},
-            "agency" : {},
-            "name" : "Første",
-            "basedOnObject" : null,
-            "version" : {"major" : 1,"minor" : 0,"versionLabel" : ""},
-            "changeKind" : "IN_DEVELOPMENT",
-            "changeComment" : null,
-            "code" : {
-                "id" : "a9fe6c58-57d1-1faf-8157-d1f796d9000f",
-                "modified" : [2016, 10, 17, 11, 27, 26, 681000000],
-                "modifiedBy" : {},
-                "codeValue" : "1"
+            "id": "35fb2008-411f-4d06-8b6d-e6b5a0bbb494",
+            "modified": 1537278235864,
+            "modifiedBy": {...},
+            "agency": {...},
+            "name": "Extremely positive",
+            "basedOnObject": null,
+            "basedOnRevision": null,
+            "version": {...},
+            "changeKind": "CREATED",
+            "changeComment": "New element status",
+            "comments": [],
+            "classKind": "CATEGORY",
+            "code": {
+                "codeValue": "10",
+                "alignment": "text-left"
             },
-            "children" : [],
-            "label" : "Første",
-            "description" : null,
-            "inputLimit" : {
-                "minimum" : "0",
-                "maximum" : "1"
+            "children": [],
+            "label": "Extremely positive",
+            "description": "",
+            "inputLimit": {
+                "minimum": "1",
+                "maximum": "1"
             },
-            "classificationLevel" : null,
-            "format" : null,
-            "conceptReference" : null,
-            "hierarchyLevel" : "ENTITY",
-            "categoryType" : "CATEGORY"
-        }, {
-            "id" : "a9fe6c58-57d1-1faf-8157-d1f7961d000a",
-            "modified" : [2016, 10, 17, 11, 27, 26, 627000000],
-            "modifiedBy" : {},
-            "agency" : {},
-            "name" : "Midten",
-            "basedOnObject" : null,
-            "version" : {"major" : 1,"minor" : 0,"versionLabel" : ""},
-            "changeKind" : "IN_DEVELOPMENT",
-            "changeComment" : null,
-            "code" : {
-                "id" : "a9fe6c58-57d1-1faf-8157-d1f796d90010",
-                "modified" : [2016, 10, 17, 12, 14, 12, 81000000],
-                "modifiedBy" : {},
-                "codeValue" : "6"
-            },
-            "children" : [],
-            "label" : "Midten",
-            "description" : null,
-            "inputLimit" : {
-                "minimum" : "0",
-                "maximum" : "1"
-            },
-            "classificationLevel" : null,
-            "format" : null,
-            "conceptReference" : null,
-            "hierarchyLevel" : "ENTITY",
-            "categoryType" : "CATEGORY"
-        }]
-	"label" : null,
-	"description" : null,
-	"inputLimit" : {
-		"minimum" : "1",
-		"maximum" : "11"
-	},
-	"classificationLevel" : "Interval",
-	"format" : null,
-	"conceptReference" : null,
-	"hierarchyLevel" : "GROUP_ENTITY",
-	"categoryType" : "SCALE"
-    }
+            "classificationLevel": null,
+            "format": null,
+            "hierarchyLevel": "ENTITY",
+            "categoryType": "CATEGORY"
+        }],
+    },
