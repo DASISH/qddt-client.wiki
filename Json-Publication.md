@@ -19,7 +19,7 @@
         "published" : "NOT_PUBLISHED",
         "label" : "Not Published",
         "children" : null,
-        "description" : "Elements and discussion made available for key members of a questionnaire design sub group, but not designed to be published internally ",
+        "description" : "Elements and discussion made available for ...",
         "childrenIdx" : 0
       },
       "publicationElements" : [ {
