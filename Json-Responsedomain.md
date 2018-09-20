@@ -11,16 +11,16 @@ Different responskind will use responseCardinality differently and displayLayout
 
     {
         "id" : "a9fe6c58-57d1-1faf-8157-d1f796d8000d",
-        "modified" :1525529633936 ,
-	"modifiedBy" : {…},
-	"agency" : {…},
-	"name" : "First RD",
-	"basedOnObject" : null,
-	"version" : {…},
-	"changeKind" : "CONCEPTUAL",
-	"changeComment" : "testing2",
-	"description" : "scale 1-11",
-	"managedRepresentation" :{...}
+        "modified" :1525529633936,
+        "modifiedBy" : {…},
+        "agency" : {…},
+        "name" : "First RD",
+        "basedOnObject" : null,
+        "version" : {…},
+        "changeKind" : "CONCEPTUAL",
+        "changeComment" : "testing2",
+        "description" : "A description of the Responsedomain",
+        "managedRepresentation" :{...}
 
 * [LIST](https://github.com/DASISH/qddt-client/wiki/Json-Managed-Representation-(LIST))
 * [SCALE](https://github.com/DASISH/qddt-client/wiki/Json-Managed-representation-(Scale))
