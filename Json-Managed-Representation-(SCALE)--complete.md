@@ -11,6 +11,9 @@
         "changeComment": "New element status",
         "comments": [],
         "classKind": "CATEGORY",
+
+There is no code in a managed representation, and this may be changed in the future.
+
         "code": {
             "codeValue": "",
             "alignment": null
@@ -38,6 +41,9 @@
             "changeComment": "New element status",
             "comments": [],
             "classKind": "CATEGORY",
+
+Category code are not part of a Category, however managed representations are always part of a responsdomain, that do have codes, so the backend will always attach the code to the correct Category
+
             "code": {
                 "codeValue": "0",
                 "alignment": "text-left"
