@@ -15,11 +15,20 @@ Different responskind will use responseCardinality differently and displayLayout
         "modifiedBy" : {…},
         "agency" : {…},
         "name" : "First RD",
-        "basedOnObject" : null,
-        "version" : {…},
-        "changeKind" : "CONCEPTUAL",
-        "changeComment" : "testing2",
+        "basedOnObject": null,
+        "basedOnRevision": null,
+        "version": {...},
+        "changeKind": "CREATED",
+        "changeComment": "New element status",
+        "comments": [],
+        "classKind": "RESPONSEDOMAIN",
         "description" : "A description of the Responsedomain",
+        "displayLayout": "0",
+        "responseKind": "XXXXXX",
+        "responseCardinality": {
+            "minimum": "1",
+            "maximum": "1"
+        }
         "managedRepresentation" :{...}
 
 * [LIST](https://github.com/DASISH/qddt-client/wiki/Json-Managed-Representation-(LIST))
