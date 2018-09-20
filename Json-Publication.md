@@ -28,29 +28,7 @@
         "elementRevision" : 63,
         "name" : "Political Issues",
         "version" : {"major" : 5,"minor" : 0,"versionLabel" : "Changes in hierarchy","revision" : 63 }
-        "element" : {
-          "id" : "d9f75aba-c98a-4267-92c0-447055862f74",
-          "modified" : 1524059947844,
-          "modifiedBy" : {...},
-          "agency" : {...},
-          "name" : "Political Issues",
-          "basedOnObject" : null,
-          "basedOnRevision" : null,
-          "version" : {},
-          "changeKind" : "UPDATED_CHILD",
-          "changeComment" : "test",
-          "comments" : [ ],
-          "classKind" : "TOPIC_GROUP",
-          "description" : "This module captures long term changes in citizens’ political\nbeliefs and behaviours that are relevant for the development of (democratic)\npolitical systems in Europe.\n\nAdd text here:",
-          "topicQuestionItems" : [ ],
-          "authors" : [ ],
-          "otherMaterials" : [ ],
-          "archived" : false,
-          "studyRef" : { "name" : "Test", "id" : "d7aa42a6-21cb-44a3-a244-0ef9a3e37abb",
-            "surveyRef" : { "name" : "Test", "id" : "e798b6d6-2e69-40e5-aef7-9121d37a9768"
-            }
-          }
-        },
+        "element" : {...},
       } ]
     }
 
