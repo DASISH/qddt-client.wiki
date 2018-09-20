@@ -27,7 +27,7 @@
         "elementId" : "d9f75aba-c98a-4267-92c0-447055862f74",
         "elementRevision" : 63,
         "name" : "Political Issues",
-        "version" : {"major" : 5,"minor" : 0,"versionLabel" : "Changes in hierarchy","revision" : 63 }
+        "version" : {"major":5,"minor":0,"versionLabel":"Changes in hierarchy","revision":63 }
         "element" : {...},
       } ]
     }
