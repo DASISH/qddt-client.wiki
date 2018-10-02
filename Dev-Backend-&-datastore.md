@@ -11,5 +11,6 @@ After fetching the sourcecode [ZIP](https://github.com/DASISH/qddt-service/relea
 and run with
 `gradlew bootRun`
 
-After you have started the server, but before running the solution for the first time, it is best to run initsqlscript on the database you want to contain qddt data. [initSql-script](https://github.com/DASISH/qddt-service/blob/master/src/main/resources/import.sql)
+After you have started the server, but before running the solution for the first time, it is best to run initsqlscript on the database you want to contain qddt data. [initSql-script](https://github.com/DASISH/qddt-service/blob/master/src/main/resources/import.sql). This will populate the database with default Users, Groups, Agency & lookup tables. All default users have password set to `password`
+
 
