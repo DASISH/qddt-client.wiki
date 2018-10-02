@@ -1,0 +1,13 @@
+### Pre requirements for running backend
+* An instance of a sql server, this project is configured to run on Postgres, this can be changed in the project configuration file [application.properties](https://github.com/DASISH/qddt-service/blob/master/src/main/resources/application-local.properties), if another brand of server is required
+* java openJDK 1.8
+* gradle +4.4
+
+### Installation
+After fetching the sourcecode [ZIP](https://github.com/DASISH/qddt-service/releases/tag/v1.0) or via [git](https://github.com/DASISH/qddt-service.git), build the solution with
+`gradlew build`
+and run with
+`gradlew bootRun`
+
+But before running the solution for the first time, it is best to run initsqlscript on the database you want to contain qddt data.
+
