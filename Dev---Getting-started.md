@@ -1,10 +1,7 @@
 
+# On this page, you will find a list of programming resources on various topics.
 
-----
-
-On this page, you will find a list of programming resources on various topics.
-
-# Introduction
+###  ## Introduction
 QDDT client is the front end of [QDDT](https://github.com/DASISH/qddt-service) (Questionnaire Design and Documentation Tool). The QDDT client is implemented with [angular6](https://angular.io/). The QDDT API is a bridge between QDDT client and QDDT backend. The backend is a spring-based Java server.
 
 # Prerequirement
@@ -13,7 +10,10 @@ npm
 gradle ( 4.4 used in project)  
 openjdk (1.8.0.151-1 used in project)  
 
-# Installation
+# Installation (spring-backend)
+[Backend and datastore](https://github.com/DASISH/qddt-client/wiki/Dev-Backend-&-datastore)
+
+# Installation (web-client)
 ```bash
 # Clone or download the QDDT client into a folder.
 git clone https://github.com/DASISH/qddt-client.git
