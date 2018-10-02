@@ -6,6 +6,7 @@ QDDT client is the front end of [QDDT](https://github.com/DASISH/qddt-service) (
 
 # Prerequirement
 git  
+node.js [instal instructions](https://docs.npmjs.com/getting-started/installing-node)
 npm  
 gradle ( 4.4 used in project)  
 openjdk (1.8.0.151-1 used in project)  
