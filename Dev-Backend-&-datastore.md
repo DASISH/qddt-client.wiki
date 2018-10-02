@@ -20,7 +20,7 @@ After you have started the server, but before login in to the solution for the f
 * Build with commando `gradle -x test build`
 * Copy resulting jar file to a server and run it as a service.
 
-
+### application.properties
 
     server.port=5002
     spring.jpa.hibernate.ddl-auto=validate
