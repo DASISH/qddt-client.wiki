@@ -18,5 +18,5 @@ After you have started the server, but before login in to the solution for the f
 * Check which configuration is active, [application.properties](https://github.com/DASISH/qddt-service/blob/master/src/main/resources/application-local.properties)
    * `spring.profiles.active=local|stage|production`
 * Build with commando `gradle -x test build`
-* copy resulting jar file to a server and run it as a service.
+* Copy resulting jar file to a server and run it as a service.
 
