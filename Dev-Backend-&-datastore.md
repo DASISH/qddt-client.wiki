@@ -15,8 +15,8 @@ and run with
 After you have started the server, but before login in to the solution for the first time, it is best to run initsqlscript on the database you want to contain qddt data. [initSql-script](https://github.com/DASISH/qddt-service/blob/master/src/main/resources/import.sql). This will populate the database with default Users, Groups, Agency & lookup tables. All default users have password set to `password`
 
 ### Deployment
-check which configuration is active, 
-`gradle -x test build`
-
-copy resulting jar file to a server and run it as a service.
+* Check which configuration is active, [application.properties](https://github.com/DASISH/qddt-service/blob/master/src/main/resources/application-local.properties)
+   * `spring.profiles.active=local|stage|production`
+* Build with commando `gradle -x test build`
+* copy resulting jar file to a server and run it as a service.
 
