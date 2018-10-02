@@ -33,4 +33,5 @@ After you have started the server, but before login in to the solution for the f
 
     fileroot=/home/deploy/deployment/prod/uploads-to-qddt/`
 
-fileroot also needs to be configured, this is a directory for attachments
+fileroot needs to be configured, this is a directory for uploaded attachments
+server.port is the port that this application listen to for requests.
