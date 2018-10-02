@@ -20,11 +20,11 @@ After you have started the server, but before login in to the solution for the f
 * Build with commando `gradle -x test build`
 * Copy resulting jar file to a server and run it as a service.
 
-    server.port=5002
-    spring.jpa.hibernate.ddl-auto=validate
-    spring.datasource.url=jdbc:postgresql://sofia.nsd.lan:5432/qddt-prod
-    spring.datasource.username=qddt
-    spring.datasource.password=e3nd9fndDS3.
+     server.port=5002
+     spring.jpa.hibernate.ddl-auto=validate
+     spring.datasource.url=jdbc:postgresql://sofia.nsd.lan:5432/qddt-prod
+     spring.datasource.username=qddt
+     spring.datasource.password=e3nd9fndDS3.
 
     #management.endpoints.web.cors.allowed-origins=https://qddt.nsd.no
     api.origin=https://qddt.nsd.no,https://qddt.nsd.no/api
