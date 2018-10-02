@@ -24,14 +24,14 @@ After you have started the server, but before login in to the solution for the f
 
     server.port=5002
     spring.jpa.hibernate.ddl-auto=validate
-    spring.datasource.url=jdbc:postgresql://sofia.nsd.lan:5432/qddt-prod
+    spring.datasource.url=jdbc:postgresql://dbserver:1234/qddt-prod
     spring.datasource.username=qddt
-    spring.datasource.password=e3nd9fndDS3.
+    spring.datasource.password=VerySecretPassword123.
 
     #management.endpoints.web.cors.allowed-origins=https://qddt.nsd.no
     api.origin=https://qddt.nsd.no,https://qddt.nsd.no/api
 
-    fileroot=/home/deploy/deployment/prod/uploads-to-qddt/`
+    fileroot=/home/prod/uploads-to-qddt/`
 
 fileroot needs to be configured, this is a directory for uploaded attachments
 server.port is the port that this application listen to for requests.
