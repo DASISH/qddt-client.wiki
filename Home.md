@@ -21,20 +21,7 @@ The tool is intended to form part of a suite of tools documenting different stag
 
 The QDDT is being developed primarily with the European Social Survey in mind.   However, it is anticipated that the tool will also be usable by other national and cross-national surveys including SERISS partners SHARE, GGP and EVS and the International Social Survey Programme (ISSP).  The tool’s reusable database model can also be extended to other questionnaire development and documentation
 
-
-## For developers 
-
-* [Getting started](https://github.com/DASISH/qddt-client/wiki/Dev---Getting-started)
-* [Qddt-Structures-(Json)](https://github.com/DASISH/qddt-client/wiki/Dev---Qddt-Structures-(Json))
-* [General-structure-of-QDDT](https://github.com/DASISH/qddt-client/wiki/Dev---General-structure-of-QDDT)
-* [Rest api](https://github.com/DASISH/qddt-client/wiki/QDDT---Rest-api)
-* [User-roles](https://github.com/DASISH/qddt-client/blob/devel/documents/QDDT%20User%20Roles%20and%20Characteristics%20v1.pdf)
-* [api ref](https://docs.google.com/spreadsheets/d/1VoHg9Xje4KbM1dCmtqChy5r5IBwftYtuQPyOMhpZ3oE/edit#gid=0)
-* [Materialize design CSS](http://materializecss.com/)
-* [QDDT service (backend) documentation](https://dasish.github.io/qddt-service/)
-
-
-## For users:
+## For users
 
 ### General
 * [Technical report](https://github.com/DASISH/qddt-client/blob/devel/documents/Annex%201%20QDDT%20Technical%20Documentation.pdf)
@@ -48,6 +35,19 @@ The QDDT is being developed primarily with the European Social Survey in mind.  
 * [Example questionnaire to DDI: Sequence](https://github.com/DASISH/qddt-client/wiki/User-guide---Sequence-example)
 * [Example questionnaire to DDI: Missing values](https://github.com/DASISH/qddt-client/wiki/DDI---Example-of-defining-missing-values-of-a-response-domain)
 * [QDDT Handling of missing values](https://github.com/DASISH/qddt-client/wiki/DDI---Handling-of-missing-values-in-the-QDDT)
+
+
+## For developers 
+
+* [Getting started](https://github.com/DASISH/qddt-client/wiki/Dev---Getting-started)
+* [Qddt-Structures-(Json)](https://github.com/DASISH/qddt-client/wiki/Dev---Qddt-Structures-(Json))
+* [General-structure-of-QDDT](https://github.com/DASISH/qddt-client/wiki/Dev---General-structure-of-QDDT)
+* [Rest api](https://github.com/DASISH/qddt-client/wiki/QDDT---Rest-api)
+* [User-roles](https://github.com/DASISH/qddt-client/blob/devel/documents/QDDT%20User%20Roles%20and%20Characteristics%20v1.pdf)
+* [api ref](https://docs.google.com/spreadsheets/d/1VoHg9Xje4KbM1dCmtqChy5r5IBwftYtuQPyOMhpZ3oE/edit#gid=0)
+* [Materialize design CSS](http://materializecss.com/)
+* [QDDT service (backend) documentation](https://dasish.github.io/qddt-service/)
+
 
 ### For European Social Survey
 * [User guide](https://github.com/DASISH/qddt-client/blob/devel/documents/Annex%202%20QDDT%20User%20manual.pdf)
