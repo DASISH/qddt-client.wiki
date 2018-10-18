@@ -36,6 +36,8 @@ The QDDT is being developed primarily with the European Social Survey in mind.  
 * [Example questionnaire to DDI: Missing values](https://github.com/DASISH/qddt-client/wiki/DDI---Example-of-defining-missing-values-of-a-response-domain)
 * [QDDT Handling of missing values](https://github.com/DASISH/qddt-client/wiki/DDI---Handling-of-missing-values-in-the-QDDT)
 
+### For European Social Survey
+* [User guide](https://github.com/DASISH/qddt-client/blob/devel/documents/Annex%202%20QDDT%20User%20manual.pdf)
 
 ## For developers 
 
@@ -48,9 +50,6 @@ The QDDT is being developed primarily with the European Social Survey in mind.  
 * [Materialize design CSS](http://materializecss.com/)
 * [QDDT service (backend) documentation](https://dasish.github.io/qddt-service/)
 
-
-### For European Social Survey
-* [User guide](https://github.com/DASISH/qddt-client/blob/devel/documents/Annex%202%20QDDT%20User%20manual.pdf)
 
 ### DDI master profiles QDDT
 * [DDI specification](https://www.ddialliance.org/explore-documentation)
