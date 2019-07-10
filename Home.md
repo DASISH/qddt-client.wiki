@@ -24,7 +24,7 @@ The QDDT is being developed primarily with the European Social Survey in mind.  
 ## For users
 
 ### General
-* [Technical report](https://github.com/DASISH/qddt-client/blob/devel/documents/Annex%201%20QDDT%20Technical%20Documentation.pdf)
+* [Technical report](https://github.com/DASISH/qddt-client/blob/devel/documents/Annex%201%20QDDT%20Technical%20Documentation%20V1.1.pdf)
 * [Domian Model QVDB / QDDT ](https://github.com/DASISH/qddt-client/blob/devel/documents/QVDB_QDDT_domain_model.pdf)
 * [Domain model QDDT (extract of QVDB / QDDT model)](https://github.com/DASISH/qddt-client/wiki/QDDT-core-domain-model-v1.5) 
 * [QDDT Versioning](https://github.com/DASISH/qddt-client/blob/devel/documents/Versioning%20in%20the%20QDDT%20v1.pdf)
@@ -37,7 +37,7 @@ The QDDT is being developed primarily with the European Social Survey in mind.  
 * [QDDT Handling of missing values](https://github.com/DASISH/qddt-client/wiki/DDI---Handling-of-missing-values-in-the-QDDT)
 
 ### For European Social Survey
-* [User guide](https://github.com/DASISH/qddt-client/blob/devel/documents/Annex%202%20QDDT%20User%20manual.pdf)
+* [User guide](https://github.com/DASISH/qddt-client/blob/devel/documents/Annex%202%20QDDT%20User%20manual%20V2.1.pdf)
 
 ## For developers 
 
