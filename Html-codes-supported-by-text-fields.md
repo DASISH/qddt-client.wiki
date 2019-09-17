@@ -1,20 +1,4 @@
-| <p>Use HTML text content elements to organize blocks or sections of content placed between the opening <a href="[/en-US/docs/Web/HTML/Element/body](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/body)" title="The HTML &lt;body> Element represents the content of an HTML document. There can be only one &lt;body> element in a document."><code>&lt;body&gt;</code></a> and closing <code>&lt;/body&gt;</code> tags. Important for <a class="glossaryLink" href="[/en-US/docs/Glossary/accessibility](https://developer.mozilla.org/en-US/docs/Glossary/accessibility)" title="accessibility: Web Accessibility (A11Y) refers to best practices for keeping a website usable despite physical and technical restrictions. Web accessibility is formally defined and discussed at the W3C through the Web Accessibility Initiative (WAI).">accessibility</a> and <a class="glossaryLink" href="[/en-US/docs/Glossary/SEO](https://developer.mozilla.org/en-US/docs/Glossary/SEO)" title="SEO: SEO (Search Engine Optimization) is the process of making a website more visible in search results, also termed improving search rankings.">SEO</a>, these elements identify the purpose or structure of that content.     </p> |
-|  |\
- |
-|  | <table class="standard-table"> |
-|  | <thead> |
-|  | <tr> |
-|  |\
- |
-|  | <th scope="col">Element</th> |
-|  | <th scope="col">Description</th> |
-|  | </tr> |
-|  | </thead> |
-|  | <tbody> |
-|  |  |
-|  | <tr> |
-|  |\
- |
+| <p>Use HTML text content elements to organize blocks or sections of content placed between the opening <a href="[/en-US/docs/Web/HTML/Element/body](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/body)" title="The HTML &lt;body> Element represents the content of an HTML document. There can be only one &lt;body> element in a document."><code>&lt;body&gt;</code></a> and closing <code>&lt;/body&gt;</code> tags. Important for <a class="glossaryLink" href="[/en-US/docs/Glossary/accessibility](https://developer.mozilla.org/en-US/docs/Glossary/accessibility)" title="accessibility: Web Accessibility (A11Y) refers to best practices for keeping a website usable despite physical and technical restrictions. Web accessibility is formally defined and discussed at the W3C through the Web Accessibility Initiative (WAI).">accessibility</a> and <a class="glossaryLink" href="[/en-US/docs/Glossary/SEO](https://developer.mozilla.org/en-US/docs/Glossary/SEO)" title="SEO: SEO (Search Engine Optimization) is the process of making a website more visible in search results, also termed improving search rankings.">SEO</a>, these elements identify the purpose or structure of that content.     </p> 
 |  | <td style="vertical-align: top;"><a href="[/en-US/docs/Web/HTML/Element/blockquote](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/blockquote)" title="The HTML &lt;blockquote> Element (or HTML Block Quotation Element) indicates that the enclosed text is an extended quotation. Usually, this is rendered visually by indentation (see Notes for how to change it). A URL for the source of the quotation may be given using the cite attribute, while a text representation of the source can be given using the &lt;cite> element."><code>&lt;blockquote&gt;</code></a></td> |
 |  | <td>The <strong>HTML <code>&lt;blockquote&gt;</code> Element</strong> (or <em>HTML Block Quotation Element</em>) indicates that the enclosed text is an extended quotation. Usually, this is rendered visually by indentation (see <a href="[#Usage_notes](https://developer.mozilla.org/en-US/docs/Web/HTML/Element#Usage_notes)" rel="internal">Notes</a> for how to change it). A URL for the source of the quotation may be given using the <strong>cite</strong> attribute, while a text representation of the source can be given using the <a href="[/en-US/docs/Web/HTML/Element/cite](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/cite)" title="The HTML Citation element (&lt;cite>) is used to describe a reference to a cited creative work, and must include the title of that work."><code>&lt;cite&gt;</code></a> element.</td> |
 |  | </tr> |
