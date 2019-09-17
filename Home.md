@@ -35,7 +35,7 @@ The QDDT is being developed primarily with the European Social Survey in mind.  
 * [Example questionnaire to DDI: Sequence](https://github.com/DASISH/qddt-client/wiki/User-guide---Sequence-example)
 * [Example questionnaire to DDI: Missing values](https://github.com/DASISH/qddt-client/wiki/DDI---Example-of-defining-missing-values-of-a-response-domain)
 * [QDDT Handling of missing values](https://github.com/DASISH/qddt-client/wiki/DDI---Handling-of-missing-values-in-the-QDDT)
-
+* [Supported html tags for text fields](https://github.com/DASISH/qddt-client/wiki/Html-codes-supported-by-text-fields)
 ### For European Social Survey
 * [User guide](https://github.com/DASISH/qddt-client/blob/devel/documents/Annex%202%20QDDT%20User%20manual%20V2.1.pdf)
 
